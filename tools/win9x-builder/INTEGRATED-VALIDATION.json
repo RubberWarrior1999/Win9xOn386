@@ -1,0 +1,56 @@
+{
+  "version": "1.1.0-experimental",
+  "updated_UTC": "2026-12-18T19:14:05.970375+00:00",
+  "source_tests": 24,
+  "frozen_tests": 26,
+  "errors": 0,
+  "skipped": 0,
+  "one_input_GUI": true,
+  "originals_identified_by_hash": [
+    "98fe",
+    "98se",
+    "me"
+  ],
+  "Me_output": {
+    "bytes": 437215232,
+    "sha256": "141df37f909b0d67e07b67587d1d4128c1f1d1bee83d9deb43150690f3388282",
+    "source_files": 952,
+    "namespace_paths_checked": 1904,
+    "original_primary_and_Joliet_aliases_preserved": true,
+    "all_payload_hashes_verified": true,
+    "startup_image_exact": true,
+    "metadata": {
+      "epoch": 968889600,
+      "timezone": "UTC",
+      "udf_random_seed": 0,
+      "patched_pycdlib_modules": [
+        "pycdlib.utils",
+        "pycdlib.dates",
+        "pycdlib.udf",
+        "pycdlib.headervd",
+        "pycdlib.pycdlib",
+        "pycdlib.inplaceeditor"
+      ]
+    }
+  },
+  "Me_final_startup_sha256": "ca17111635ac3ba9864eb119fa5dfcc790cd554b1d7d16c36ad81c8dcd2764a9",
+  "Me_DOS_boot_probe": {
+    "CPU": "Am386 DX40",
+    "hidden": true,
+    "no_HDD": true,
+    "native_EBD_kernel_reached_DOS": true
+  },
+  "qualification": "Final Me boot-only remaster reused unchanged CABs after complete Builder FDI validation. All 1904 namespace payload paths and boot image checked. FE/SE recognition checked against actual originals; earlier component/image checks retained. New final boot-ISO Windows clean installation not performed.",
+  "Windows_payloads_embedded_in_EXE": false,
+  "original_or_R6e_ISOs_modified": false,
+  "Me_final_native_startup_and_CD_probe": {
+    "CPU": "Am386 DX40",
+    "hidden": true,
+    "HDD": false,
+    "marker_observed": true,
+    "CD_driver_observed": true,
+    "emulated_seconds": 36,
+    "scope": "Floppy bootstrap and mounted output ISO; no HDD or guest installation",
+    "boot_sha256": "ca17111635ac3ba9864eb119fa5dfcc790cd554b1d7d16c36ad81c8dcd2764a9"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "modules": 64,
+  "zero_growth_arena_maps": [
+    {
+      "system": "98fe",
+      "module": "1394bus.sys",
+      "occupied": 420,
+      "shared_startup": 42,
+      "386_startup": 378,
+      "unoccupied": 192,
+      "file_growth": 0
+    },
+    {
+      "system": "98fe",
+      "module": "acpi.sys",
+      "occupied": 88,
+      "shared_startup": 39,
+      "386_startup": 49,
+      "unoccupied": 11,
+      "file_growth": 0
+    },
+    {
+      "system": "98se",
+      "module": "1394bus.sys",
+      "occupied": 420,
+      "shared_startup": 42,
+      "386_startup": 378,
+      "unoccupied": 192,
+      "file_growth": 0
+    },
+    {
+      "system": "98se",
+      "module": "acpi.sys",
+      "occupied": 88,
+      "shared_startup": 39,
+      "386_startup": 49,
+      "unoccupied": 11,
+      "file_growth": 0
+    },
+    {
+      "system": "me",
+      "module": "1394bus.sys",
+      "occupied": 420,
+      "shared_startup": 42,
+      "386_startup": 378,
+      "unoccupied": 192,
+      "file_growth": 0
+    },
+    {
+      "system": "me",
+      "module": "acpi.sys",
+      "occupied": 88,
+      "shared_startup": 39,
+      "386_startup": 49,
+      "unoccupied": 11,
+      "file_growth": 0
+    }
+  ],
+  "reused_bytes": 1524,
+  "unoccupied_selected_arena_bytes": 609,
+  "physical_helpers_deleted": 0,
+  "equivalent_helpers_consolidated": 0,
+  "per_operation_extra_dispatch_added": 0,
+  "BSWAP_pairs_and_Boolean_candidates_integrated": 0,
+  "compact_DLL_files": 6,
+  "DLL_file_bytes_reclaimed": 24576,
+  "existing_61_module_baseline_maps_retained": true
+}

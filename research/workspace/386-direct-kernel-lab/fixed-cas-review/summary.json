@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-02",
+  "systems": [
+    "98fe",
+    "98se",
+    "me"
+  ],
+  "user_PE_candidate_sites_examined": 426,
+  "inline_constant_candidates": 17,
+  "inline_candidates_excluded_as_cosine_data": 2,
+  "fixed_value_helper_calls": 7,
+  "kernel_import_call_sites": 105,
+  "kernel_import_backedge_candidates": 20,
+  "kernel_segmented_constant_candidates": 2,
+  "unproved_NE_raw_candidates_retained": 18,
+  "synthetic_pure_retry_comparisons": 6912,
+  "tested_constants": [
+    "0x0",
+    "0x1",
+    "0xffffffff",
+    "0x400",
+    "0x80000000",
+    "0xabac929c"
+  ],
+  "new_Windows_sites_patched": 0,
+  "new_ISO_changes": 0,
+  "RT_SYS_status": "Promising zero-drain candidate, not adopted: experimental whole-loop XCHG changes selected list under an intervening clear; caller serialization invariant not established."
+}

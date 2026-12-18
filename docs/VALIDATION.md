@@ -1,0 +1,14 @@
+# Publication validation
+
+The portable component applicator passed seven automated tests during publication preparation. They cover a synthetic reconstruction, wrong source identity, corrupt target identity, invalid ranges, oversized output, refusal to overwrite an existing output, and the recipe catalog's copy bounds and sizes. GitHub Actions repeats these portable tests without Windows media.
+
+The public applicator was also run locally against 79 retained original component files. All 79 reconstructed the expected target hash, and all 79 wrong-original controls were rejected. The per-system counts are 16 FE, 29 SE and 34 Me. `component-validation.json` records the output identities. This is byte-level component validation. It does not establish a new boot, installation, workload, complete R6e ISO membership check or stability result. The original/target pairs come from the retained extraction and the final four-module R6e overrides where applicable.
+
+The input files used in that check are private and excluded from the repository. The recipes require matching originals supplied separately. This publication does not claim every setup or module component is covered by this portable catalog. Earlier sources and ledgers document the remaining historical work.
+
+The numerical research claims in STATUS.md refer to preserved, dated evidence. The December 12 session completed 17 offscreen emulator banks with 5,136 samples. Its local VMM loop measurements were approximately two saved interpreter cycles on Am386 and one on DX2/DX4. These are not physical CPU measurements or a Windows throughput result. The current [Me NTKERN component](components/ME-NTKERN-EN.md) passed 3,840 native pairs, 1,536 projected selector cases and 108 paired memory-permission fault/restart controls. Its direct stock-to-current recipe was replayed and matched the tested output byte for byte. Actual 86Box CPU and Windows integration validation remain pending; retained private ISO files are unchanged.
+
+The main evidence import records source and publication SHA-256 separately. Redacted text cannot be expected to retain an old source-certificate hash. Archive members and direct publication files have their own publication hashes. `tools/verify_publication.py` verifies the completed import manifest without running historical controllers. The full import manifest is added with the archived evidence after the initial core commit.
+
+
+The completed import contains 118339 research artifacts, with 2605 directly readable files and 115734 archive members in 133 verified archives. 474 candidates were omitted for publication scope, privacy, encoded payload or format reasons. See the omissions index. This count includes historical versions and generated tests, and is not a count of approved optimizations.

@@ -1,0 +1,89 @@
+"""Signed live mailbox, raw-RAM discovery and read-only Windows PF lifetime trace."""
+from lab import *
+from mailbox import Locator,header,SIZE
+from display_watchpoints import targets,qualify
+import types,sys,socket,struct,gzip,time
+tag=sys.argv[1];assert tag in ['dlc-original','dlc-modified','am386-modified','am386-vga'];case=O/'memory-differential'/tag
+prep=json.loads((case/'preparation.json').read_text());uid=bytes.fromhex(prep['run_id']);assert len(uid)==16
+attach='--attach' in sys.argv[2:]
+if attach:
+    assert json.loads((case/'run-started.json').read_text())['run_id']==uid.hex() and not (case/'results.json').exists()
+else:
+    with (case/'run-started.json').open('x',encoding='utf-8') as f:json.dump({'run_id':uid.hex(),'single_use':True,'observer_sha256':sha(O/'emulator-memory/app/86Box-win9x-profiler.exe')},f)
+vm=types.ModuleType('memory_private');vm.__file__=str(P.parent/'86box-eisa-master-local/vmctl.py');s=Path(vm.__file__).read_text(encoding='utf-8').replace("str(R/'roms')","str(R.parent/'winme-386-audit/emulator70/roms')").replace("exe=R/'app/86Box-EISA-master.exe'",'exe=Path('+repr(str(O/'emulator-memory/app/86Box-win9x-profiler.exe'))+')');exec(compile(s,vm.__file__,'exec'),vm.__dict__)
+if not attach:vm.launch(case,False)
+c=vm.Client(case);c.sock.setsockopt(socket.IPPROTO_TCP,socket.TCP_NODELAY,1)
+if attach:
+    state=c.command('info');assert state['ms']==0 and state['held'],'Attach is allowed only to the same never-stepped retained execution.'
+def rpc(command):
+    # Broad RAM/trace contents are persisted only to their designated evidence
+    # files, never expanded into the generic automation request log.
+    c.f.write((command+'\n').encode());c.f.flush();answer=json.loads(c.f.readline());assert answer.get('ok'),answer;return answer
+class Backend:
+    def read_phys(self,a,n):return bytes.fromhex(rpc(f'w9ram read {a} {n}')['data'])
+    def step(self,ms):return c.command(f'step {ms}')
+    def phase(self,a,p):return c.command(f'w9ram phase {a} {uid.hex()} {p}')
+b=Backend();locator=Locator(b,uid);phases=[];mail=None;outcome='pending_initialization';failure=None
+try:
+    info=c.command('info');assert info['mem_kb']==32768
+    layout=prep['DIBENG_layout'];c.command(f"w9m config {layout['segment5_file_start']} {layout['fastload_start']} {layout['fastload_length'] if layout['fastload_flag'] else 0} {layout['segment5_size']}")
+    watch=targets(prep['modules']['dibeng.dll']['profile_host_copy'])
+    for t in watch:c.command(f"w9p watch {t['id']} {t['offset']} {t['prefix']} {t['mask']}")
+    c.command('w9f on');c.command('w9p on')
+    for n in range(300):
+        b.step(1000)
+        if n%10==0:
+            brief=rpc('w9m brief');save(str(case.relative_to(O)/'memory-progress.json'),brief);c.command('screenshot '+str(case/'current.png'));print(tag,c.command('info')['ms'],'ms','PF',brief['PF_events'],'PTE changes',brief['changes'],flush=True)
+            try:screen='\n'.join(bytes.fromhex(x).decode('cp437') for x in c.command('text')['chars'])
+            except RuntimeError:screen=''
+            if 'fatal exception' in screen.lower():
+                outcome='observed_guest_fatal_exception';(case/'fatal-screen.txt').write_text(screen,encoding='utf-8');break
+        if n>=30 and n%15==0:
+            mail=locator.locate()
+            save(str(case.relative_to(O)/'locator-progress.json'),locator.events)
+            if mail is not None:break
+    if mail is None and outcome=='pending_initialization':outcome='pending_instrument_or_initialization_timeout_not_OS_failure'
+    if mail is not None:
+        first=b.read_phys(mail,SIZE);assert header(first,uid,1)
+        save(str(case.relative_to(O)/'display-caps.json'),dict(zip(['bits_per_plane','width','height','planes'],struct.unpack_from('<4I',first,32))))
+        save(str(case.relative_to(O)/'GetSystemInfo.json'),dict(zip(['dwProcessorType','wProcessorLevel','wProcessorRevision'],struct.unpack_from('<3I',first,48))))
+        save(str(case.relative_to(O)/'mailbox-proof.json'),{'physical':mail,'run_id':uid.hex(),'runtime_seal_verified':True,'read_only_heartbeat_liveness_verified':True,'VirtualLock_return':struct.unpack_from('<I',first,0x3e4)[0],'discovery_RAM_writes':0,'current_CR3_is_not_a_discovery_precondition':True,'locator_events':locator.events})
+        outcome='workload_running'
+        for phase in range(1,9):
+            for settle in range(30):
+                if locator.valid(mail,phase):break
+                b.step(20)
+            if not locator.valid(mail,phase):outcome='pending_phase_transition_not_OS_failure';break
+            c.command('w9p reset');c.command('w9p on');b.phase(mail,phase);finished=False
+            for tick in range(120):
+                b.step(1000);data=b.read_phys(mail,SIZE);h=header(data,uid)
+                if not h:outcome='pending_mailbox_frame_changed_not_OS_failure';break
+                if h.done>=phase:finished=True;break
+            stats=c.command('w9p stats');record=struct.unpack_from('<6I',data,64+(phase-1)*24)
+            phases.append({'phase':phase,'completed':finished,'GetTickCount_start':record[0],'GetTickCount_end':record[1],'operations':record[2],'API_errors':record[4],'pixel':record[5],'counter_overflow':stats['overflow'],'sites':qualify(c,stats,watch),'run_id':uid.hex()});save(str(case.relative_to(O)/'phase-frequencies.json'),phases);print(tag,'phase',phase,'done',finished,'API_errors',record[4],flush=True)
+            if not finished:
+                if outcome=='workload_running':outcome='pending_phase_timeout_not_OS_failure'
+                break
+        if len(phases)==8 and all(p['completed'] for p in phases):outcome='workload_completed'
+except Exception as exc:
+    failure={'type':type(exc).__name__,'message':str(exc)};outcome='instrument_error_not_OS_failure';print(tag,'instrument error',failure,flush=True)
+finally:
+    for name,command in [('PF-events.json','w9m events'),('memory-summary.json','w9m brief'),('cache-owner-samples.json','w9m cache'),('context-results.json','w9c dump'),('bridge-results.json','w9b dump')]:
+        try:save(str(case.relative_to(O)/name),rpc(command))
+        except Exception as exc:save(str(case.relative_to(O)/(name+'.error.json')),{'error':str(exc)})
+    try:
+        total=rpc('w9m brief')['changes']
+        with gzip.open(case/'PTE-changes.jsonl.gz','wt',encoding='utf-8') as out:
+            for first in range(0,total,128):
+                for row in rpc(f'w9m changes {first} 128')['changes']:out.write(json.dumps(row)+'\n')
+        for which,name in [(0,'handler-large-copy'),(1,'handler-terminal-source')]:
+            head=rpc(f'w9m trace {which} 0 1');save(str(case.relative_to(O)/(name+'-scope.json')),{k:v for k,v in head.items() if k!='records'})
+            with gzip.open(case/(name+'.jsonl.gz'),'wt',encoding='utf-8') as out:
+                for first in range(0,head['retained'],256):
+                    for row in rpc(f'w9m trace {which} {first} 256')['records']:out.write(json.dumps(row)+'\n')
+        c.command('screenshot '+str(case/'last.png'))
+        save(str(case.relative_to(O)/'results.json'),{'case':tag,'outcome':outcome,'failure':failure,'run_id':uid.hex(),'info':c.command('info'),'final_regs':c.command('regs'),'verified_mailbox':mail,'completed_phases':sum(p['completed'] for p in phases),'API_errors':[p['API_errors'] for p in phases],'host_window_visible':False,'references_modified':False,'timeout_alone_proves_OS_failure':False})
+    finally:
+        try:c.command('quit')
+        except Exception:pass
+        c.close()

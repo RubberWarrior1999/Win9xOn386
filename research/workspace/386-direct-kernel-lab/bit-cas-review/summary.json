@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-02",
+  "request": "Search Windows 98 FE/SE/Me for CAS loops where only the previous bit is needed, using the supplied Server 2003 examples as positive references.",
+  "user_PE_sites_remaining_after_data_operand_exclusion": 124,
+  "data_or_operand_matches_skipped": 302,
+  "user_inline_bit_contexts": 28,
+  "helper_call_bit_contexts": 22,
+  "kernel_segmented_bit_contexts": 12,
+  "single_bit_relations": 1,
+  "scope": "Bounded symbolic bit-mask relation, register-held masks, partial-register transforms, retries and bit-result review. Context lists include rejected/ambiguous cases. No claim that all indirect/generated paths or every possible equivalent algorithm was proved.",
+  "Server_2003_reference_patterns_matched": 3,
+  "analyzer_mask_register_subregister_checks": 5,
+  "synthetic_CPL3_comparisons": 24576,
+  "Windows_9x_actual_test_inputs": 19,
+  "Windows_9x_actual_sites_tested": 4,
+  "Server_2003_FLTMGR_whole_function_comparisons": 128,
+  "Server_2003_kernel_continuation_comparisons": 256,
+  "accepted_new_Windows_9x_replacements": 0,
+  "new_Windows_or_Server_instruction_files_changed": 0,
+  "new_ISO_changes": 0,
+  "full_guest_boots": 0,
+  "ISO": [
+    {
+      "system": "98fe",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R3.iso",
+      "sha256": "36cc343f0cd999acd6ba5f3083c6b8a3e61be3cdb54f68fd9810c9eeea6e57a2",
+      "unchanged": true
+    },
+    {
+      "system": "98se",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R3.iso",
+      "sha256": "c0872a6d1c74562ea452a7ad1562869f040b44f81cb5500fdfd654526bd2a6e7",
+      "unchanged": true
+    },
+    {
+      "system": "me",
+      "path": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R3.iso",
+      "sha256": "ec608e6dd1464801ac4c41f0f537cccb97420db0fd855e4c884c38a119daeccb",
+      "unchanged": true
+    }
+  ]
+}

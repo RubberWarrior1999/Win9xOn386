@@ -1,0 +1,20 @@
+[
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/emulator-trace/source/x86seg_2386.c",
+    "credentials": 0,
+    "product_keys": 0,
+    "personal_emails": 1
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/emulator-trace/source/x86seg.c",
+    "credentials": 0,
+    "product_keys": 0,
+    "personal_emails": 1
+  },
+  {
+    "path": "winme-386-audit/prepare_clean_retry.py",
+    "credentials": 0,
+    "product_keys": 1,
+    "personal_emails": 0
+  }
+]

@@ -1,0 +1,386 @@
+{
+  "bilingual_reports": 6,
+  "historical_runtime_sites": 73,
+  "incompatible_instances": 72,
+  "historical_changed_original_encodings_including_installer": 156,
+  "historical_original_positions_in_entry_ranges_including_installer": 158,
+  "historical_recorded_runtime_cases": 74280,
+  "current_Me_entry_sites_including_installer": 76,
+  "current_Me_changed_original_encodings_including_installer": 158,
+  "current_Me_original_positions_in_entry_ranges_including_installer": 160,
+  "new_Me_detection_cases": 61,
+  "new_FE_naming_cases": 16,
+  "unmodified_CAB_members_compared": 570,
+  "source_hashes_rechecked": 135,
+  "ISO_output_hashes_rechecked": 2,
+  "local_links_valid": true,
+  "product_keys_omitted": true,
+  "documents": [
+    {
+      "name": "98fe-CPU-name-tests.json",
+      "bytes": 47077,
+      "sha256": "5e8341eaf3758ca8114ba20fb3bd728fc642fcb9d1c5b4eced87bcba1e6222bb"
+    },
+    {
+      "name": "add_copy_audit.py",
+      "bytes": 8683,
+      "sha256": "5072a2b078f2a5ae4b06b1f6a38bfe5a149527b7709fb2a47b15680f9c507053"
+    },
+    {
+      "name": "add_detection_update.py",
+      "bytes": 40654,
+      "sha256": "36d92adb18038c09a8ff4c0348961db0b12a5133b9d149ad6273cf708c9c069b"
+    },
+    {
+      "name": "add_se_runtime_update.py",
+      "bytes": 6248,
+      "sha256": "d81cd23c703ca7186903a8247634941f4b867d08657ed543fbcc749e80a5fe51"
+    },
+    {
+      "name": "add_se_update.py",
+      "bytes": 25063,
+      "sha256": "9d2cd3635d946ee6ce07fe02b929e718f0a093cde599f7f5c02e1160c2253b20"
+    },
+    {
+      "name": "add_setup_identity_update.py",
+      "bytes": 8017,
+      "sha256": "877583dab1b5f650798ecd9b663670e921230b6f4a5d57a8f4ae6981a0b06450"
+    },
+    {
+      "name": "attempt-ledger.json",
+      "bytes": 2306,
+      "sha256": "4f1bcf95d2478b8d1c5b4acd3c8e2508c041f74a23457adc19ae27027a5c8026"
+    },
+    {
+      "name": "audit_counts.py",
+      "bytes": 13580,
+      "sha256": "a6c9980670367edce8b8c700706ddfca1e836f569d564c5c13345feead24f984"
+    },
+    {
+      "name": "build_documents.py",
+      "bytes": 73340,
+      "sha256": "9e13cf8127078b624fd1676c6ea53f1c481402840274dc5d3ef509109f977b13"
+    },
+    {
+      "name": "cabinet-build.json",
+      "bytes": 4087,
+      "sha256": "90f8c41ab335be843fbbffafaf83681404a33858de8972aff4a496ff5da6cabb"
+    },
+    {
+      "name": "cabinet-verification.json",
+      "bytes": 834,
+      "sha256": "ecfce1cb03b7474777c54667163565058fbaff190284014e2ad05f51878831b7"
+    },
+    {
+      "name": "copy-audit-source-sha256.json",
+      "bytes": 1846,
+      "sha256": "ab54fbb45594bf2ee99c46edc029f242cbf5048ba21cbdddaf6337f3f85ab0b4"
+    },
+    {
+      "name": "copy-compatibility-audit.json",
+      "bytes": 3535,
+      "sha256": "0d90f463adbbdac27d1a5bfcc36d4065f8ab3c5613f35ae0112310ad1b9536ab"
+    },
+    {
+      "name": "detection-improvement-inventory.json",
+      "bytes": 5745,
+      "sha256": "601f55b9370b2159524a6bab0bae467f77820490e2199c898a8a6fb7e11685a4"
+    },
+    {
+      "name": "detection-source-evidence-sha256.json",
+      "bytes": 2933,
+      "sha256": "03f44d2a3071a997d7dd1193bf87a3a57a37a4ba70a7edd4b151f3de31a10450"
+    },
+    {
+      "name": "DOS-386-extraction-log.txt",
+      "bytes": 1444,
+      "sha256": "2b32c5805b64419c7fa4bdafc5df98c694abff1dbff78f1be116695f6485fcd0"
+    },
+    {
+      "name": "DOS-386-extraction-tests.json",
+      "bytes": 3885,
+      "sha256": "fd363731add6a6fa23b163c8e35da179114005e963d42bfb9bed37457e151697"
+    },
+    {
+      "name": "instruction-inventory.json",
+      "bytes": 90245,
+      "sha256": "d84f58c5be19a220fcbf41969fb4192a0b7ad273d99d117ea42efc2944b94ab7"
+    },
+    {
+      "name": "instruction-sites.csv",
+      "bytes": 16859,
+      "sha256": "ee5f4fd0ef6e8accff2ae26f922d591d4a28218b97e71b4a32c54c25cd79fa9c"
+    },
+    {
+      "name": "interactive-boot-media.json",
+      "bytes": 2138,
+      "sha256": "85e765e78c76b78b9cd5ba6271467b170d92a8448e31c08d884b8f295e41fd80"
+    },
+    {
+      "name": "iso-build.json",
+      "bytes": 2822,
+      "sha256": "d01ba53ffd1b55b78bedce35be6c302c5294377f2d2ab6c50846eb1a5d757139"
+    },
+    {
+      "name": "iso-tree-verification.json",
+      "bytes": 983,
+      "sha256": "779e3a98913c82897b03f51848099e24c1c3e4916c1d60538c3f43a8dafd623e"
+    },
+    {
+      "name": "Me-CPU-name-tests.json",
+      "bytes": 3710,
+      "sha256": "4eb8e10dfe2c30a9c335289fcc73395c5fc7fc3956914648d2cc1add30c67c9e"
+    },
+    {
+      "name": "Me-media-AC-tests.json",
+      "bytes": 9186,
+      "sha256": "0f06426fa4726e21e90cf4bbe1e4a474e3303cbf625a3c41be1792e31ab288aa"
+    },
+    {
+      "name": "media-cleanup.json",
+      "bytes": 9576,
+      "sha256": "5adefd26b52ec7ba6aba5f97f441c3ceedb7cd4c19823767686f5f11144894ed"
+    },
+    {
+      "name": "Microsoft-FDI-extraction-tests.json",
+      "bytes": 1026115,
+      "sha256": "79f757fd1355d3f03290f744e303f5a9cb26e870ece6ebda7a222370ecb7fcd5"
+    },
+    {
+      "name": "README.md",
+      "bytes": 8941,
+      "sha256": "3f34280cbfb1cebb895c0cb5ea81d73dda85b2e544f0d6c77abf986219c3fce2"
+    },
+    {
+      "name": "SE-cabinet-build.json",
+      "bytes": 1847,
+      "sha256": "0c27be9751c80ba25abe36dac45019c3ddf94d3cd9080c41fd3d49342a349973"
+    },
+    {
+      "name": "SE-cabinet-verification.json",
+      "bytes": 499,
+      "sha256": "bcaff264fde73a421351c093fc3ccd276dbd621e90111132564f1bb0dcebb0d8"
+    },
+    {
+      "name": "SE-complete-CAB-build.json",
+      "bytes": 94423,
+      "sha256": "1def2f99f774bb2943988640467d857cc000c8b87e4ce09667ec8c1ba75c6df9"
+    },
+    {
+      "name": "SE-complete-DOS-extraction.json",
+      "bytes": 29487,
+      "sha256": "6a5f326405e41939ec94c6cc4d1483bb6960851a7783fada64a9db132e6a9628"
+    },
+    {
+      "name": "SE-complete-host-FDI.json",
+      "bytes": 3072,
+      "sha256": "1f36c622a6bd353213cf7e0488ce7a751e742a97e5a060e6940fa5b8a2d76359"
+    },
+    {
+      "name": "SE-complete-instruction-counts.json",
+      "bytes": 8147,
+      "sha256": "5ddc169306112af8baa624bcad95734a150d045b75306d3decfa22b7875e266f"
+    },
+    {
+      "name": "SE-complete-ISO-v3.json",
+      "bytes": 1814,
+      "sha256": "e197c7be7a85d9291c7313232ba17b8c336c82e3992cd44ca336a690ca6d276e"
+    },
+    {
+      "name": "SE-data-runtime-applied.json",
+      "bytes": 1852,
+      "sha256": "e4f48e2f9299cde7ac99146b221703b6a499d65e3494ad992f909a622869651e"
+    },
+    {
+      "name": "SE-data-runtime-patches.json",
+      "bytes": 13369,
+      "sha256": "43b78d36caec6db6e1982166fafdc7a994b2bccd12a2974eab40b0f64b9cca9c"
+    },
+    {
+      "name": "SE-IEJAVA-package-inspection.json",
+      "bytes": 2921,
+      "sha256": "4c9b444996193d6ca92d7cce6efb1c2c791831e77be1f46be8d1740e2ff39bc0"
+    },
+    {
+      "name": "SE-installed-sysdm-check.json",
+      "bytes": 588,
+      "sha256": "4b1dd00d3e0d0d6a19edc723f2dc4b7a29578c97f23355f68e61d2b3bb1a4a59"
+    },
+    {
+      "name": "SE-iso-build-v2.json",
+      "bytes": 1906,
+      "sha256": "ba19acb516c99d2cae0370320d7235dd4a4b01100c6537a5c5b65feb99bfb369"
+    },
+    {
+      "name": "SE-iso-build.json",
+      "bytes": 1882,
+      "sha256": "527c5370dd8b9407d569614bdae97008bd855c7064fcd438735cc45033f7306e"
+    },
+    {
+      "name": "SE-Java-distribution-commands.json",
+      "bytes": 2239,
+      "sha256": "3f84c3fe20132913f5ec7b028b38bbf4e3b09a80f562d6b29cb0c4b687584723"
+    },
+    {
+      "name": "SE-Java-package-restore.json",
+      "bytes": 990,
+      "sha256": "6846fdcd7c0c496acc1ada665db41b22b1a0abe714d197af03e65e0b4e6f1c55"
+    },
+    {
+      "name": "SE-MSJAVA-patch.json",
+      "bytes": 492,
+      "sha256": "53b4171b14e146ec28f836a9d75a557a6975e0eaf8e70021cd2105b3717ab3a5"
+    },
+    {
+      "name": "SE-MSJAVA-source-flow.json",
+      "bytes": 640,
+      "sha256": "eb96b2a014af7f0670d83fe5ce85b6962933140fc23ee138de06b370581ab651"
+    },
+    {
+      "name": "SE-MSXML-guest-S_OK.json",
+      "bytes": 625,
+      "sha256": "a91dbc034081c233d5d2e9f927922b71644c2e9a415efdfbb8bf0f29c21663b9"
+    },
+    {
+      "name": "SE-MSXML-patch.json",
+      "bytes": 1071,
+      "sha256": "61e8ef26eb38d44aa2346a12fb94c1725ba0bec1ef795dd33588581838151f3f"
+    },
+    {
+      "name": "SE-native-source-audit.json",
+      "bytes": 15129,
+      "sha256": "d74660cf342954253d0d1514ab7d37ab524fd3d0f185eeabe1e66938d9b8a8ef"
+    },
+    {
+      "name": "SE-original-registration-results.json",
+      "bytes": 7428,
+      "sha256": "09bfdde4ba2a2909ca43c6ea4e941ee9bef29d9dcf3652dba60d2219734930fb"
+    },
+    {
+      "name": "SE-patch-build.json",
+      "bytes": 2045,
+      "sha256": "416f1be07fbddbf01f0876478aba3e70a904796b5d92c07c752ace9a55f8b8f1"
+    },
+    {
+      "name": "SE-progress.json",
+      "bytes": 2482,
+      "sha256": "7151cb097f448f40cda9140bcc4b1eeb6421ac6d25aa1940137948784340cda5"
+    },
+    {
+      "name": "SE-recovery-INF-finalization.json",
+      "bytes": 5290,
+      "sha256": "08d78128efd610200f7d1016a9e817e8db6a8874906f4d247d97a8a1d6749586"
+    },
+    {
+      "name": "SE-registration-before-package-restore.json",
+      "bytes": 7428,
+      "sha256": "09bfdde4ba2a2909ca43c6ea4e941ee9bef29d9dcf3652dba60d2219734930fb"
+    },
+    {
+      "name": "SE-registration-helper-build.json",
+      "bytes": 2260,
+      "sha256": "df87469aba699a5f7923efdd77d518001b7de6bb044bcd0e7bfa30059d5b3797"
+    },
+    {
+      "name": "SE-runtime-source-sha256.json",
+      "bytes": 5356,
+      "sha256": "84844442892ce86fd9c4c9b9141bafb8a10ac4bde33ff4d054e3f4aec4dbcae0"
+    },
+    {
+      "name": "SE-runtime-status.json",
+      "bytes": 2296,
+      "sha256": "e4549ca36fde5de83d0f3ef60d3216d7657e9c28dcfbd682078a49f1c5281c69"
+    },
+    {
+      "name": "SE-source-evidence-sha256.json",
+      "bytes": 2653,
+      "sha256": "8857366e99685d3a8a619dc2804c32c3c9dfe8ac455ba793e80d9c17c95af7eb"
+    },
+    {
+      "name": "SE-tests.json",
+      "bytes": 49689,
+      "sha256": "d2063c6de8bfaf9ed8fb9f7659ffe1ce52bffefda673309e9f322459f58c667e"
+    },
+    {
+      "name": "setup-identity-audit.json",
+      "bytes": 5759,
+      "sha256": "33dd4af1f612e6d39bb94adb626a5bb9d29eba79a7853a10694f9ef41e31810f"
+    },
+    {
+      "name": "setup-identity-source-sha256.json",
+      "bytes": 1099,
+      "sha256": "49c7ce9ef3f6e3c930f809348990c4342d4cd1b95a15396db99a468c0c1d0416"
+    },
+    {
+      "name": "source-evidence-sha256.json",
+      "bytes": 12689,
+      "sha256": "1eedebe081e0f3b748888e7194da2b7eda04369f6cf7a05a600d97ba7f65e3eb"
+    },
+    {
+      "name": "verify_package.py",
+      "bytes": 11449,
+      "sha256": "34cad454a75741328aa096452f646d9ff435f3caec8acc91ca467cde96741a8a"
+    },
+    {
+      "name": "Windows-98-386-EN.md",
+      "bytes": 21174,
+      "sha256": "ea732aa6d283d9328feeda29c8b85a0d4e4ff9688109fcb27da8c026f3ab9448"
+    },
+    {
+      "name": "Windows-98-386-ES.md",
+      "bytes": 22763,
+      "sha256": "873f1ae88d97ccfbfbffd43870588c6f7999c7e29e19722bda4004765587bf96"
+    },
+    {
+      "name": "Windows-98-SE-386-EN.md",
+      "bytes": 26131,
+      "sha256": "c5dfe27be84710fa13cc495143c6a18c4a1c638149f065b5fd5f4ec52131f9c8"
+    },
+    {
+      "name": "Windows-98-SE-386-ES.md",
+      "bytes": 28181,
+      "sha256": "6523dd5639423424c7bd79c4f666cc7ab99ff3ec745ec82129438aac858ce152"
+    },
+    {
+      "name": "Windows-Me-386-EN.md",
+      "bytes": 48790,
+      "sha256": "15e9755cc73ecaaa92c3c3d849540376c759107512526d736fed057b5f7ac0e9"
+    },
+    {
+      "name": "Windows-Me-386-ES.md",
+      "bytes": 51024,
+      "sha256": "ce78fbcb6813042f42231b7f294a6d2b3f62337d1ae26c1a8e873f5221428e0a"
+    }
+  ],
+  "SE_modified_original_instructions": 3,
+  "SE_changed_binary_bytes": 5,
+  "SE_isolated_cases": 50,
+  "SE_CAB_members_compared": 319,
+  "SE_original_and_output_ISO_hashes_rechecked": true,
+  "SE_v2_ISO_hash_rechecked": true,
+  "SE_v2_original_CABs_preserved": true,
+  "SE_v2_copy_recovery_verified": true,
+  "SE_v2_patched_SYSDM_copy_verified": false,
+  "FE_Me_host_FDI_cases": 12,
+  "FE_Me_original_DOS_EXTRACT_cases_on_386": 6,
+  "FE_Me_legacy_extraction_exact": true,
+  "copy_audit_source_hashes_rechecked": 9,
+  "startup_floppies_with_blank_identity_fields": 3,
+  "identity_defaults_absent_from_current_ISOs": true,
+  "identity_page_live_verified": false,
+  "SE_runtime_MSXML_ABI_cases": 1304,
+  "SE_runtime_MSJAVA_exchange_cases": 8256,
+  "SE_registration_helper_flow_cases": 46,
+  "SE_patched_MSXML_guest_S_OK_verified": true,
+  "SE_original_joint_repair_verified": false,
+  "SE_additional_DLLs": 7,
+  "SE_additional_CMPXCHG_instances": 22,
+  "SE_additional_semantic_cases": 22528,
+  "SE_total_runtime_incompatible_instances": 25,
+  "SE_additional_application_readback_verified": true,
+  "SE_complete_ISO_revision": 3,
+  "SE_complete_ISO_SHA256_verified": true,
+  "SE_complete_FDI_unchanged_members_compared": 523,
+  "SE_complete_DOS_EXTRACT_on_386_verified": true,
+  "SE_complete_fresh_Setup_tested": false
+}

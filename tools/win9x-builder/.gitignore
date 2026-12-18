@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.iso
+*.img
+*.ima
+*.cab
+*.vxd
+*.dll
+*.exe
+*.partial
+*-work/

@@ -1,0 +1,62 @@
+[
+  {
+    "namespace": "com\\ms\\xml\\dso",
+    "paths": [
+      "C:\\WINDOWS\\JAVA\\Packages\\PBVNHZBZ.ZIP"
+    ],
+    "verified": true,
+    "zip_entries": 48,
+    "class_files": 4,
+    "crc_failure": null
+  },
+  {
+    "namespace": "com\\ms\\xml\\om",
+    "paths": [
+      "C:\\WINDOWS\\JAVA\\Packages\\PBVNHZBZ.ZIP"
+    ],
+    "verified": true,
+    "zip_entries": 48,
+    "class_files": 10,
+    "crc_failure": null
+  },
+  {
+    "namespace": "com\\ms\\xml\\parser",
+    "paths": [
+      "C:\\WINDOWS\\JAVA\\Packages\\PBVNHZBZ.ZIP"
+    ],
+    "verified": true,
+    "zip_entries": 48,
+    "class_files": 19,
+    "crc_failure": null
+  },
+  {
+    "namespace": "com\\ms\\xml\\util",
+    "paths": [
+      "C:\\WINDOWS\\JAVA\\Packages\\PBVNHZBZ.ZIP"
+    ],
+    "verified": true,
+    "zip_entries": 48,
+    "class_files": 15,
+    "crc_failure": null
+  },
+  {
+    "namespace": "com\\ms\\dxmedia",
+    "paths": [
+      "C:\\WINDOWS\\JAVA\\Packages\\U331VRFJ.ZIP"
+    ],
+    "verified": true,
+    "zip_entries": 169,
+    "class_files": 169,
+    "crc_failure": null
+  },
+  {
+    "namespace": "com\\ms\\dxmedia\\rawcom",
+    "paths": [
+      "C:\\WINDOWS\\JAVA\\Packages\\U331VRFJ.ZIP"
+    ],
+    "verified": true,
+    "zip_entries": 169,
+    "class_files": 110,
+    "crc_failure": null
+  }
+]

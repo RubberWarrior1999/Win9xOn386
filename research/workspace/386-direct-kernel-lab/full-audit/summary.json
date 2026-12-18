@@ -1,0 +1,90 @@
+[
+  {
+    "system": "98fe",
+    "cabinet_count": 71,
+    "failed_cabinets": [],
+    "MZ_instances": 2176,
+    "unique_MZ_files": 2157,
+    "formats": {
+      "LE": 277,
+      "MZ": 33,
+      "": 70,
+      "NE": 575,
+      "PE": 1196,
+      "\u0002\u0000": 1,
+      "\ufffd\ufffd": 1,
+      "\u0000\u0000": 1,
+      "\ufffd-": 1,
+      "\u0016\ufffd": 1,
+      "W3": 1
+    },
+    "scan_errors": [],
+    "candidate_counts": {
+      "cmpxchg": 117,
+      "bswap": 756,
+      "xadd": 54
+    },
+    "scope": "All flat member starts in top-level distribution CAB files plus direct MZ files in source directories. Continued files are extracted from their starting cabinet. Nested cabinets, compressed W4 and runtime-generated installed containers require separate handling. Candidate opcode decoding is not proof of executed instructions.",
+    "NE_USE32_segment_flags_honored": true,
+    "non_cabinet_containers": []
+  },
+  {
+    "system": "98se",
+    "cabinet_count": 77,
+    "failed_cabinets": [],
+    "MZ_instances": 2410,
+    "unique_MZ_files": 2385,
+    "formats": {
+      "LE": 285,
+      "MZ": 37,
+      "": 71,
+      "NE": 584,
+      "PE": 1402,
+      "\u0002\u0000": 1,
+      "\ufffd\ufffd": 1,
+      "\u0000\u0000": 1,
+      "\ufffd-": 1,
+      "\u0016\ufffd": 1,
+      "W3": 1
+    },
+    "scan_errors": [],
+    "candidate_counts": {
+      "bswap": 915,
+      "cmpxchg": 168,
+      "xadd": 79
+    },
+    "scope": "All flat member starts in top-level distribution CAB files plus direct MZ files in source directories. Continued files are extracted from their starting cabinet. Nested cabinets, compressed W4 and runtime-generated installed containers require separate handling. Candidate opcode decoding is not proof of executed instructions.",
+    "NE_USE32_segment_flags_honored": true,
+    "non_cabinet_containers": []
+  },
+  {
+    "system": "me",
+    "cabinet_count": 25,
+    "failed_cabinets": [],
+    "MZ_instances": 2368,
+    "unique_MZ_files": 2348,
+    "formats": {
+      "MZ": 33,
+      "": 32,
+      "PE": 1567,
+      "NE": 486,
+      "LE": 229,
+      "W3": 1
+    },
+    "scan_errors": [],
+    "candidate_counts": {
+      "bswap": 723,
+      "cmpxchg": 208,
+      "xadd": 432
+    },
+    "scope": "All flat member starts in top-level distribution CAB files plus direct MZ files in source directories. Continued files are extracted from their starting cabinet. Nested cabinets, compressed W4 and runtime-generated installed containers require separate handling. Candidate opcode decoding is not proof of executed instructions.",
+    "NE_USE32_segment_flags_honored": true,
+    "non_cabinet_containers": [
+      {
+        "cab": "C:\\Users\\user\\Downloads\\winme-386-audit\\original\\WIN9X\\CATALOG.CAB",
+        "error": "",
+        "excluded_format": "ASN.1 SignedData container, not an MSCF cabinet"
+      }
+    ]
+  }
+]

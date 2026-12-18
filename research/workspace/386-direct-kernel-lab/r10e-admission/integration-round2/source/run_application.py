@@ -1,0 +1,159 @@
+"""One offscreen Me VM, Explorer shell, two native boots, one TCP client."""
+from pathlib import Path
+import sys,types,socket,struct,secrets,time
+E=Path(__file__).resolve().parents[2];sys.path.insert(0,str(E/'source'))
+from common import *
+from resources import require,sample
+sys.path.insert(0,str(B/'source'));from display_watchpoints import qualify
+tag=sys.argv[1];assert tag.startswith('me-apps-');case=E/'windows'/tag;prep=read(f'windows/{tag}/preparation.json');uid=bytes.fromhex(prep['run_id'])
+require('Me-original-application-and-delayed-paint',30_000_000)
+with(case/'run-started.json').open('x')as f:json.dump({'UID':uid.hex(),'observer_sha256':sha(E/'integration-round1/emulator-me-bind/app/86Box-win9x-profiler.exe'),'controller_sha256':sha(Path(__file__)),'one_VM':True,'new_information':'Delayed painting, original Street Chaves, actual call HRESULTs and generated-code observation; no Windows optimization'},f)
+vm=types.ModuleType('explorer_vm');vm.__file__=str(P.parent/'86box-eisa-master-local/vmctl.py')
+s=Path(vm.__file__).read_text().replace("str(R/'roms')","str(R.parent/'winme-386-audit/emulator70/roms')").replace("exe=R/'app/86Box-EISA-master.exe'",'exe=Path('+repr(str(E/'integration-round1/emulator-me-bind/app/86Box-win9x-profiler.exe'))+')').replace('creationflags=subprocess.CREATE_NO_WINDOW','creationflags=subprocess.CREATE_NO_WINDOW | subprocess.NORMAL_PRIORITY_CLASS').replace('env=os.environ.copy()','env=os.environ.copy();env["PATH"]='+repr(str(D/'emulator/app')+';')+'+env["PATH"];env["QT_PLUGIN_PATH"]='+repr(str(D/'emulator/app/plugins'))).replace('range(120)','range(600)');exec(compile(s,vm.__file__,'exec'),vm.__dict__)
+mailmod=types.ModuleType('explorer_mail');sys.modules[mailmod.__name__]=mailmod;exec(compile((D/'source/mailbox_r10d.py').read_text(),'same-signed-live-mailbox','exec'),mailmod.__dict__)
+vm.launch(case,False);c=vm.Client(case);c.sock.setsockopt(socket.IPPROTO_TCP,socket.TCP_NODELAY,1)
+def rpc(cmd):
+ c.f.write((cmd+'\n').encode());c.f.flush();r=json.loads(c.f.readline());assert r.get('ok'),r;return r
+class Back:
+ def read_phys(self,a,n):return bytes.fromhex(rpc(f'w9ram read {a} {n}')['data'])
+ def step(self,ms):return c.command(f'step {ms}')
+b=Back();watch=read('Me-actual-module-watches.json')['targets'];boots=[];outcome='pending_initialization';failure=None;shutdown=False;mail=None
+def screen(name):c.command('screenshot '+str(case/(name+'.png')))
+def service_control():
+ req=case/'control-request.json'
+ if not req.exists():return
+ import re
+ q=json.loads(req.read_text());assert q['UID']==uid.hex() and re.fullmatch('[0-9a-f]{16}',q['id']);ans=[]
+ for cmd in q['commands']:
+  if cmd=='screenshot':screen('control-screen');ans.append({'ok':True})
+  elif cmd in['info','regs']or re.fullmatch(r'key (?:down|up) 0x[0-9a-fA-F]{1,3}',cmd):ans.append(c.command(cmd))
+  else:ans.append({'ok':False,'rejected':cmd})
+ write(f'windows/{tag}/control-response-'+q['id']+'.json',{'UTC':now(),'commands':q['commands'],'responses':ans});req.rename(case/('control-processed-'+q['id']+'.json'))
+def dump_generator():
+
+ import gzip,collections
+
+ write(f'windows/{tag}/Me-loader-binding-live.json',rpc('ml stats'))
+
+ for command,name in [('w9g metadata','gangload-snapshots.json'),('w9t metadata','template-metadata.json'),('w9j metadata','recipe-profile.json'),('w9j coverage','copy-coverage.json'),('w9e metadata','buffer-contracts.json'),('w9h metadata','full-PF-scope.json')]:
+
+  write(f'windows/{tag}/'+name,rpc(command))
+
+ generated=rpc('w9u metadata');write(f'windows/{tag}/generated-objects.json',generated)
+
+ # Compressed, content-addressed bytes: no duplicate object binaries or RAM dump.
+
+ index={};pack=case/'generated-object-bytes.zlibpack';count=0
+
+ with pack.open('xb')as packed:
+
+  for row in generated['objects']:
+
+   content=bytearray()
+
+   for at in range(0,row['length'],8192):content.extend(bytes.fromhex(rpc(f"w9u read {row['index']} {at} {min(8192,row['length']-at)}")['data']))
+
+   digest=hashlib.sha256(content).hexdigest()
+
+   if digest not in index:
+
+    compressed=zlib.compress(content,9);index[digest]={'pack_offset':packed.tell(),'compressed_bytes':len(compressed),'bytes':len(content)};packed.write(compressed);assert zlib.decompress(compressed)==content
+
+   write(f"windows/{tag}/objects/retirement-{row['index']:04}.json",rpc(f"w9u retirement {row['index']}"))
+
+   write(f"windows/{tag}/objects/frequency-{row['index']:04}.json",rpc(f"w9u frequencies {row['index']}"))
+
+   row['content_sha256']=digest;count+=1
+
+ write(f'windows/{tag}/generated-objects.json',generated);write(f'windows/{tag}/generated-object-index.json',{'hashes':index,'pack_sha256':sha(pack),'objects':count,'compression_verified':True})
+
+ for command,field,name,batch in [('w9j copies','records','recipe-copies.jsonl.gz',32),('w9h events','records','full-generated-PF.jsonl.gz',16)]:
+
+  scope=read(f'windows/{tag}/'+('recipe-profile.json'if command.startswith('w9j')else'full-PF-scope.json'));n=scope['records'];out=case/name;written=0
+
+  with gzip.open(out,'wt',encoding='utf-8')as packed:
+
+   for at in range(0,n,batch):
+
+    for row in rpc(f'{command} {at} {batch}')[field]:packed.write(json.dumps(row)+'\n');written+=1
+
+  with gzip.open(out,'rt',encoding='utf-8')as check:assert sum(1 for line in check)==n==written
+
+ sys.path.insert(0,str(E/'integration-round1/source'));from export_handler_traces import export_handler_traces
+ traces=export_handler_traces(rpc,case,read(f'windows/{tag}/full-PF-scope.json'))
+ write(f'windows/{tag}/handler-trace-export.json',{'traces':traces,'export_complete':True,'UID':uid.hex()})
+ write(f'windows/{tag}/generator-dump-complete.json',{'UID':uid.hex(),'compressed_streams_verified':True,'objects':count,'ISO_modified':False})
+
+
+
+
+def dump_api(name):
+ meta=rpc('eapi metadata');rows=[]
+ for at in range(0,meta['records'],16):rows.extend(rpc(f'eapi records {at} 16')['records'])
+ write(f'windows/{tag}/'+name,{'UID':uid.hex(),'metadata':meta,'records':rows})
+try:
+ initial=c.command('info');assert initial['cpu_family']=='Am386DX'and initial['mem_kb']==32768 and len(initial['hdd'])==2
+ from ne_fastload import parse
+ mod=parse(Path(prep['modules']['dibeng.dll']['profile_host_copy']).read_bytes())
+ rpc(f"w9g config {mod['fastload_start']} {mod['fastload_length']if mod['fastload_enabled']else 0}")
+ for sg in mod['segments']:
+  if sg['file_start']:rpc(f"w9g segment {sg['index']} {sg['file_start']} {sg['file_body_size']} {sg['fixup_bytes']}")
+ rpc('ml on')
+ loc=mailmod.Locator(b,uid)
+ for tick in range(900):
+  b.step(1000);service_control()
+  if tick%10==0:
+   require('apps-startup',0);screen('startup-current');mail=loc.locate();write(f'windows/{tag}/locator.json',loc.events);print('Me app startup',c.command('info')['ms'],flush=True)
+   if mail is not None:break
+ if mail is None:raise RuntimeError('Native worker/mailbox not reached; classify startup/instrument before inferring Windows failure')
+ phases=[]
+ for phase in [1,2,3,7]:
+  for settle in range(120):
+   if loc.valid(mail,phase):break
+   b.step(20)
+  assert loc.valid(mail,phase),'Native phase transition not ready'
+  if phase==7:
+   addresses=struct.unpack('<6I',b.read_phys(mail+400*4,24));targets=[(0,addresses[0],4,1,2,-1),(1,addresses[1],3,-1,-1,1),(2,addresses[2],3,-1,-1,1),(3,addresses[3],4,-1,-1,-1),(4,addresses[4],3,-1,-1,2)]
+   for ident,addr,argc,s0,s1,out in targets:
+    if addr:rpc(f'eapi target {ident} {addr} {argc} {s0} {s1} {out}')
+   write(f'windows/{tag}/API-targets.json',{'UID':uid.hex(),'targets':targets,'names':['MessageBoxA','DirectDrawCreate','DirectSoundCreate','MessageBoxW','IDirectDraw.QueryInterface'],'provider_addresses_from_native_preflight':True,'guest_hooks':False})
+   rpc('eapi on')
+  rpc(f'w9j phase {phase}');rpc('w9p reset');rpc('w9p on');assert rpc('w9p stats')['enabled'];rpc(f'w9ram phase {mail} {uid.hex()} {phase}');done=False;last_stage=-1
+  for tick in range(800):
+   b.step(1000);service_control();data=b.read_phys(mail,4096);h=mailmod.header(data,uid);assert h,'Mailbox lifetime/identity changed'
+   stage=struct.unpack_from('<I',data,330*4)[0]
+   if phase==7 and stage!=last_stage:screen('game-stage'+str(stage));last_stage=stage
+   if h.done>=phase:done=True;break
+   if tick%20==0:
+    require('application-phase'+str(phase),0);print('Application phase',phase,'emu_seconds',tick,'stage',stage,flush=True);screen('active-current')
+  stats=rpc('w9p stats');assert stats['enabled'];screen('phase'+str(phase));(case/f'phase{phase}-mailbox.bin').write_bytes(data);phases.append({'phase':phase,'completed':done,'native_diagnostic_errors':struct.unpack_from('<I',data,24)[0],'counters':stats,'sites':qualify(c,stats,watch)});write(f'windows/{tag}/phase-results.json',phases);print('Application phase',phase,'completed',done,flush=True)
+  assert done,'Native phase timeout; not automatically a Windows failure'
+ # Wait for model inspection through a file, using this same client for any inputs.
+ screen('game-inspection');write(f'windows/{tag}/inspection-needed.json',{'UID':uid.hex(),'instruction':'Inspect game-inspection.png and earlier phase screenshots; release by matching inspected.json, or use the existing single-controller request queue for explicit keys.','phase':7})
+ for tick in range(900):
+  p=case/'inspected.json'
+  if p.exists():
+   decision=read(f'windows/{tag}/inspected.json');assert decision['UID']==uid.hex();break
+  b.step(1000);service_control()
+  if tick%20==0:
+   require('application-inspection-gate',0);screen('game-inspection-current');dump_api('API-inspection-current.json');print('Application inspection gate',tick,flush=True)
+ else:raise RuntimeError('Model inspection gate timed out, preserving evidence; no game success claim')
+ dump_api('API-final.json');rpc('eapi off');write(f'windows/{tag}/post-inspection-sites.json',{'stats':rpc('w9p stats'),'sites':qualify(c,rpc('w9p stats'),watch)});dump_generator()
+ assert loc.valid(mail,8);rpc(f'w9ram phase {mail} {uid.hex()} 8');ref=read('Me-native-shutdown-reference.json');assert sha(ref['screenshot'])==ref['screenshot_sha256']
+ for tick in range(240):
+  b.step(1000);service_control()
+  if tick%5==0:
+   screen('shutdown-current')
+   if sha(case/'shutdown-current.png')==ref['screenshot_sha256']:shutdown=True;break
+ outcome='application_trial_native_shutdown_verified'if shutdown else'native_shutdown_requested_not_verified'
+except Exception as ex:
+ failure={'type':type(ex).__name__,'error':str(ex)};outcome='instrument_or_native_test_pending_not_automatic_OS_failure';write(f'windows/{tag}/instrument-error.json',failure)
+finally:
+ try:
+  screen('final');result={'UTC':now(),'UID':uid.hex(),'outcome':outcome,'failure':failure,'native_shutdown_verified':shutdown,'one_VM_one_controller':True,'window_visible':False,'Windows_optimizations_applied':False,'game_binary_modified':False,'phases':locals().get('phases',[]),'two_existing_images_no_new_raw':True};write(f'windows/{tag}/results.json',result)
+  write('windows/fe-appdata-1/results.json',{'UTC':now(),'role':'Data volume in the Me test, not an FE boot','native_shutdown_verified':shutdown,'same_VM_result':str(case/'results.json'),'FE_functional_validation':False,'no_FE_Windows_binary_optimization':True})
+ finally:
+  try:c.command('quit')
+  except Exception:pass
+  c.close();sample('application-trial-closed',True)
+print('Application outcome',outcome,flush=True)

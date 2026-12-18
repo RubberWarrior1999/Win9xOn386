@@ -1,0 +1,131 @@
+{
+  "ISO_outputs": [
+    {
+      "system": "98fe",
+      "baseline": "C:\\Users\\user\\Downloads\\386-cpuid-dispatch\\baseline\\Windows 98 FE - 386 automatic CPU detection.iso",
+      "baseline_sha256": "fdf73fa3caf8ecc0ff2a3884281444ed573e4cdeb5cbb2d5a659d46177cd2cfd",
+      "output": "C:\\Users\\user\\Downloads\\Windows 98 FE - CPU family fallback v1.iso",
+      "output_sha256": "be6bd9f9d7b9214d994a0162c4d46a24f641ceb4d4a461edfe36fa67ea9e5c7f",
+      "output_bytes": 654901248,
+      "replacement_files": 2,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 5130,
+          "replacement_files": 2
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 5130,
+          "replacement_files": 2
+        }
+      ],
+      "embedded_startup_identity_blank": true,
+      "runtime_family_selection": true,
+      "family_5_plus": "original instructions",
+      "family_4_or_lower_or_no_CPUID": "historical compatibility fallback",
+      "full_fresh_Setup_and_guest_boot_tested": false,
+      "Drive_original_preserved": true
+    },
+    {
+      "system": "98se",
+      "baseline": "C:\\Users\\user\\Downloads\\386-cpuid-dispatch\\baseline\\Windows 98 SE - 386 complete patch v3.iso",
+      "baseline_sha256": "94648023328a565ccf221191313740d13a5dc803225ad3fa41273a026cf8a459",
+      "output": "C:\\Users\\user\\Downloads\\Windows 98 SE - CPU family fallback v1.iso",
+      "output_sha256": "a0beefaa64ec423abd0d5954f74672f411c299b8efb0c7cd6ee32961ed09e6f1",
+      "output_bytes": 657383424,
+      "replacement_files": 10,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 3540,
+          "replacement_files": 10
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 3540,
+          "replacement_files": 10
+        }
+      ],
+      "embedded_startup_identity_blank": true,
+      "runtime_family_selection": true,
+      "family_5_plus": "original instructions",
+      "family_4_or_lower_or_no_CPUID": "historical compatibility fallback",
+      "full_fresh_Setup_and_guest_boot_tested": false,
+      "Drive_original_preserved": true
+    },
+    {
+      "system": "me",
+      "baseline": "C:\\Users\\user\\Downloads\\386-cpuid-dispatch\\baseline\\Windows Me - 386 automatic CPU detection.iso",
+      "baseline_sha256": "19c2b697d7685b92cae71fa0a2926a070edf1dea328db4c987252e757bc8e1d3",
+      "output": "C:\\Users\\user\\Downloads\\Windows Me - CPU family fallback v1.iso",
+      "output_sha256": "c2403212b0768140d2bf4a63ee6250678ac637f0b55b6d04822a0e4052c2edca",
+      "output_bytes": 449157120,
+      "replacement_files": 10,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 952,
+          "replacement_files": 10
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 952,
+          "replacement_files": 10
+        }
+      ],
+      "embedded_startup_identity_blank": true,
+      "runtime_family_selection": true,
+      "family_5_plus": "original instructions",
+      "family_4_or_lower_or_no_CPUID": "historical compatibility fallback",
+      "full_fresh_Setup_and_guest_boot_tested": false,
+      "Drive_original_preserved": true
+    }
+  ],
+  "CPUID_guard_executions": 3404,
+  "native_PE_comparisons": 522,
+  "FDI_folder_member_instances": 1036,
+  "guard_entries": 106,
+  "full_fresh_Setup_tested": false,
+  "full_guest_boot_tested": false,
+  "existing_VM_disks_modified": false,
+  "original_Drive_ISOs_modified": false,
+  "source_sha256": [
+    {
+      "path": "build_cabinets.py",
+      "sha256": "69019a6f1d392cacd9bb33d613a27193c7383549f2ceac81bc1e734266f08c70"
+    },
+    {
+      "path": "build_isos.py",
+      "sha256": "406eabc0e25f05595ef7944c97070e2908d1f6bafc5f61bb7ba3ff646bfe4a24"
+    },
+    {
+      "path": "build_legacy.py",
+      "sha256": "9e3fd0c992b5bbf4a29b1adb8c99b72deabefc89989dabe39a4314752046db9e"
+    },
+    {
+      "path": "build_media_vmm.py",
+      "sha256": "fa42dd8027022a5d6aee70ae91894bd20f3a6391b157a6e49bd8ae9c5145bcbd"
+    },
+    {
+      "path": "build_pe.py",
+      "sha256": "5f8262114cc21e9678d7492f45d4e828f25e69a281c17516839bf97e8d25f7ad"
+    },
+    {
+      "path": "finalize.py",
+      "sha256": "80613dadae3e89f1c0b65046c66515f7a1eea28c4ac462a31708d2644e5b9e0e"
+    },
+    {
+      "path": "test_guards.py",
+      "sha256": "354f307d772b39e674a02e342f52afc68f1659c06abec8d74cc323be1e8ef4c7"
+    },
+    {
+      "path": "test_guards16.py",
+      "sha256": "73c0b7b2e7efca12f88f89f1523d6e2d708c1f74e134143d2c69d07115a2f5b3"
+    },
+    {
+      "path": "test_native.py",
+      "sha256": "2615b673e5ec1d35a1c4badd1b71704fdada835ed89dbf14ca415e095f76f83f"
+    }
+  ]
+}

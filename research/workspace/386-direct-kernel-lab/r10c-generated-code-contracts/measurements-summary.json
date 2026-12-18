@@ -1,0 +1,70 @@
+{
+  "profiles": [
+    {
+      "profile": "386",
+      "cpu_hz": 40000000,
+      "reverse_LODS32_model_cycles_saved": 1.0057141324626084,
+      "reverse_LODS16_model_cycles_saved": 1.0057141324626084,
+      "reverse_STOS_model_cycles_saved": 5.96723718594481,
+      "biased_exact10_model_cycles_saved": 1.9946663627175067,
+      "biased_exact10_PIT_old_median": 2236.0,
+      "biased_exact10_PIT_new_median": 2176.5,
+      "samples_AB_BA": 16,
+      "calls_per_sample": 1000,
+      "functional_approval": false
+    },
+    {
+      "profile": "dx2",
+      "cpu_hz": 66666666,
+      "reverse_LODS32_model_cycles_saved": -2.961269360416097,
+      "reverse_LODS16_model_cycles_saved": -2.961269360416097,
+      "reverse_STOS_model_cycles_saved": 1.9555552380106302,
+      "biased_exact10_model_cycles_saved": 0.0,
+      "biased_exact10_PIT_old_median": 628.0,
+      "biased_exact10_PIT_new_median": 628.0,
+      "samples_AB_BA": 16,
+      "calls_per_sample": 1000,
+      "functional_approval": false
+    },
+    {
+      "profile": "dx4",
+      "cpu_hz": 100000000,
+      "reverse_LODS32_model_cycles_saved": -3.017142397387825,
+      "reverse_LODS16_model_cycles_saved": -2.9333328863492745,
+      "reverse_STOS_model_cycles_saved": 1.927618753886666,
+      "biased_exact10_model_cycles_saved": 0.0,
+      "biased_exact10_PIT_old_median": 419.0,
+      "biased_exact10_PIT_new_median": 419.0,
+      "samples_AB_BA": 16,
+      "calls_per_sample": 1000,
+      "functional_approval": false
+    },
+    {
+      "profile": "am5x86",
+      "cpu_hz": 133333333,
+      "reverse_LODS32_model_cycles_saved": -3.0171423898449694,
+      "reverse_LODS16_model_cycles_saved": -3.0171423898449694,
+      "reverse_STOS_model_cycles_saved": 2.011428259896646,
+      "biased_exact10_model_cycles_saved": 0.0,
+      "biased_exact10_PIT_old_median": 315.0,
+      "biased_exact10_PIT_new_median": 315.0,
+      "samples_AB_BA": 16,
+      "calls_per_sample": 1000,
+      "functional_approval": false
+    },
+    {
+      "profile": "am5x86_160",
+      "cpu_hz": 160000000,
+      "reverse_LODS32_model_cycles_saved": -3.0841900062186656,
+      "reverse_LODS16_model_cycles_saved": -3.0841900062186656,
+      "reverse_STOS_model_cycles_saved": 2.011428264925217,
+      "biased_exact10_model_cycles_saved": 0.0,
+      "biased_exact10_PIT_old_median": 263.0,
+      "biased_exact10_PIT_new_median": 263.0,
+      "samples_AB_BA": 16,
+      "calls_per_sample": 1000,
+      "functional_approval": false
+    }
+  ],
+  "scope": "86Box interpreter PIT, independent private ROMs; not physical CPU or Windows speedup."
+}

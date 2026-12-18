@@ -1,0 +1,248 @@
+{
+  "format": "win9xon386-profile-v1",
+  "id": "me",
+  "display_name": "Windows Millennium Edition \u2014 English",
+  "source": {
+    "name": "Windows Me (101 - Retail Full).iso",
+    "bytes": 428832768,
+    "sha256": "147316e775bb7f9394f8847fced5a082920278a9244d8fa124010eff20a7783a"
+  },
+  "cabinet_directory": "WIN9X",
+  "installer": {
+    "path": "win9x/w9xsetup.bin",
+    "recipe": "patches/me-setup.json"
+  },
+  "components": [
+    {
+      "name": "1394bus.sys",
+      "recipe": "patches/me-1394bus-sys-3e3d88b55524.json",
+      "input_sha256": "f7b641e4be7970ad8ba2ece46586dc94fbe81354b05b9732a588d3ead2257f7e",
+      "output_sha256": "3e3d88b555244168109293042d23fc6806cb458277753584f6cdbc8aeb6af665"
+    },
+    {
+      "name": "acpi.sys",
+      "recipe": "patches/me-acpi-sys-838e68562624.json",
+      "input_sha256": "fd2395ce5730f6b536e9f9b4b62c1d08c57c11ad48204c8096e4d5abd2b0ef66",
+      "output_sha256": "838e685626243aa75218353114b92394d320940dd4548d9231722bc35e2994b4"
+    },
+    {
+      "name": "ks.sys",
+      "recipe": "patches/me-ks-sys-a01e6dacdd6f.json",
+      "input_sha256": "22cd9ed3044f276f2277904d7198233e62cc7eb3468939eda2be191571d1e49b",
+      "output_sha256": "a01e6dacdd6f4eb932509cc4f5b022b7d7e8c748769500900e6068c3fc880b95"
+    },
+    {
+      "name": "nic1394.sys",
+      "recipe": "patches/me-nic1394-sys-2ccdb054e317.json",
+      "input_sha256": "e898ef76287b0112b100edf8969c7622129dd44954a2e5e4b7e285ed79c5f416",
+      "output_sha256": "2ccdb054e31768d65ac9d69930077acea4054410b3e39812785ed4b7800d6bc9"
+    },
+    {
+      "name": "ohci1394.sys",
+      "recipe": "patches/me-ohci1394-sys-18d8e7bacba7.json",
+      "input_sha256": "a489e02d768002dd37c2937ce6944a683cac1298186a1809c3f2cdb6dbe44ddc",
+      "output_sha256": "18d8e7bacba7bed95e177e1548b18fffc8059f1432214839fcc848af47553bd0"
+    },
+    {
+      "name": "sbp2port.sys",
+      "recipe": "patches/me-sbp2port-sys-c8bdc626c06c.json",
+      "input_sha256": "3eeae7198e7017fb57602abda1f0423650142585bb968b0933eb89d760b903b6",
+      "output_sha256": "c8bdc626c06c5266ba599800713ac201b48953735df4ae5176b4ec7266f99de7"
+    },
+    {
+      "name": "61883.sys",
+      "recipe": "patches/me-61883-sys-b8a3425b1388.json",
+      "input_sha256": "073dc6201008af883e2d7ce5c3521797ec6c4c5aa68ae0a12510a39471571840",
+      "output_sha256": "b8a3425b13889496fd9363f726deb4666365d1c791ea0891cf1fa814765ae19e"
+    },
+    {
+      "name": "nvdisp.drv",
+      "recipe": "patches/me-nvdisp-drv-1212ed680025.json",
+      "input_sha256": "64997a63cf4d52cd5b846cf70eb925a49d92ee38cdce1194441a3c36f57b9d6b",
+      "output_sha256": "1212ed680025f24030695fd4bdaad4611f12de27b103ed5a46b15890174db4ee"
+    },
+    {
+      "name": "sonydcam.sys",
+      "recipe": "patches/me-sonydcam-sys-3e70b1833179.json",
+      "input_sha256": "9450b100b6923b1e398e2cfbebd016930519ba87513a36e4ba86e1d4fce2fa90",
+      "output_sha256": "3e70b1833179070b25fd4464c1cb6625971b549f940a1939bbc305a74f33896b"
+    },
+    {
+      "name": "pca200e.sys",
+      "recipe": "patches/me-pca200e-sys-7e881180ff8c.json",
+      "input_sha256": "0550b2a571b4d420fd8862395092d31d13a2a89d79bdd36d7f88789196d57635",
+      "output_sha256": "7e881180ff8c6ff003f357c7d434af085dd8966d8cb6135d79e8bad45efa3022"
+    },
+    {
+      "name": "ddraw.dll",
+      "recipe": "patches/me-ddraw-dll-124598ad7cb3.json",
+      "input_sha256": "2164418156075601244317c69afaeecef71b3d4c8bddc7a34460e5d183372e70",
+      "output_sha256": "124598ad7cb381d07bb0a92aeee3e742f545a1b891785195610e7056ca599823"
+    },
+    {
+      "name": "dibeng.dll",
+      "recipe": "patches/me-dibeng-dll-0b6272a247d9.json",
+      "input_sha256": "ae52625fe0b381aa41d5f9f2bee7e11faef2320c9362183366a3e81923cf725c",
+      "output_sha256": "0b6272a247d99f21eee9de8c5ab2c993fd4b12ad9440044b19224f7b09e652e5"
+    },
+    {
+      "name": "glu32.dll",
+      "recipe": "patches/me-glu32-dll-9bd71518128c.json",
+      "input_sha256": "564f53c97ce3044daafdb150e8b5de05716db72b85f90f2ba0096cd50aaa4560",
+      "output_sha256": "9bd71518128cb7571c7746d1cd874d6b9fc6f7fd2097b79cfa62ece277f43dfe"
+    },
+    {
+      "name": "kernel32.dll",
+      "recipe": "patches/me-kernel32-dll-4e19efef7945.json",
+      "input_sha256": "8fa6c29b7977af9f1b6c350de0fcd40be6da8e8a5ddefe6ea61dde76eb9888ff",
+      "output_sha256": "4e19efef794556346001c8f6bd3faac6a8e34b2e34b18fc5842890d57bb52ca6"
+    },
+    {
+      "name": "msdart32.dll",
+      "recipe": "patches/me-msdart32-dll-6048311ab1f4.json",
+      "input_sha256": "e40b8d072db9b987c0e5b7fa1c59fca40ccd749ec6a567629e8ddcebe41a682a",
+      "output_sha256": "6048311ab1f487fcb85557a143e6d179153d4b816900f61bc045497db206c95b"
+    },
+    {
+      "name": "msjava.dll",
+      "recipe": "patches/me-msjava-dll-743be1f9bbf8.json",
+      "input_sha256": "a8df9cccfcc6ff083ffa60b79c5adab6d93327411c3a5e233e37e468951a4310",
+      "output_sha256": "743be1f9bbf8d329eef489da9227c31d098d38eb5863d177655076771820dcf4"
+    },
+    {
+      "name": "msoert2.dll",
+      "recipe": "patches/me-msoert2-dll-076378327b5c.json",
+      "input_sha256": "a2d0b5e454a24a94284c57d819cdba7dd7ea05869edd6f16b3104749006304fa",
+      "output_sha256": "076378327b5c1d19cdf8c731862813b77e63f9e9a604151010daeaabff9bc409"
+    },
+    {
+      "name": "msxml.dll",
+      "recipe": "patches/me-msxml-dll-933014d39b97.json",
+      "input_sha256": "6debadd73a557d703cf10a924b3a2c22583a4a974a0a1474915dddfb85121bbd",
+      "output_sha256": "933014d39b97a80867f8273bb8007b5dc207104d2161ec985596c6798a105822"
+    },
+    {
+      "name": "mtxdm.dll",
+      "recipe": "patches/me-mtxdm-dll-f53f4e5f06eb.json",
+      "input_sha256": "775e204c7fe7dbf9e539f7e35f4a22f2fecd3d36cb5ea6fcd796a681b0ca27db",
+      "output_sha256": "f53f4e5f06ebe341cd258d9378e60f4ad2354d4108dda490a74ab1c5e2cff7c9"
+    },
+    {
+      "name": "odbc32.dll",
+      "recipe": "patches/me-odbc32-dll-bbb67806914a.json",
+      "input_sha256": "3c84f3ec4f2810b8b2745702ba3440975bc84a7ff52698d7dd9b4f7d140845e2",
+      "output_sha256": "bbb67806914ae5b9427c479780995d2c47855379e10b39bddd06359c2e352752"
+    },
+    {
+      "name": "qdv.dll",
+      "recipe": "patches/me-qdv-dll-13cac86aedb3.json",
+      "input_sha256": "dbd53ec0051c3d1c38d1b7394ca59cde8f681caafdfd5bcd043660001abf6a58",
+      "output_sha256": "13cac86aedb3621dcd32413e275e2e5acbc0f0c01a6f5db802bce4e5f52116a3"
+    },
+    {
+      "name": "qdvd.dll",
+      "recipe": "patches/me-qdvd-dll-cd1112b86036.json",
+      "input_sha256": "95577757398aa51e192d56d61f721d54031068e2c87cda124302ded4a22dfac2",
+      "output_sha256": "cd1112b860369152f7b10d7bc1ce0bad1624ce62e3d03d938b7dd64b3364bf66"
+    },
+    {
+      "name": "quartz.dll",
+      "recipe": "patches/me-quartz-dll-04a4d1c69459.json",
+      "input_sha256": "e57ebb2965e3a8185928864780e3ec14cb44299bc0740c5f6956353395cea376",
+      "output_sha256": "04a4d1c69459acf086df13ad2aa9e9317505a86fe0acbb1062bbb2d891be1941"
+    },
+    {
+      "name": "shlwapi.dll",
+      "recipe": "patches/me-shlwapi-dll-142f6a07450b.json",
+      "input_sha256": "d5bdee67255cae9d043b26abe0499b10c4a9adc70103eaf3850bd7357533a775",
+      "output_sha256": "142f6a07450b86644c0ee6b24b537e0850070c6f9af0591e01cc7cf22b79e391"
+    },
+    {
+      "name": "sqloledb.dll",
+      "recipe": "patches/me-sqloledb-dll-7b1ce35e1302.json",
+      "input_sha256": "138d8a2c7b43474013d405866eacb61f536eae196379189750bcae3d9e7239ec",
+      "output_sha256": "7b1ce35e1302a6a1c2b20c8bee5726adfd74207fe6c9236db84ea83d58c886ac"
+    },
+    {
+      "name": "wbemcomn.dll",
+      "recipe": "patches/me-wbemcomn-dll-824dae4dd328.json",
+      "input_sha256": "5ca93de134d6303c7dc93c01e480801029f0c6ce0c28f57cec5dd2f99a3b34b7",
+      "output_sha256": "824dae4dd3288739b2c269463ea88d5eff5063af4599154d406edb234c9a334e"
+    },
+    {
+      "name": "wmadmoe.dll",
+      "recipe": "patches/me-wmadmoe-dll-a7e9e3398454.json",
+      "input_sha256": "da527c7e0e60aa9419274e1472d9c6e1370c9de00f301278366b5a47412b360d",
+      "output_sha256": "a7e9e33984549a961956f4a82b80eeb38731f27e8274919efab5e9e93d2e6cc5"
+    },
+    {
+      "name": "wmpvis.dll",
+      "recipe": "patches/me-wmpvis-dll-19b91df737c1.json",
+      "input_sha256": "eac333bf03df2b79a42e3294a992a95f5579ade6c7d4c8d61507702cb869b986",
+      "output_sha256": "19b91df737c1078a76d1f3c675e9c47830c3e6e0d970773cc89944d47f39ad0f"
+    },
+    {
+      "name": "rt.sys",
+      "recipe": "patches/me-rt-sys-be7040f93465.json",
+      "input_sha256": "9da73f3b1e012dc572d1ff3ca215f817fbb53fdbcccf1dd72fa9e8d8d3bcf866",
+      "output_sha256": "be7040f93465fadc2e3cd9ce4574debf1ce71e676310482c5a6c92acd84da084"
+    },
+    {
+      "name": "tcpip.sys",
+      "recipe": "patches/me-tcpip-sys-9fd6f0089a35.json",
+      "input_sha256": "92dc04cba0e4e919189cce47059853649bde4a7f03916feef17d98412d1579f1",
+      "output_sha256": "9fd6f0089a3510c12dd3b1e79a960343bdb2850a40dc409b99a2e1c8b46b3a4e"
+    },
+    {
+      "name": "diskvsd.vxd",
+      "recipe": "patches/me-diskvsd-vxd-52a244550fba.json",
+      "input_sha256": "a54ed42559445fff19adf8b2571d4ffd773d8f616ffee17b145510273d865be2",
+      "output_sha256": "52a244550fba4fc28514912031bd1c49a9c56f3d94f01096d7c3ad23954bf78d"
+    },
+    {
+      "name": "ntkern.vxd",
+      "recipe": "patches/me-ntkern-vxd-c2defa5d250d.json",
+      "input_sha256": "ab2d01dd05f9dbd3c09970c4b69702826701c166684a53b72f221ee19a66b950",
+      "output_sha256": "c2defa5d250def9b72032c322b58f7e35eb83c482db2b249fdb49cdb23bee956"
+    },
+    {
+      "name": "vmm32.vxd",
+      "recipe": "patches/me-vmm32-vxd-3dcc23ee16c3.json",
+      "input_sha256": "f5720b38b4aa0eb18d107784242b8f284de00a172570927547ce145b9a4966af",
+      "output_sha256": "3dcc23ee16c3d3c9ce1e2ae2f2cb8229f24b1ae31c31c2264452a508398c72cc"
+    },
+    {
+      "name": "sysdm.cpl",
+      "recipe": "patches/me-sysdm-cpl-2bb297d1278c.json",
+      "input_sha256": "53ae48ec56ffe55a0d1af41090e64e704ed725d0d26bd9704d7360df06d2ba8f",
+      "output_sha256": "2bb297d1278c041b6bf2574293adc2028c3eab5310cee853e74dcb50e012c7df"
+    }
+  ],
+  "boot": {
+    "bytes": 1474560,
+    "sha256": "ca17111635ac3ba9864eb119fa5dfcc790cd554b1d7d16c36ad81c8dcd2764a9",
+    "media": 2,
+    "load_segment": 0,
+    "load_sectors": 1,
+    "construction": "boot/me.json",
+    "origin": "Reconstructed from native EBD files and FORMAT.COM in this exact original ISO"
+  },
+  "status": "experimental-host-verified",
+  "validation": {
+    "component_recipes": true,
+    "original_ISO_build": true,
+    "boot": false,
+    "clean_install": false
+  },
+  "iso": {
+    "volume_id": "WINME_386",
+    "epoch": "2000-09-14T00:00:00Z"
+  },
+  "opaque_cabinets": {
+    "CATALOG.CAB": {
+      "bytes": 2033798,
+      "sha256": "51408fc59a8100c23bffa6eaca1156404eb12828d29c500820991079ddd32c73",
+      "kind": "Opaque original catalog, not an MSCF cabinet"
+    }
+  }
+}

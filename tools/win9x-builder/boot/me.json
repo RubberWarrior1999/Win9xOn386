@@ -1,0 +1,69 @@
+{
+  "format": "win9xon386-startup-v1",
+  "description": "Native Windows Me Emergency Boot Disk kernel; ATAPI CD support. Windows bytes are extracted from the verified original ISO, never embedded.",
+  "inputs": {
+    "WIN9X/BASE2.CAB": {
+      "bytes": 2239963,
+      "sha256": "2e6dbb0ce0c2c7de7519d05c62f939006b6bd5b56beffde36bbc46ed5672616e"
+    },
+    "WIN9X/FORMAT.COM": {
+      "bytes": 49415,
+      "sha256": "e82a815532a22c67932c42b6a801e58a0eadf35beb7adb901e659ab9c0be3f21"
+    }
+  },
+  "template": {
+    "input": "FORMAT.COM",
+    "offset": 14200,
+    "sha256": "fc6a7cf803942f88d732e0685b2f13cdea1cad814f985b72356c9c3f6708408b"
+  },
+  "files": [
+    {
+      "name": "IO.SYS",
+      "cabinet": "BASE2.CAB",
+      "member": "winboot.ebd",
+      "attributes": 39,
+      "bytes": 116736,
+      "sha256": "49a2ce38c36435c48fb1196ae4a3585b40bc475a9ac408d00b66accdc1b79632"
+    },
+    {
+      "name": "COMMAND.COM",
+      "cabinet": "BASE2.CAB",
+      "member": "command.ebd",
+      "attributes": 32,
+      "bytes": 93040,
+      "sha256": "1a098dd8a6b8d2bc288e199ad73da46a4cea1e23e5d2882691f277dd4abe0ece"
+    },
+    {
+      "name": "OAKCDROM.SYS",
+      "cabinet": "BASE2.CAB",
+      "member": "oakcdrom.sys",
+      "attributes": 32,
+      "bytes": 41302,
+      "sha256": "271741afed904996a5ab9c269c44af367e9eccd1976ec972e04a5c5ddf5edfc5"
+    },
+    {
+      "name": "MSCDEX.EXE",
+      "cabinet": "BASE2.CAB",
+      "member": "mscdex.exe",
+      "attributes": 32,
+      "bytes": 25473,
+      "sha256": "6bc3f4c4beb693e99ce119444bd4052014cbc9b2c7495791eaa9ff89c26c9217"
+    },
+    {
+      "name": "MSDOS.SYS",
+      "text": "[Options]\r\nBootGUI=0\r\nLogo=0\r\n",
+      "attributes": 39
+    },
+    {
+      "name": "CONFIG.SYS",
+      "text": "DEVICE=OAKCDROM.SYS /D:MSCD001\r\nFILES=60\r\nBUFFERS=20\r\nDOS=HIGH\r\nSTACKS=9,256\r\nLASTDRIVE=Z\r\n",
+      "attributes": 32
+    },
+    {
+      "name": "AUTOEXEC.BAT",
+      "text": "@ECHO OFF\r\nPATH=A:\\;R:\\WIN9X\r\nMSCDEX.EXE /D:MSCD001 /L:R\r\nECHO WIN9XON386 DOS READY\r\nIF NOT EXIST R:\\WIN9X\\SETUP.EXE GOTO NOCD\r\nSET TEMP=C:\\\r\nSET TMP=C:\\\r\nR:\\WIN9X\\SETUP.EXE /NM /IS /IE\r\nGOTO END\r\n:NOCD\r\nECHO Insert the Win9xOn386 CD and run R:\\WIN9X\\SETUP.EXE /NM\r\n:END\r\n",
+      "attributes": 32
+    }
+  ],
+  "output_sha256": "ca17111635ac3ba9864eb119fa5dfcc790cd554b1d7d16c36ad81c8dcd2764a9"
+}

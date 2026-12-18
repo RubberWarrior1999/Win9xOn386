@@ -1,0 +1,55 @@
+name: Portable tools
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-test.txt
+      - run: python -m unittest discover -s tests -v
+      - run: python tools/verify_publication.py
+
+  windows-builder:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r tools/win9x-builder/requirements.txt
+      - run: python -m unittest discover -s tools/win9x-builder -v
+
+  standalone-exe:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.14'
+      - run: python -m pip install -r tools/win9x-builder/requirements-build.txt
+      - run: python tools/win9x-builder/freeze.py --output "${{ runner.temp }}/Win9xOn386"
+      - shell: pwsh
+        run: |
+          $exe = "${{ runner.temp }}/Win9xOn386/dist/Win9xOn386.exe"
+          $report = "${{ runner.temp }}/Win9xOn386/SELF-TEST.json"
+          $env:PATH = "$env:SystemRoot\System32;$env:SystemRoot"
+          Remove-Item Env:PYTHONPATH -ErrorAction SilentlyContinue
+          $env:PYTHONNOUSERSITE = '1'
+          $env:PYTHONHOME = 'C:\no-external-python-for-Win9xOn386'
+          $p = Start-Process -FilePath $exe -ArgumentList '--self-test-report', $report -Wait -PassThru
+          if (Test-Path -LiteralPath $report) { Get-Content -LiteralPath $report }
+          if ($p.ExitCode -ne 0) { throw 'Standalone self-test failed' }
+          $result = Get-Content -LiteralPath $report -Raw | ConvertFrom-Json
+          if (!$result.success -or !$result.frozen -or $result.skipped -ne 0) { throw 'Incomplete standalone validation' }
+          Get-Content -LiteralPath $report
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Win9xOn386-windows-x64
+          path: |
+            ${{ runner.temp }}/Win9xOn386/dist/Win9xOn386.exe
+            ${{ runner.temp }}/Win9xOn386/SELF-TEST.json

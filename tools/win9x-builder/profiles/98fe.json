@@ -1,0 +1,135 @@
+{
+  "format": "win9xon386-profile-v1",
+  "id": "98fe",
+  "display_name": "Windows 98 First Edition \u2014 English",
+  "source": {
+    "name": "en_windows_98_first_edition_x86_dvd.iso",
+    "bytes": 654219264,
+    "sha256": "108a40512f0c897697e31b4127dc1335b32a3d86cf637162552ae5e1556868fa"
+  },
+  "cabinet_directory": "WIN98",
+  "installer": {
+    "path": "win98/w98setup.bin",
+    "recipe": "patches/98fe-setup.json"
+  },
+  "components": [
+    {
+      "name": "acpi.sys",
+      "recipe": "patches/98fe-acpi-sys-5a1c30faf83c.json",
+      "input_sha256": "5334e1f7633f40c2e484f642ab46d194a11b27423714757bc20cf12f2d716875",
+      "output_sha256": "5a1c30faf83c3675363b758c38778edc7dae198ef92ddd3f11e984c4193943bd"
+    },
+    {
+      "name": "neom.drv",
+      "recipe": "patches/98fe-neom-drv-2f97320bc742.json",
+      "input_sha256": "b4d95b641b8c36490fbb42062568cf9ee8f57f8a6f9d3a634ee53e5fa35e5224",
+      "output_sha256": "2f97320bc742c35bc4b577f5d41a991fca62d09c121fd5d67cd59860d575e87c"
+    },
+    {
+      "name": "1394bus.sys",
+      "recipe": "patches/98fe-1394bus-sys-b37111398c61.json",
+      "input_sha256": "94813b61df9286e115a61df6d850aa811c1ee590b29398ac9ca370e6b98313b2",
+      "output_sha256": "b37111398c610298e55f6b48cfea79dab0e1b5f61645bcaa36a58716d70c906a"
+    },
+    {
+      "name": "aha894x.sys",
+      "recipe": "patches/98fe-aha894x-sys-c38d84727686.json",
+      "input_sha256": "0152bae2152156764f1550164e66e5ef5661d46174dcf56a41e7b9b883cf787a",
+      "output_sha256": "c38d8472768637930ceaca9b3f0c4e644f3e556f764d68fc4d4e149b42c76434"
+    },
+    {
+      "name": "ohci1394.sys",
+      "recipe": "patches/98fe-ohci1394-sys-1d718074b23d.json",
+      "input_sha256": "a663580aae92a1d4bae4f880d783d0aaba2085eb8e91411e3cf6fe1633a53b30",
+      "output_sha256": "1d718074b23d09afd7c53e96c581cd2a4b5b7cff957376f8756557c355fc0e0f"
+    },
+    {
+      "name": "tilynx.sys",
+      "recipe": "patches/98fe-tilynx-sys-a512040af3fc.json",
+      "input_sha256": "da3b207f0788e939bb2be69bc6d5465e1d89147296b29b72f064e1911fd0c5a0",
+      "output_sha256": "a512040af3fca7ae7734bb6f6886e5bdae8bd8c1e49a9395df3ad8cd30ebe5f2"
+    },
+    {
+      "name": "pca200e.sys",
+      "recipe": "patches/98fe-pca200e-sys-7e881180ff8c.json",
+      "input_sha256": "0550b2a571b4d420fd8862395092d31d13a2a89d79bdd36d7f88789196d57635",
+      "output_sha256": "7e881180ff8c6ff003f357c7d434af085dd8966d8cb6135d79e8bad45efa3022"
+    },
+    {
+      "name": "sysdm.cpl",
+      "recipe": "patches/98fe-sysdm-cpl-269f1335a311.json",
+      "input_sha256": "80fe05c587784e6495b56d478619623b2891809bb6ea74e3b27a6829e130baf6",
+      "output_sha256": "269f1335a311a7df2a6b25958bdbe76ca9685ceeb2df807b94fcd2c28c09904c"
+    },
+    {
+      "name": "ddraw.dll",
+      "recipe": "patches/98fe-ddraw-dll-20e25444806e.json",
+      "input_sha256": "a9ee036ab2f60d8f22c06408c80f479021e7b7430699425277091ed8d401579d",
+      "output_sha256": "20e25444806eaea2d8b708cb240604b0ea9efac59050bed26d89b27ee90c4382"
+    },
+    {
+      "name": "dibeng.dll",
+      "recipe": "patches/98fe-dibeng-dll-a4f57d46b07c.json",
+      "input_sha256": "b7c0b676cd8c9960da4c53deae8de846d1251e9534ef4e4b2f05c988306dd2bd",
+      "output_sha256": "a4f57d46b07cc756d79e4c2e4319dfb823c7337b9e9b095ea3946c90e3cdb82a"
+    },
+    {
+      "name": "glu32.dll",
+      "recipe": "patches/98fe-glu32-dll-e17a97051d3d.json",
+      "input_sha256": "51c5510b4299a39e74b7dd91d619b9baa5484d9fc94820791a1d299e4e0beb36",
+      "output_sha256": "e17a97051d3df644fc7b4ed153827f9830b8b3cf8e58234918c52349b21099a3"
+    },
+    {
+      "name": "qdv.dll",
+      "recipe": "patches/98fe-qdv-dll-6bbcf9179284.json",
+      "input_sha256": "adb0a1d7fb3e2cd9179e790cd90a3d9fc5d65e648815011da24a031efcb714d4",
+      "output_sha256": "6bbcf91792848450d6379049f38ac5ac12d3d30ccb68f30b6816ffb53b79e474"
+    },
+    {
+      "name": "qdvd.dll",
+      "recipe": "patches/98fe-qdvd-dll-382cbf934c0f.json",
+      "input_sha256": "76318b85da2aa86462f4132fd3990557a4132c06ab87d05037deae6dfc448cbf",
+      "output_sha256": "382cbf934c0f52c89daa4aaaa8cb684144cd0c64aeda8e0c56e0e4f6e702cf7c"
+    },
+    {
+      "name": "quartz.dll",
+      "recipe": "patches/98fe-quartz-dll-ff4da22327d8.json",
+      "input_sha256": "76bc0c4f6c0372ea4952c39e787bd5971ae6d85f6474405192f01dcf9b5f7965",
+      "output_sha256": "ff4da22327d811412bbc2f8b466909f1be4dee44645b5cbebea5d19ab67ea4a0"
+    },
+    {
+      "name": "ntkern.vxd",
+      "recipe": "patches/98fe-ntkern-vxd-afa31530faef.json",
+      "input_sha256": "2feadb0da9cca62dceb0d326e32e59c685d424f3b3488ace05f5314ea5f98f60",
+      "output_sha256": "afa31530faefe824df5e24ba6e870c15442a26a352ef691dbaeea3e8f551030d"
+    },
+    {
+      "name": "wbemcomn.dll",
+      "recipe": "patches/98fe-wbemcomn-dll-55111711cbfe.json",
+      "input_sha256": "d5b96f253be82f2a1b267237d797ce2331865b9eeefbd84233b2453f705d83f4",
+      "output_sha256": "55111711cbfefa0935c20d36de600ee8e4b8097a698ac303f6d5d620e9070d05"
+    }
+  ],
+  "boot": {
+    "media": 2,
+    "bytes": 1474560,
+    "sha256": "317c5cc51a7080e8d797b497316f7d361fad0029bac864e4ec9cba44cf28f7b7",
+    "load_segment": 0,
+    "load_sectors": 1,
+    "origin": "Preserved from this exact original ISO"
+  },
+  "status": "experimental-host-verified-staged",
+  "validation": {
+    "component_recipes": true,
+    "original_ISO_build": true,
+    "boot": false,
+    "clean_install": false,
+    "reason": "Complete user-supplied ISO certified; all original CABs identical to prior native-FDI qualification; complete ISO built through public resume_master and fully read back",
+    "native_FDI_components": true,
+    "single_pass_full_Builder": false
+  },
+  "iso": {
+    "volume_id": "WIN98FE_386",
+    "epoch": "2000-09-14T00:00:00Z"
+  }
+}

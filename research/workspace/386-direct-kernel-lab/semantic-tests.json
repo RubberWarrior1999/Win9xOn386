@@ -1,0 +1,34 @@
+{
+  "tcpip_dead_return_comparisons": 3456,
+  "helpers": [
+    {
+      "name": "increment",
+      "native_hex": "b801000000f00fc10140c3",
+      "replacement_hex": "9cfa528b0183c001f0ff019c5a81e2fffdfffff644240502740681ca00020000895424045a9dc3",
+      "comparisons": 3456,
+      "scope": "Unicorn instruction semantics, all GPRs, EFLAGS including incoming IF and memory. CLI helpers assume a single CPU and normal maskable interrupts."
+    },
+    {
+      "name": "decrement",
+      "native_hex": "b8fffffffff00fc10148c3",
+      "replacement_hex": "9cfa528b0183c0fff0ff099c5a81e2fffdfffff644240502740681ca00020000895424045a9dc3",
+      "comparisons": 3456,
+      "scope": "Unicorn instruction semantics, all GPRs, EFLAGS including incoming IF and memory. CLI helpers assume a single CPU and normal maskable interrupts."
+    },
+    {
+      "name": "exchange_add",
+      "native_hex": "8bc2f00fc101c3",
+      "replacement_hex": "9cfa528b01f001119c5a81e2fffdfffff644240502740681ca00020000895424045a9dc3",
+      "comparisons": 3456,
+      "scope": "Unicorn instruction semantics, all GPRs, EFLAGS including incoming IF and memory. CLI helpers assume a single CPU and normal maskable interrupts."
+    }
+  ],
+  "total_comparisons": 13824,
+  "decrement_naive_ADD_minus_one_counterexample": {
+    "memory_before": 1,
+    "native_EFLAGS": "0x247",
+    "naive_EFLAGS": "0x257",
+    "difference": "AF differs; do not blindly replace DEC semantics with ADD -1"
+  },
+  "limitations": "No full Windows/86Box boot, SMP/NMI/DMA test, timing benchmark, page-fault or exception-unwind proof."
+}

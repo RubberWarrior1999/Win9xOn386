@@ -1,0 +1,44 @@
+{
+  "modules_with_raw_BSWAP_candidates": 280,
+  "raw_BSWAP_starts": 1895,
+  "confirmed_BSWAP_starts": 887,
+  "pair_windows": 697,
+  "same_register_pair_windows": 647,
+  "kinds": {
+    "shift conjugation": 2,
+    "memory/exception-crossing pair": 632,
+    "independent intervening operations": 15,
+    "general register transform": 45,
+    "adjacent cancellation": 3
+  },
+  "windows_crossing_fault_checkpoints": 645,
+  "confirmed_pair_windows": 309,
+  "new_fusions_integrated": 0,
+  "priority_modules": [
+    {
+      "names": [
+        "dibeng.dll"
+      ],
+      "sha256": "b7c0b676cd8c9960da4c53deae8de846d1251e9534ef4e4b2f05c988306dd2bd",
+      "pairs": 10,
+      "confirmed_pairs": 0
+    },
+    {
+      "names": [
+        "dibeng.dll"
+      ],
+      "sha256": "ae52625fe0b381aa41d5f9f2bee7e11faef2320c9362183366a3e81923cf725c",
+      "pairs": 10,
+      "confirmed_pairs": 0
+    },
+    {
+      "names": [
+        "tcpip.sys"
+      ],
+      "sha256": "92dc04cba0e4e919189cce47059853649bde4a7f03916feef17d98412d1579f1",
+      "pairs": 3,
+      "confirmed_pairs": 0
+    }
+  ],
+  "counts": "Globally unique source hashes; overlapping windows are not independent optimization sites. No NT4/XP/2003 inference is treated as a Win9x proof."
+}

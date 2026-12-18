@@ -1,0 +1,60 @@
+{
+  "date_client": "2026-12-03",
+  "purpose": "Additional exception-equivalence audit, not a new Windows patch release",
+  "boolean_alternatives": 171703,
+  "conditional_synchronous_boolean_alternatives": 31225,
+  "conditional_strong_boundary_alternatives": 701,
+  "BSWAP_pair_windows": 697,
+  "BSWAP_endpoint_cancellation_counterexamples": 628,
+  "BSWAP_boundary_confirmed_counterexamples": 295,
+  "old_boolean_shapes_with_fewer_retirements": 27367,
+  "old_boolean_first_TF_counterexamples": 16247,
+  "same_boundary_MOVZX_candidates": 1372,
+  "MOVZX_strong_boundaries": 7,
+  "MOVZX_machine_tests": {
+    "equal_full_TF_trace_comparisons": 792,
+    "equal_post_window_fault_comparisons": 792,
+    "equal_fetch_fault_comparisons": 88,
+    "equal_real_next_instruction_fault_comparisons": 126
+  },
+  "new_OS_binaries_or_ISO_modified": 0,
+  "new_Windows_boot_tests": 0,
+  "windows_visible_during_tests": false,
+  "timing": [
+    {
+      "cpu": "386",
+      "old_PIT_median": 1311.5,
+      "new_PIT_median": 1282.0,
+      "harness_time_reduction_percent": 2.2493328250095312,
+      "derived_interpreter_cycles_saved_per_call": 0.9889522302548983,
+      "executable_sha256": "fe68700e270ef79b6618a9b74864220e03fdc38512c76dc6aa1be2f216d55516"
+    },
+    {
+      "cpu": "dx2",
+      "old_PIT_median": 324.0,
+      "new_PIT_median": 324.0,
+      "harness_time_reduction_percent": 0.0,
+      "derived_interpreter_cycles_saved_per_call": 0.0,
+      "executable_sha256": "fe68700e270ef79b6618a9b74864220e03fdc38512c76dc6aa1be2f216d55516"
+    },
+    {
+      "cpu": "dx4",
+      "old_PIT_median": 217.0,
+      "new_PIT_median": 217.0,
+      "harness_time_reduction_percent": 0.0,
+      "derived_interpreter_cycles_saved_per_call": 0.0,
+      "executable_sha256": "fe68700e270ef79b6618a9b74864220e03fdc38512c76dc6aa1be2f216d55516"
+    },
+    {
+      "cpu": "am5x86",
+      "old_PIT_median": 163.0,
+      "new_PIT_median": 163.0,
+      "harness_time_reduction_percent": 0.0,
+      "derived_interpreter_cycles_saved_per_call": 0.0,
+      "executable_sha256": "fe68700e270ef79b6618a9b74864220e03fdc38512c76dc6aa1be2f216d55516"
+    }
+  ],
+  "Python": "3.14.7",
+  "z3": "5.4.1.0 145c0c51570a357cc558ce898ce77573ba9d4fbf 145c0c5",
+  "capstone": "5.0.7"
+}

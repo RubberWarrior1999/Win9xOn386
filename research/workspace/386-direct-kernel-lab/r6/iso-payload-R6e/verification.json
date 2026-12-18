@@ -1,0 +1,123 @@
+[
+  {
+    "system": "98fe",
+    "revision": "R6e",
+    "ISO": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R6e experimental.iso",
+    "expected_latest_prototypes": {
+      "glu32.dll": "e17a97051d3df644fc7b4ed153827f9830b8b3cf8e58234918c52349b21099a3",
+      "acpi.sys": "5a1c30faf83c3675363b758c38778edc7dae198ef92ddd3f11e984c4193943bd",
+      "wbemcomn.dll": "55111711cbfefa0935c20d36de600ee8e4b8097a698ac303f6d5d620e9070d05",
+      "1394bus.sys": "b37111398c610298e55f6b48cfea79dab0e1b5f61645bcaa36a58716d70c906a"
+    },
+    "CABs_compared_directly_with_ISO_bytes": [
+      "BASE5.CAB",
+      "DRIVER20.CAB",
+      "WIN98_31.CAB",
+      "WIN98_58.CAB"
+    ],
+    "extracted_payloads": [
+      {
+        "module": "acpi.sys",
+        "sha256": "5a1c30faf83c3675363b758c38778edc7dae198ef92ddd3f11e984c4193943bd",
+        "expected_sha256": "5a1c30faf83c3675363b758c38778edc7dae198ef92ddd3f11e984c4193943bd"
+      },
+      {
+        "module": "1394bus.sys",
+        "sha256": "b37111398c610298e55f6b48cfea79dab0e1b5f61645bcaa36a58716d70c906a",
+        "expected_sha256": "b37111398c610298e55f6b48cfea79dab0e1b5f61645bcaa36a58716d70c906a"
+      },
+      {
+        "module": "glu32.dll",
+        "sha256": "e17a97051d3df644fc7b4ed153827f9830b8b3cf8e58234918c52349b21099a3",
+        "expected_sha256": "e17a97051d3df644fc7b4ed153827f9830b8b3cf8e58234918c52349b21099a3"
+      },
+      {
+        "module": "wbemcomn.dll",
+        "sha256": "55111711cbfefa0935c20d36de600ee8e4b8097a698ac303f6d5d620e9070d05",
+        "expected_sha256": "55111711cbfefa0935c20d36de600ee8e4b8097a698ac303f6d5d620e9070d05"
+      }
+    ],
+    "failures": [],
+    "scope": "FDI operates on the independently expected final CAB chain; every CAB FDI reads is compared byte-for-byte by hash with its actual ISO extent. This independently detects stale CAB selection, beyond the ISO builder comparing against its own replacement list."
+  },
+  {
+    "system": "98se",
+    "revision": "R6e",
+    "ISO": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R6e experimental.iso",
+    "expected_latest_prototypes": {
+      "glu32.dll": "f672cc8408e3a781cb60d29a58aeb775dc74c1d9670997da1d592b5dfb8d6a01",
+      "acpi.sys": "ce2ff5506fd603828d227499de4517969e1830f50873e0ee205fda40d225e5dc",
+      "wbemcomn.dll": "b6ef3604d3f788b3745fc4549b408a7123b3d6c431bbd2029a23b4e825a9f5b2",
+      "1394bus.sys": "50041cf8bd1574d8aac53eb3ad0bca49b6ea2782a20cf6a4960851b0cbec66ce"
+    },
+    "CABs_compared_directly_with_ISO_bytes": [
+      "BASE5.CAB",
+      "WIN98_30.CAB",
+      "WIN98_65.CAB"
+    ],
+    "extracted_payloads": [
+      {
+        "module": "1394bus.sys",
+        "sha256": "50041cf8bd1574d8aac53eb3ad0bca49b6ea2782a20cf6a4960851b0cbec66ce",
+        "expected_sha256": "50041cf8bd1574d8aac53eb3ad0bca49b6ea2782a20cf6a4960851b0cbec66ce"
+      },
+      {
+        "module": "acpi.sys",
+        "sha256": "ce2ff5506fd603828d227499de4517969e1830f50873e0ee205fda40d225e5dc",
+        "expected_sha256": "ce2ff5506fd603828d227499de4517969e1830f50873e0ee205fda40d225e5dc"
+      },
+      {
+        "module": "glu32.dll",
+        "sha256": "f672cc8408e3a781cb60d29a58aeb775dc74c1d9670997da1d592b5dfb8d6a01",
+        "expected_sha256": "f672cc8408e3a781cb60d29a58aeb775dc74c1d9670997da1d592b5dfb8d6a01"
+      },
+      {
+        "module": "wbemcomn.dll",
+        "sha256": "b6ef3604d3f788b3745fc4549b408a7123b3d6c431bbd2029a23b4e825a9f5b2",
+        "expected_sha256": "b6ef3604d3f788b3745fc4549b408a7123b3d6c431bbd2029a23b4e825a9f5b2"
+      }
+    ],
+    "failures": [],
+    "scope": "FDI operates on the independently expected final CAB chain; every CAB FDI reads is compared byte-for-byte by hash with its actual ISO extent. This independently detects stale CAB selection, beyond the ISO builder comparing against its own replacement list."
+  },
+  {
+    "system": "me",
+    "revision": "R6e",
+    "ISO": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R6e experimental.iso",
+    "expected_latest_prototypes": {
+      "glu32.dll": "9bd71518128cb7571c7746d1cd874d6b9fc6f7fd2097b79cfa62ece277f43dfe",
+      "acpi.sys": "838e685626243aa75218353114b92394d320940dd4548d9231722bc35e2994b4",
+      "wbemcomn.dll": "824dae4dd3288739b2c269463ea88d5eff5063af4599154d406edb234c9a334e",
+      "1394bus.sys": "3e3d88b555244168109293042d23fc6806cb458277753584f6cdbc8aeb6af665"
+    },
+    "CABs_compared_directly_with_ISO_bytes": [
+      "BASE2.CAB",
+      "WIN_11.CAB",
+      "WIN_15.CAB"
+    ],
+    "extracted_payloads": [
+      {
+        "module": "1394bus.sys",
+        "sha256": "3e3d88b555244168109293042d23fc6806cb458277753584f6cdbc8aeb6af665",
+        "expected_sha256": "3e3d88b555244168109293042d23fc6806cb458277753584f6cdbc8aeb6af665"
+      },
+      {
+        "module": "acpi.sys",
+        "sha256": "838e685626243aa75218353114b92394d320940dd4548d9231722bc35e2994b4",
+        "expected_sha256": "838e685626243aa75218353114b92394d320940dd4548d9231722bc35e2994b4"
+      },
+      {
+        "module": "glu32.dll",
+        "sha256": "9bd71518128cb7571c7746d1cd874d6b9fc6f7fd2097b79cfa62ece277f43dfe",
+        "expected_sha256": "9bd71518128cb7571c7746d1cd874d6b9fc6f7fd2097b79cfa62ece277f43dfe"
+      },
+      {
+        "module": "wbemcomn.dll",
+        "sha256": "824dae4dd3288739b2c269463ea88d5eff5063af4599154d406edb234c9a334e",
+        "expected_sha256": "824dae4dd3288739b2c269463ea88d5eff5063af4599154d406edb234c9a334e"
+      }
+    ],
+    "failures": [],
+    "scope": "FDI operates on the independently expected final CAB chain; every CAB FDI reads is compared byte-for-byte by hash with its actual ISO extent. This independently detects stale CAB selection, beyond the ISO builder comparing against its own replacement list."
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "status": "experimental; not boot-tested; not integrated into ISOs or guest disks",
+  "date": "2026-12-02",
+  "summary": [
+    {
+      "system": "98fe",
+      "new_PE_modules": 13,
+      "new_LE_modules": 1,
+      "new_BSWAP_instruction_fallbacks": 243,
+      "new_direct_dead_return_LOCK_ADD": 1,
+      "new_CLI_LOCK_AND": 1,
+      "new_NTKERN_fixed_exchange_XCHG": 1,
+      "new_NTKERN_CLI_LOCK_ADD": 1
+    },
+    {
+      "system": "98se",
+      "new_PE_modules": 15,
+      "new_LE_modules": 1,
+      "new_BSWAP_instruction_fallbacks": 332,
+      "new_direct_dead_return_LOCK_ADD": 1,
+      "new_CLI_LOCK_AND": 1,
+      "new_NTKERN_fixed_exchange_XCHG": 1,
+      "new_NTKERN_CLI_LOCK_ADD": 1
+    },
+    {
+      "system": "me",
+      "new_PE_modules": 16,
+      "new_LE_modules": 1,
+      "new_BSWAP_instruction_fallbacks": 293,
+      "new_direct_dead_return_LOCK_ADD": 1,
+      "new_CLI_LOCK_AND": 1,
+      "new_NTKERN_fixed_exchange_XCHG": 1,
+      "new_NTKERN_CLI_LOCK_ADD": 0
+    }
+  ],
+  "new_modules": 47,
+  "new_BSWAP_fallbacks": 868,
+  "actual_binary_comparisons": 65184,
+  "synthetic_template_comparisons": 6720,
+  "selector": "386 fallback; 486 and newer original instructions; no-CPUID 486 identified using EFLAGS.AC",
+  "unmodified_release_binary_hashes_verified": 28,
+  "user_mode_CLI_added": false,
+  "complete_all_drivers_kernel_and_user_mode_BSWAP_coverage": false,
+  "remaining": "Ambiguous/indirect code, new general NE/LE rewrites, nested cabinets and full guest boot/workload tests remain outside the verified modification set."
+}

@@ -1,0 +1,44 @@
+{
+  "date": "2026-12-02",
+  "request": "Detect additional CAS retry loops suitable for LOCK BTC or LOCK NOT in Windows 98 FE, SE and Me.",
+  "user_PE_sites_remaining_after_data_operand_exclusion": 124,
+  "data_or_operand_matches_skipped": 302,
+  "user_inline_bit_contexts": 28,
+  "helper_call_bit_contexts": 22,
+  "kernel_segmented_bit_contexts": 12,
+  "NOT_value_relations": 0,
+  "BTC_value_relations": 0,
+  "scope": "Symbolic affine bit-mask relation plus bounded retry/context scan. A bit relation or first bit test alone is not a semantic-equivalence proof.",
+  "analyzer_controls_passed": 17,
+  "new_synthetic_CPL3_comparisons": 5024,
+  "NOT_comparisons": 3456,
+  "variable_index_BTC_comparisons": 1568,
+  "negative_controls": 7,
+  "nearby_NOT_contexts_rejected": 4,
+  "previous_constant_index_BTC_comparisons_not_rerun": 8192,
+  "accepted_new_Windows_9x_replacements": 0,
+  "Windows_binary_files_changed": 0,
+  "ISO_build_attempts": 0,
+  "full_guest_boots": 0,
+  "ISO": [
+    {
+      "system": "98fe",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R3.iso",
+      "sha256": "36cc343f0cd999acd6ba5f3083c6b8a3e61be3cdb54f68fd9810c9eeea6e57a2",
+      "unchanged": true
+    },
+    {
+      "system": "98se",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R3.iso",
+      "sha256": "c0872a6d1c74562ea452a7ad1562869f040b44f81cb5500fdfd654526bd2a6e7",
+      "unchanged": true
+    },
+    {
+      "system": "me",
+      "path": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R3.iso",
+      "sha256": "ec608e6dd1464801ac4c41f0f537cccb97420db0fd855e4c884c38a119daeccb",
+      "unchanged": true
+    }
+  ],
+  "limits": "Bounded symbolic value search over existing CAS inventories and helper targets. USE16 short neighborhoods are hints only. Unknown indirect/generated paths, pointer aliasing, unresolved boundaries and all equivalent arithmetic forms are not proved exhaustively."
+}

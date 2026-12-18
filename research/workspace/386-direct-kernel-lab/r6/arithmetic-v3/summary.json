@@ -1,0 +1,11 @@
+{
+  "unique_PE_modules_reviewed": 3885,
+  "candidate_sites_unique": 5100,
+  "safe_sites_unique": 1103,
+  "safe_by_kind": {
+    "IMUL_LEA": 97,
+    "SHL1_ADD": 1006
+  },
+  "errors": 0,
+  "not_yet_benchmark_validated": true
+}

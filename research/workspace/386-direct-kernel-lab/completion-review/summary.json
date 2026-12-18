@@ -1,0 +1,52 @@
+{
+  "revision": "R4",
+  "PE_modules_scanned": 4165,
+  "CompareExchange_import_consumers": 33,
+  "direct_import_thunk_calls": 114,
+  "register_indirect_calls": 10,
+  "new_call_sites_vs_previous_lists": 10,
+  "new_call_loops": 2,
+  "import_pointer_load_seeds": 5,
+  "CompareExchange_ordinal_imports_resolved": 0,
+  "CMPXCHG8B_raw_candidates": 6,
+  "CMPXCHG8B_without_declared_relocation_overlap": 5,
+  "limits": "Register-import pointer propagation follows bounded direct branches, assumes standard volatile/nonvolatile ABI, and does not establish unknown seed reachability. New raw sites and indirect contexts require instruction/address/argument proof, not automatic replacement.",
+  "raw_scan": {
+    "kernel_segmented_modules_scanned": 3117,
+    "raw_nonrelocation_matches": 414,
+    "new_vs_linear_candidates": 369,
+    "new_raw_loop_contexts": 24,
+    "scan_errors": [],
+    "nested_MSCF_containers_found": 33,
+    "scope": "Every byte position in executable PE kernel sections and NE/LE/W3 blocks of existing stock inventory. PE metadata/relocation fields excluded. A raw loop decode is not an execution proof; nested containers are catalogued separately."
+  },
+  "nested_scan": {
+    "nested_containers_extracted": 34,
+    "members_extracted": 1786,
+    "MZ_instances": 52,
+    "new_MZ_instances_vs_outer_inventory": 34,
+    "raw_nonrelocation_CAS_candidates": 0,
+    "new_raw_candidates": 0,
+    "CAS_imports": 0,
+    "errors": [],
+    "nonflat_members_not_extracted": 0,
+    "limits": "Actual MSCF containers found in the saved outer extraction, recursively followed by content signature. ASN.1 signed packages, arbitrary embedded executables, external install sources and runtime-generated code are not exhaustively decoded."
+  },
+  "reconciliation": {
+    "previous_pending_CAS_records_reviewed": 393,
+    "previous_unresolved_CAS_records": 119,
+    "previous_tentative_pointer_CAS_records": 274,
+    "new_dispatch_data_roles": 3,
+    "previous_PE_hits_with_enclosing_operand_decode": 6,
+    "new_raw_CAS_positions_reviewed": 369,
+    "new_PE_kernel_hits_with_enclosing_decode": 18,
+    "new_raw_backedges_rejected_for_incomplete_body": 24,
+    "expanded_calls_new": 10,
+    "expanded_calls_new_accepted_loops": 2,
+    "user_CAS_positions_reconciled": 124,
+    "exhaustive_all_paths_proved": false,
+    "scope": "Reconciliation of the finite inventories and newly discovered byte/call positions. An operand decode is an identified interpretation, not a proof against arbitrary overlapping entry or generated code. Unknown code/data roles, conditional algorithms and unsupported 64-bit reductions are retained explicitly."
+  },
+  "accepted_new_caller_loops": 13,
+  "all_possible_paths_exhausted": false
+}

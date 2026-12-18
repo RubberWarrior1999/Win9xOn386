@@ -1,0 +1,10 @@
+from lab import *
+import os,subprocess,shutil
+old=O/'emulator-context';root=O/'emulator-context-boot';root.mkdir(exist_ok=True)
+s=(old/'automation.c').read_text(encoding='utf-8');needle=' if((pref&0xffffff)==0xcaa60f && !(cr0&1))w9c_probe_active=1;';assert needle in s
+s=s.replace(needle,' if(!(cr0&1) && cs==0x6dd0 && off==0x1136 && !w9c_probe_active)w9c_probe_active=1;\n if((pref&0xffffff)==0xcaa60f && !(cr0&1)){w9c_probe_active=1;w9c_probe_n=0;}',1)
+s=s.replace('w9f_faults[128]','w9f_faults[2048]').replace('w9f_used==128','w9f_used==2048')
+source=root/'automation.c';source.write_text(s,encoding='utf-8');meta=json.loads((O/'emulator-trace/build.json').read_text());args=next(x['compile_arguments'] for x in meta['changed_private_translation_units'] if Path(x['private']).name=='automation.c')[:];obj=root/'automation.obj'
+for flag,val in [('-o',str(obj)),('-c',str(source)),('-MF',str(root/'automation.d')),('-MT',str(obj))]:args[args.index(flag)+1]=val
+env=os.environ.copy();env['PATH']=str(Path(args[0]).parent)+';'+env['PATH'];q=subprocess.run(args,cwd=root,env=env,capture_output=True,text=True);(root/'compile.log').write_text(q.stdout+q.stderr,encoding='utf-8');assert q.returncode==0,q.stderr[-2000:]
+rsp=(old/'link.rsp').read_text(encoding='utf-8').replace(str(old/'automation.obj').replace('\\','/'),str(obj).replace('\\','/'));response=root/'link.rsp';response.write_text(rsp,encoding='utf-8');app=root/'app';shutil.copytree(old/'app',app,dirs_exist_ok=True);exe=app/'86Box-win9x-profiler.exe';q=subprocess.run([str(Path(args[0]).with_name('g++.exe')),'-O3','-DNDEBUG','-mwindows','@'+str(response),'-o',str(exe),'-Wl,--wrap=x86_int,--wrap=x86_doabrt,--wrap=x86_doabrt_2386'],cwd=root,env=env,capture_output=True,text=True);(root/'link.log').write_text(q.stdout+q.stderr,encoding='utf-8');assert q.returncode==0,q.stderr[-2000:];save('emulator-context-boot/build.json',{'sha256':sha(exe),'source_sha256':sha(source),'difference':'Observation also starts at the known real-mode CPU-classifier return. XBTS resets the separate probe window. No guest/table/core semantics changed.'});print('Built startup observer',flush=True)

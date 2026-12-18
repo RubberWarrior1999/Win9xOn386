@@ -1,0 +1,12 @@
+{
+  "published_artifacts": 118339,
+  "direct_artifacts": 2605,
+  "archived_artifacts": 115734,
+  "archives": 133,
+  "archive_bytes": 230722927,
+  "omitted_artifacts": 474,
+  "original_workspace_files_retained": true,
+  "private_input_images_excluded": true,
+  "license": "MIT for original project contributions",
+  "original_history_not_rewritten": true
+}

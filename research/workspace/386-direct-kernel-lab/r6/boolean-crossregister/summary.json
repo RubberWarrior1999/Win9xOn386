@@ -1,0 +1,14 @@
+{
+  "modules": 5498,
+  "errors": 0,
+  "candidate_windows": 458,
+  "identities": {
+    "register absorption": 5,
+    "register idempotence": 328,
+    "XOR cancellation with unchanged source": 53,
+    "redundant comparison/test": 72
+  },
+  "data_and_CF_bit_theorems": 18,
+  "binary_changes_applied": 0,
+  "scope": "Adjacent register-register identities, identical TEST/CMP, five-operation De Morgan with restored auxiliary (NOT or XOR-all-ones), and paired BTS/BTR/BTC with exact CF reconstruction. Normalized partial-register slices and bit indices. Excludes memory/concurrency; arbitrary nonadjacent dataflow remains open."
+}

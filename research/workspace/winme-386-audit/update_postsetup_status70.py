@@ -1,0 +1,19 @@
+from pathlib import Path
+import json
+root=Path(__file__).resolve().parent;r=root/'reports/install-386-v2/boot-failure'
+p=r/'last-boot-validation.json';j=json.loads(p.read_text())
+j.update(pid=int((root/'vm70/Me - 386 - boot diagnosis/pid.txt').read_text()),
+ current_setup_stage='System configuration completed, automatic Setup restart reached GUI; RTC changed to June 2000 to test rejected system.cat; ScanDisk running',
+ setup_system_configuration_completed=True,setup_requested_automatic_restart=True,
+ post_setup_gray_screen_observed=True,post_setup_illegal_instruction_records=0,
+ post_setup_cpu_samples=400,post_setup_sample_max_same_pc=4,
+ patch_integrity_after_setup_restart_verified=True,
+ guest_free_disk_mb=57.28,guest_swap_file_mb=24,
+ guest_rtc_date='2000-06-15',guest_rtc_date_verified_by_new_fat_timestamps=True,
+ sfp_catalog_trust_error_observed=True,sfp_date_cause_confirmed=False,
+ installation_complete=False,desktop_verified=False,vm_left_running=True)
+p.write_text(json.dumps(j,indent=2))
+p=r/'diagnostico-arranque-386.md';s=p.read_text();a=s.index('Estado al ');e=s.index('\n\n',a)
+s=s[:a]+'Estado al 5 de octubre de 2026: doce etapas de parches de CPU aplicadas. Setup completó la configuración del sistema y pidió un reinicio automático, que volvió a entrar en modo gráfico. El escritorio y los cinco registros interrumpidos siguen pendientes. Después se observó una pantalla gris con actividad en SETUPAPI/MSASN1 y un rechazo de system.cat por certificado no confiable. Se prueba el reloj del invitado en junio de 2000, PID '+str(j['pid'])+'. El cambio está verificado por nuevas marcas FAT. Windows 98 sigue pausado por petición del usuario.'+s[e:]
+s+='''\n\n## Final de la configuración y prueba de fecha\n\nSetup completó los registros posteriores a MTXDM y sus migraciones PostRunOnce. La importación WMI finalizó en 332,740 segundos del invitado y creó un repositorio de 2.146.275 bytes. Sus avisos 80041003/80041002 quedan pendientes de una consulta funcional; no impidieron continuar. Setup pidió un reinicio automático de 15 segundos y el siguiente arranque alcanzó el modo gráfico y terminó otra barra de ajustes.\n\nDespués, la pantalla quedó gris. La primera captura no mostró los registros de excepciones anteriores; 400 muestras de CPU repartieron la ejecución entre código del núcleo, KERNEL32 y SETUPAPI, con un máximo de cuatro repeticiones de una dirección. Una captura ubicó código en MSASN1.DLL. Esto descarta un bucle concentrado en esa única instrucción durante el muestreo, pero no verifica el escritorio. La lectura confirmó todos los parches y 57,28 MiB libres, con un archivo de intercambio de 24 MiB.\n\nSFPLOG.TXT registra dos rechazos de system.cat por certificado no confiable con fecha del invitado 2026-10-05. El catálogo conserva un firmante válido entre julio de 1999 y julio de 2000, una CA intermedia hasta octubre de 2005, una raíz hasta diciembre de 2020 y una CA de sellado de tiempo hasta enero de 2004. Se cambia solo el RTC de la copia a 2000-06-15 12:00, con sincronización desactivada; la fecha NO se ha probado todavía como causa del rechazo. Nuevas marcas FAT de SYSTEM.DAT/USER.DAT confirman la fecha del invitado. Copia completa previa disk-before-rtc-date-fix.img y NVRAM/configuración conservadas en rtc-date-fix70. Se verifica que los demás bytes de BIOS siguen intactos.\n\nEl uso del RTC persistente con sincronización desactivada se comprobó en [el código de 86Box nvr_at.c](https://github.com/86Box/86Box/blob/master/src/nvr_at.c). El significado de 80041003 es acceso denegado según [Microsoft WMI Troubleshooting](https://learn.microsoft.com/en-us/windows/win32/wmisdk/wmi-troubleshooting); los avisos no bastan para declarar WMI averiado sin una consulta funcional.\n'''
+p.write_text(s);print('Updated post-Setup status, desktop and registration still pending.')

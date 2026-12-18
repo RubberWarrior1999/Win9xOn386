@@ -1,0 +1,1028 @@
+[
+ {
+  "system": "98fe",
+  "verified_LE": 15,
+  "nodes_incl_hypotheses": 89340,
+  "VMM_LE_only_nodes": 7665,
+  "VMM_LE_graph": {
+   "roots": 1,
+   "nodes": 16598,
+   "stops": {
+    "indirect unresolved": 139
+   },
+   "matches": {
+    "cpuid": 5,
+    "wrmsr": 1,
+    "rdmsr": 2
+   }
+  },
+  "LE16_entries": [
+   [
+    "dynapage.vxd",
+    4,
+    "0x35",
+    47
+   ],
+   [
+    "ifsmgr.vxd",
+    10,
+    "0x0",
+    47
+   ],
+   [
+    "pageswap.vxd",
+    4,
+    "0x0",
+    11
+   ],
+   [
+    "v86mmgr.vxd",
+    7,
+    "0x27a",
+    163
+   ],
+   [
+    "vcache.vxd",
+    5,
+    "0x0",
+    50
+   ],
+   [
+    "vfat.vxd",
+    4,
+    "0x0",
+    8
+   ],
+   [
+    "vmcpd.vxd",
+    5,
+    "0x0",
+    40
+   ],
+   [
+    "vtd.vxd",
+    8,
+    "0x0",
+    20
+   ],
+   [
+    "vwin32.vxd",
+    6,
+    "0x0",
+    5
+   ]
+  ],
+  "USE16_executable_objects": 12,
+  "USE16_matches": 0,
+  "raw5": {
+   "unreached": 20,
+   "interior-or-straddle": 11
+  },
+  "rooted_classes": {
+   "fxsave": 3,
+   "fxrstor": 2,
+   "cpuid": 8,
+   "mov_cr4": 2,
+   "wrmsr": 2,
+   "rdmsr": 3,
+   "rdtsc": 1
+  },
+  "total": 21,
+  "items": [
+   [
+    "vmcpd.vxd",
+    "1:0211",
+    "0fae470c",
+    "fxsave [edi + 0xc]",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:0368",
+    "0fae4f0c",
+    "fxrstor [edi + 0xc]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:03A0",
+    "0fae0f",
+    "fxrstor [edi]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:0418",
+    "0fae470c",
+    "fxsave [edi + 0xc]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "2:009C",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "2:00BA",
+    "0f20e0",
+    "mov eax, cr4",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "2:00C2",
+    "0f22e0",
+    "mov cr4, eax",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "3:0094",
+    "0fae460c",
+    "fxsave [esi + 0xc]",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "VMM",
+    "5:05C4",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:0816",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:15C3",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:15E9",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:60AE",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:60D2",
+    "0f30",
+    "wrmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:61E9",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:6212",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:0017",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:0023",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:003D",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:0044",
+    "0f30",
+    "wrmsr",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vtd.vxd",
+    "1:0766",
+    "0f31",
+    "rdtsc",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ]
+  ],
+  "stops_including_duplicates": {
+   "indirect unresolved": 459,
+   "decode stop": 1,
+   "far unresolved": 9
+  }
+ },
+ {
+  "system": "98se",
+  "verified_LE": 15,
+  "nodes_incl_hypotheses": 90729,
+  "VMM_LE_only_nodes": 7665,
+  "VMM_LE_graph": {
+   "roots": 1,
+   "nodes": 16593,
+   "stops": {
+    "indirect unresolved": 139
+   },
+   "matches": {
+    "cpuid": 5,
+    "wrmsr": 1,
+    "rdmsr": 2
+   }
+  },
+  "LE16_entries": [
+   [
+    "dynapage.vxd",
+    4,
+    "0x35",
+    47
+   ],
+   [
+    "ifsmgr.vxd",
+    10,
+    "0x0",
+    47
+   ],
+   [
+    "pageswap.vxd",
+    4,
+    "0x0",
+    11
+   ],
+   [
+    "v86mmgr.vxd",
+    7,
+    "0x27a",
+    163
+   ],
+   [
+    "vcache.vxd",
+    5,
+    "0x0",
+    50
+   ],
+   [
+    "vfat.vxd",
+    4,
+    "0x0",
+    8
+   ],
+   [
+    "vmcpd.vxd",
+    5,
+    "0x0",
+    40
+   ],
+   [
+    "vtd.vxd",
+    8,
+    "0x0",
+    20
+   ],
+   [
+    "vwin32.vxd",
+    6,
+    "0x0",
+    5
+   ]
+  ],
+  "USE16_executable_objects": 12,
+  "USE16_matches": 0,
+  "raw5": {
+   "unreached": 25,
+   "interior-or-straddle": 11
+  },
+  "rooted_classes": {
+   "fxsave": 3,
+   "fxrstor": 2,
+   "cpuid": 8,
+   "mov_cr4": 2,
+   "wbinvd": 2,
+   "wrmsr": 2,
+   "rdmsr": 3,
+   "rdtsc": 1
+  },
+  "total": 23,
+  "items": [
+   [
+    "vmcpd.vxd",
+    "1:0213",
+    "0fae470c",
+    "fxsave [edi + 0xc]",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:035C",
+    "0fae4f0c",
+    "fxrstor [edi + 0xc]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:0394",
+    "0fae0f",
+    "fxrstor [edi]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:040C",
+    "0fae470c",
+    "fxsave [edi + 0xc]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "2:009C",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "2:00BA",
+    "0f20e0",
+    "mov eax, cr4",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "2:00C2",
+    "0f22e0",
+    "mov cr4, eax",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "3:0094",
+    "0fae460c",
+    "fxsave [esi + 0xc]",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "VMM",
+    "1:49B8",
+    "0f09",
+    "wbinvd",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "VMM",
+    "1:49DC",
+    "0f09",
+    "wbinvd",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "VMM",
+    "5:05C4",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:0816",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:15C3",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:15E9",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:60AE",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:60D2",
+    "0f30",
+    "wrmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:61E9",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "5:6212",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:0017",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:003B",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:0060",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vpicd.vxd",
+    "4:0067",
+    "0f30",
+    "wrmsr",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vtd.vxd",
+    "1:0766",
+    "0f31",
+    "rdtsc",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ]
+  ],
+  "stops_including_duplicates": {
+   "indirect unresolved": 462,
+   "decode stop": 1,
+   "far unresolved": 9
+  }
+ },
+ {
+  "system": "me",
+  "verified_LE": 15,
+  "nodes_incl_hypotheses": 89565,
+  "VMM_LE_only_nodes": 6925,
+  "VMM_LE_graph": {
+   "roots": 1,
+   "nodes": 18176,
+   "stops": {
+    "indirect unresolved": 160
+   },
+   "matches": {
+    "cpuid": 7,
+    "mov_cr4": 4,
+    "wrmsr": 2,
+    "rdmsr": 3,
+    "cmpxchg": 1
+   }
+  },
+  "LE16_entries": [
+   [
+    "ifsmgr.vxd",
+    10,
+    "0x0",
+    12
+   ],
+   [
+    "vmcpd.vxd",
+    3,
+    "0x0",
+    40
+   ],
+   [
+    "vtd.vxd",
+    9,
+    "0x0",
+    16
+   ]
+  ],
+  "USE16_executable_objects": 5,
+  "USE16_matches": 0,
+  "raw5": {
+   "unreached": 27,
+   "interior-or-straddle": 13,
+   "boundary": 7
+  },
+  "rooted_classes": {
+   "cmpxchg": 5,
+   "xadd": 2,
+   "fxsave": 3,
+   "fxrstor": 2,
+   "cpuid": 8,
+   "mov_cr4": 6,
+   "rdmsr": 3,
+   "wrmsr": 2
+  },
+  "total": 31,
+  "items": [
+   [
+    "ntkern.vxd",
+    "1:BBFE",
+    "f00fb10a",
+    "lock cmpxchg dword ptr [edx], ecx",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "ntkern.vxd",
+    "1:BC2E",
+    "f00fb10a",
+    "lock cmpxchg dword ptr [edx], ecx",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "ntkern.vxd",
+    "1:BD7B",
+    "f00fb10a",
+    "lock cmpxchg dword ptr [edx], ecx",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "ntkern.vxd",
+    "1:EE1E",
+    "f00fb111",
+    "lock cmpxchg dword ptr [ecx], edx",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "ntkern.vxd",
+    "1:EE2A",
+    "f00fc101",
+    "lock xadd dword ptr [ecx], eax",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "ntkern.vxd",
+    "1:EE35",
+    "f00fc101",
+    "lock xadd dword ptr [ecx], eax",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:04D3",
+    "0fae470c",
+    "fxsave [edi + 0xc]",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:061C",
+    "0fae4f0c",
+    "fxrstor [edi + 0xc]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:0654",
+    "0fae0f",
+    "fxrstor [edi]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:06CC",
+    "0fae470c",
+    "fxsave [edi + 0xc]",
+    32,
+    [
+     "DDB-control",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "1:0C90",
+    "0fae460c",
+    "fxsave [esi + 0xc]",
+    32,
+    [
+     "DDB-rest"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "5:00D8",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "5:00F6",
+    "0f20e0",
+    "mov eax, cr4",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "vmcpd.vxd",
+    "5:00FE",
+    "0f22e0",
+    "mov cr4, eax",
+    32,
+    [
+     "DDB-control"
+    ]
+   ],
+   [
+    "VMM",
+    "18:1D7C",
+    "0fb111",
+    "cmpxchg dword ptr [ecx], edx",
+    32,
+    [
+     "LE-EIP",
+     "DDB-rest"
+    ]
+   ],
+   [
+    "VMM",
+    "19:1C6B",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "19:1C77",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "19:1C8A",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "19:1C91",
+    "0f30",
+    "wrmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:10232",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:1048C",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:1120D",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:11233",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:11255",
+    "0f20e0",
+    "mov eax, cr4",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:1125B",
+    "0f22e0",
+    "mov cr4, eax",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:11266",
+    "0f20e0",
+    "mov eax, cr4",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:1126C",
+    "0f22e0",
+    "mov cr4, eax",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:156DC",
+    "0fa2",
+    "cpuid",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:15700",
+    "0f30",
+    "wrmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:157F1",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ],
+   [
+    "VMM",
+    "21:1581A",
+    "0f32",
+    "rdmsr",
+    32,
+    [
+     "LE-EIP"
+    ]
+   ]
+  ],
+  "stops_including_duplicates": {
+   "indirect unresolved": 498,
+   "decode stop": 1,
+   "far unresolved": 4
+  }
+ }
+]

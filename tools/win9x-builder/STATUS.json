@@ -1,0 +1,204 @@
+{
+  "format": "win9xon386-app-status-v1",
+  "state": "experimental-source-release",
+  "automated_tests_passed": 16,
+  "GUI_test_hidden": true,
+  "native_host_FDI_tested": true,
+  "synthetic_original_ISO_pipeline_tested": true,
+  "synthetic_master_resume_same_hash": true,
+  "real_original_ISO_builds": {
+    "98se": {
+      "result": "pass",
+      "ISO": {
+        "bytes": 675190784,
+        "sha256": "ba7e880f37d77241ff510ae1416df17f2fa2ecac287438241e8425f45865af41",
+        "source_files": 3533,
+        "namespace_paths_checked": 7066,
+        "original_primary_and_Joliet_aliases_preserved": true,
+        "all_payload_hashes_verified": true,
+        "startup_image_exact": true,
+        "metadata": {
+          "epoch": 968889600,
+          "timezone": "UTC",
+          "udf_random_seed": 0,
+          "patched_pycdlib_modules": [
+            "pycdlib.utils",
+            "pycdlib.dates",
+            "pycdlib.udf",
+            "pycdlib.headervd",
+            "pycdlib.pycdlib",
+            "pycdlib.inplaceeditor"
+          ]
+        }
+      },
+      "cabinet_summary": {
+        "all_affected_members_exact": true,
+        "matched_components": 29,
+        "modified_cabinets": [
+          "BASE5.CAB",
+          "BASE6.CAB",
+          "DRIVER12.CAB",
+          "DRIVER16.CAB",
+          "DRIVER17.CAB",
+          "DRIVER18.CAB",
+          "DRIVER19.CAB",
+          "DRIVER20.CAB",
+          "NET9.CAB",
+          "WIN98_25.CAB",
+          "WIN98_26.CAB",
+          "WIN98_28.CAB",
+          "WIN98_30.CAB",
+          "WIN98_33.CAB",
+          "WIN98_34.CAB",
+          "WIN98_35.CAB",
+          "WIN98_38.CAB",
+          "WIN98_39.CAB",
+          "WIN98_40.CAB",
+          "WIN98_41.CAB",
+          "WIN98_42.CAB",
+          "WIN98_54.CAB",
+          "WIN98_65.CAB"
+        ],
+        "required_components": 29,
+        "verified_folder_members": 719
+      }
+    },
+    "98fe": {
+      "result": "pass",
+      "ISO": {
+        "all_payload_hashes_verified": true,
+        "bytes": 673382400,
+        "metadata": {
+          "epoch": 968889600,
+          "patched_pycdlib_modules": [
+            "pycdlib.utils",
+            "pycdlib.dates",
+            "pycdlib.udf",
+            "pycdlib.headervd",
+            "pycdlib.pycdlib",
+            "pycdlib.inplaceeditor"
+          ],
+          "timezone": "UTC",
+          "udf_random_seed": 0
+        },
+        "namespace_paths_checked": 10278,
+        "original_primary_and_Joliet_aliases_preserved": true,
+        "sha256": "1e0f49ecea006b225a494f59983402b1dc005b4b721f60f7df9399fc916d2426",
+        "source_files": 5139,
+        "startup_image_exact": true
+      },
+      "cabinet_summary": {
+        "all_affected_members_exact": true,
+        "matched_components": 16,
+        "modified_cabinets": [
+          "BASE5.CAB",
+          "BASE6.CAB",
+          "DRIVER16.CAB",
+          "DRIVER17.CAB",
+          "DRIVER20.CAB",
+          "DRIVER21.CAB",
+          "NET9.CAB",
+          "WIN98_29.CAB",
+          "WIN98_31.CAB",
+          "WIN98_32.CAB",
+          "WIN98_37.CAB",
+          "WIN98_48.CAB",
+          "WIN98_58.CAB",
+          "WIN98_59.CAB"
+        ],
+        "required_components": 16,
+        "verified_folder_members": 1191
+      },
+      "qualification_method": "Certified source + bit-identical previously FDI-verified CABs + public resume_master engine",
+      "single_pass_full_Builder_tested": false,
+      "source_all_original_CABs_compared_by_SHA256": true,
+      "native_FDI_repeated": false
+    },
+    "me": {
+      "result": "pass",
+      "ISO": {
+        "bytes": 437215232,
+        "sha256": "616f7c10a3c50bd58490306807a37a00f043b0524856945d53cae5f2b9d2350c",
+        "source_files": 952,
+        "namespace_paths_checked": 1904,
+        "original_primary_and_Joliet_aliases_preserved": true,
+        "all_payload_hashes_verified": true,
+        "startup_image_exact": true,
+        "metadata": {
+          "epoch": 968889600,
+          "timezone": "UTC",
+          "udf_random_seed": 0,
+          "patched_pycdlib_modules": [
+            "pycdlib.utils",
+            "pycdlib.dates",
+            "pycdlib.udf",
+            "pycdlib.headervd",
+            "pycdlib.pycdlib",
+            "pycdlib.inplaceeditor"
+          ]
+        }
+      },
+      "cabinet_summary": {
+        "all_affected_members_exact": true,
+        "matched_components": 34,
+        "modified_cabinets": [
+          "BASE2.CAB",
+          "DRIVER6.CAB",
+          "DRIVER7.CAB",
+          "NET4.CAB",
+          "WIN_10.CAB",
+          "WIN_11.CAB",
+          "WIN_12.CAB",
+          "WIN_13.CAB",
+          "WIN_14.CAB",
+          "WIN_15.CAB",
+          "WIN_16.CAB",
+          "WIN_19.CAB",
+          "WIN_20.CAB",
+          "WIN_9.CAB"
+        ],
+        "required_components": 34,
+        "verified_folder_members": 1503
+      }
+    }
+  },
+  "new_ISO_guest_boot_tested": false,
+  "clean_install_tested": false,
+  "physical_hardware_tested": false,
+  "host_registry_modified": false,
+  "protected_media_modified": false,
+  "Windows_media_in_source_package": false,
+  "me_current_component_output_sha256": "c2defa5d250def9b72032c322b58f7e35eb83c482db2b249fdb49cdb23bee956",
+  "FE_component_only_qualification": {
+    "result": "pass",
+    "cabinet_summary": {
+      "all_affected_members_exact": true,
+      "matched_components": 16,
+      "modified_cabinets": [
+        "BASE5.CAB",
+        "BASE6.CAB",
+        "DRIVER16.CAB",
+        "DRIVER17.CAB",
+        "DRIVER20.CAB",
+        "DRIVER21.CAB",
+        "NET9.CAB",
+        "WIN98_29.CAB",
+        "WIN98_31.CAB",
+        "WIN98_32.CAB",
+        "WIN98_37.CAB",
+        "WIN98_48.CAB",
+        "WIN98_58.CAB",
+        "WIN98_59.CAB"
+      ],
+      "required_components": 16,
+      "verified_folder_members": 1191
+    },
+    "installer_output_sha256": "f698da92427867187672524c743ae37c387c9a50e97336f0f3814400bee93d1c",
+    "complete_ISO_tested": false
+  },
+  "current_FE_source": {
+    "name": "en_windows_98_first_edition_x86_dvd.iso",
+    "bytes": 654219264,
+    "sha256": "108a40512f0c897697e31b4127dc1335b32a3d86cf637162552ae5e1556868fa"
+  }
+}

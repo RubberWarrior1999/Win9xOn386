@@ -1,0 +1,10 @@
+    if(!strcmp(argv[0],"w9a")){
+     resp.len=0;
+     if(argc==3&&!strcmp(argv[1],"mail")){wa_mail=strtoul(argv[2],NULL,0);wa_on=1;w9f_enabled=1;sb_printf(&resp,"{\"ok\":true,\"mail\":%u}",wa_mail);}
+     else if(argc==2&&!strcmp(argv[1],"on")){wa_on=1;w9f_enabled=1;sb_printf(&resp,"{\"ok\":true}");}
+     else if(argc==2&&!strcmp(argv[1],"stats")){sb_printf(&resp,"{\"ok\":true,\"enabled\":%u,\"bound\":%u,\"variant\":%u,\"base\":%u,\"selector\":%u,\"windows\":%u,\"functions\":%u,\"dropped\":%u,\"faults\":%u,\"fault_records\":%u,\"pending_window\":%d,\"pending_function\":%d,\"identity_fail\":%u,\"fetch_guard_fail\":%u,\"context_change\":%u,\"outside_entry\":%u,\"incoming_dropped\":%u}",wa_on,wa_bound,wa_variant,wa_base,wa_selector,wa_used,wa_fused,wa_drop,wa_faults,wa_faultused,wa_pending,wa_function,wa_identity_fail,wa_fetch_guard_fail,wa_context_change,wa_outside_entry,wa_incoming_drop);}
+     else if(argc==4&&(!strcmp(argv[1],"windows")||!strcmp(argv[1],"functions"))){unsigned at=strtoul(argv[2],NULL,0),count=strtoul(argv[3],NULL,0),used=!strcmp(argv[1],"windows")?wa_used:wa_fused;wa_record*rows=!strcmp(argv[1],"windows")?wa_rows:wa_functions;if(count>4)count=4;sb_printf(&resp,"{\"ok\":true,\"records\":[");for(unsigned j=at;j<used&&j<at+count;j++){sb_printf(&resp,"%s",j==at?"":",");wa_json_record(rows+j);}sb_printf(&resp,"]}");}
+     else if(argc==2&&!strcmp(argv[1],"hits")){sb_printf(&resp,"{\"ok\":true,\"hits\":[");unsigned n=0;for(unsigned j=0;j<0x10b0;j++)if(wa_hits[j])sb_printf(&resp,"%s[%u,%llu]",n++?",":"",j,(unsigned long long)wa_hits[j]);sb_printf(&resp,"],\"incoming\":[");for(unsigned j=0;j<wa_incoming_used;j++){sb_printf(&resp,"%s",j?",":"");w9m_array(wa_incoming[j],4);}sb_printf(&resp,"]}");}
+     else if(argc==2&&!strcmp(argv[1],"faults")){sb_printf(&resp,"{\"ok\":true,\"records\":[");for(unsigned j=0;j<wa_faultused;j++){sb_printf(&resp,"%s",j?",":"");w9m_array(wa_fault_rows[j],68);}sb_printf(&resp,"]}");}
+     else respond_error("w9a on | mail phys | stats | windows/functions first count | hits | faults");
+    }else
