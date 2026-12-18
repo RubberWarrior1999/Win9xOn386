@@ -1,0 +1,71 @@
+"""Review report quantities against frozen evidence, without rerunning experiments."""
+from pathlib import Path
+import json,hashlib,datetime
+N=Path(__file__).resolve().parents[1];checks=[]
+def load(name):return json.loads((N/name).read_text())
+def check(label,got,want):
+ assert got==want,(label,got,want)
+ checks.append(dict(label=label,actual=got,expected=want,passed=True))
+close=load('SESSION-CLOSEOUT.json')
+for row in close['evidence']:
+ check('manifest SHA '+row['path'],hashlib.sha256((N/row['path']).read_bytes()).hexdigest(),row['SHA256'])
+inv=load('consolidated-contract-inventory.json')
+check('catalogue variants',len(inv['catalogue']),260)
+check('priority22',sum(bool(r['priority_22']) for r in inv['catalogue']),22)
+check('catalogue integration approvals',sum(bool(r['integration_approved']) for r in inv['catalogue']+inv['families']),0)
+flags=load('FLAGS-PIT-analysis-snapshot-02.json')
+check('FLAGS profiles',len(flags['profiles']),5)
+check('FLAGS native raw samples',sum(r['samples'] for r in flags['profiles']),1200)
+check('FLAGS native controls',sum(r['native_controls'] for r in flags['profiles']),25)
+component=load(close['component_snapshot'])
+check('component cohorts',len(component['profiles']),4)
+check('component samples',sum(r['raw_samples'] for r in component['profiles']),3072)
+check('distinct component CPU names',len({r['cpu'] for r in component['profiles']}),3)
+check('component unique run IDs',len({r['run_id'] for r in component['profiles']}),4)
+check('worker normal cases',load('Win32-Interlocked-worker-contracts.json')['normal_machine_cases'],1728)
+check('worker SSA paths',load('Win32-worker-SSA-proofs.json')['UNSAT_paths'],12)
+check('guard UNSAT paths',load('CPU-guard-symbolic-stack-and-dispatch-proof.json')['UNSAT_queries'],12)
+for name in ['Win32-compare-exact32-local-proof.json','Win32-compare-exact32-interference-proof.json']:
+ check(name+' UNSAT',load(name)['UNSAT_queries'],51)
+check('exact32 machine pairs',load('Win32-compare-exact32-machine-controls.json')['paired_cases'],1224)
+public=load('Me-ISO-public-Interlocked-dispatch-controls.json');neq=load('Me-ISO-public-Interlocked-CAS-NEQ-controls.json')
+check('prior public pairs',public['paired_controls'],240)
+check('new unequal public pairs',neq['paired_controls'],60)
+check('wrong CPU flag negatives',len(public['wrong_CPU_flag_counterexamples'])+len(neq['wrong_CPU_flag_negatives']),60)
+check('private stack negatives',len(public['private_stack_exception_differences']),4)
+check('native RO unequal comparison controls',len(neq['native_RO_failed_compare_controls']),12)
+check('NIC writer pairs',load('NIC4360-writer-controls.json')['paired_cases'],384)
+check('NIC prefix lifetime cases',len(load('NIC4360-lifetime-order-controls.json')['constructor_prefix_controls']),16)
+check('NIC RO explicit restart cases',load('NIC4360-retriable-write-fault-controls-r2.json')['new_RO_retry_pairs'],16)
+check('PageCommit mask controls',load('VMM-PageCommit-mask-variant-controls.json')['passed'],48)
+check('actual PageLock composed controls',load('VMM-PageCommit-actual-PageLock-controls.json')['passed'],48)
+check('installed new windows',len(load('Me11-PageLock-witness-identity.json')['windows']),5)
+check('installed new bytes/fixups',load('Me11-PageLock-witness-identity.json')['all_witness_bytes_and_semantic_fixups_equal'],True)
+for name,unsat,sat in [('VMM-PageLock-frame-projection-proof.json',4,1),('VMM-PageLock-composed-lock-fields-proof.json',2,1)]:
+ rows=load(name)['queries'];check(name+' UNSAT',sum(r['result']=='unsat' for r in rows),unsat)
+ check(name+' SAT',sum(r['result']=='sat' for r in rows),sat)
+ for row in rows:
+  key='SHA256' if 'SHA256' in row else 'sha256'
+  check('query physical hash '+row['query'],hashlib.sha256((N/row['query']).read_bytes()).hexdigest(),row[key])
+integrity=load('protected-integrity-closeout.json')
+check('fresh protected file references',len(integrity['files']),63)
+check('fresh Strict streams',len(integrity['Strict_streams']),2)
+check('fresh integrity pass',integrity['passed'],True)
+check('Me10 pack/base pass',load('Me10-preservation-closeout.json')['passed'],True)
+check('measurement executables pass',load('instrument-executables-closeout-integrity.json')['passed'],True)
+check('own coordinator exit',load('component-PIT-coordinator-closed.json')['observed_tool_exit_code'],0)
+check('own process final intersection',load('component-PIT-exit-inventory.json')['own_PID_intersection'],[])
+check('final queue budget closure',load('component-PIT-recovery-state.json')['kind'],'queue_closed_budget')
+publication=load('final-report-editorial-publication-r2.json')
+check('ES editorial hash',hashlib.sha256((N/'FINAL-REPORT-ES.md').read_bytes()).hexdigest(),publication['current_ES_SHA256'])
+check('EN editorial hash',hashlib.sha256((N/'FINAL-REPORT-EN.md').read_bytes()).hexdigest(),publication['current_EN_SHA256'])
+for lang in ['ES','EN']:
+ text=(N/f'FINAL-REPORT-{lang}.md').read_text()
+ check(lang+' expected checkpoint reference',close['planned_final_checkpoint'] in text,True)
+ for line in text.splitlines():
+  if line.startswith('|'):assert line.endswith('|'),(lang,line)
+check('cumulative storage within cap',load('storage-closeout.json')['cumulative_R10e_growth_bytes']<5_000_000_000,True)
+out=dict(UTC=datetime.datetime.now(datetime.timezone.utc).isoformat(),checks=checks,passed=True,
+ no_SMT_or_machine_experiment_repeated=True,scope='Quantity, content hash and editorial cross-check; not a new architectural/Windows proof.')
+p=N/'final-report-evidence-review.json';assert not p.exists();p.write_text(json.dumps(out,indent=2))
+print(json.dumps(dict(checks=len(checks),passed=True,no_experiment_repeated=True)))

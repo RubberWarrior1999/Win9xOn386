@@ -1,0 +1,18 @@
+{
+  "maps": 64,
+  "new_category": "dynamic_code_generation_templates",
+  "reference_types": [
+    "code_checksum",
+    "code_read",
+    "control_direct",
+    "control_indirect",
+    "copy_destination",
+    "copy_source",
+    "data_read",
+    "exception_context",
+    "fixup",
+    "unknown_data_reference"
+  ],
+  "original_maps_modified": false,
+  "bytes_reused": 0
+}

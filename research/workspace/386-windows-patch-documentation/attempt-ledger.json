@@ -1,0 +1,57 @@
+{
+  "me_fresh_installation_lineages": [
+    "install-386-v1",
+    "install-386-v2"
+  ],
+  "me_additional_setup_or_boot_test_vms": [
+    "boot-386",
+    "setup-386",
+    "setup-386-v1"
+  ],
+  "me_runtime_patch_stages": 14,
+  "me_installer_patch_stages": 1,
+  "me_preserved_named_boot_trace_directories": [
+    "86box70",
+    "86box70-after-kernel32-patch",
+    "86box70-after-ntkern-helpers",
+    "86box70-after-vmm-ntkern-all",
+    "86box70-after-vmm-patch",
+    "86box70-unpatched-cmpxchg",
+    "after-tcpip-all-normal70",
+    "after-tcpip-normal70",
+    "after-tcpip70",
+    "boot-failure",
+    "kernel32-fault-live",
+    "post-cmpxchg-live",
+    "post-inline-live",
+    "post-ntkern-live",
+    "shlwapi-fault-live"
+  ],
+  "me_distinct_preserved_registration_helper_sha256": {
+    "0b7732cce00db9d6820de7416bbfa13a193eea5a2434d7708ea61995f494a8a1": [
+      "winme-386-audit\\reports\\install-386-v2\\boot-failure\\registration-repair70\\REGFIX.EXE"
+    ],
+    "2431e244f57f650e94b358f34697621af056c415305d60cfc80d5bfb49a3c87e": [
+      "winme-386-audit\\reports\\install-386-v2\\boot-failure\\registration-shell-repair70\\REGFIX.EXE",
+      "winme-386-audit\\reports\\install-386-v2\\boot-failure\\patch-integrity70\\installed\\REGFIX.EXE"
+    ],
+    "85c64ebe161971f6b368e449486f383f3e1646b771b9c65d0c89116ec693e4ea": [
+      "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-sqloledb-live\\installed\\REGFIX.EXE"
+    ],
+    "84fe68226d3aedbb1d41795352a82d2888bdca5cea008bdb60746566565d3e15": [
+      "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\REGFIX.EXE"
+    ],
+    "af426da7bdaf2358a6af1acb1c4a1508bbab35a3f2dd0c80df22826cdb10bec6": [
+      "winme-386-audit\\reports\\install-386-v2\\boot-failure\\registration-shell-repair70\\before-search-path-fix\\REGFIX.EXE"
+    ]
+  },
+  "me_msoert2_prepatch_error_reproductions": 2,
+  "me_postpatch_desktop_observations": 2,
+  "win98fe_installer_patch_variants": 1,
+  "win98fe_verified_emulator_versions": [
+    "5.2 build 8000",
+    "7.0 build 10294"
+  ],
+  "win98se_preliminary_patch_variants": 1,
+  "exact_all_manual_boot_attempts": "Not reconstructable: trace files were reused and some manual actions have no separate persistent record."
+}

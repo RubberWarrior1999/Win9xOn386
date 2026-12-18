@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-02",
+  "status": "Expanded user-mode CAS review complete within recorded static scope; no additional binary rewrite justified",
+  "additional_Windows_instruction_sites_changed": 0,
+  "additional_ISO_binary_changes": 0,
+  "ISO_revision": "R3 retained",
+  "raw_PE": {
+    "user_PE_modules_with_raw_opcode": 197,
+    "raw_sites": 20300,
+    "classifications": {
+      "unconfirmed-code-boundary": 332,
+      "unresolved-loop-boundary": 43,
+      "conditional-or-waiting-loop: preserve algorithm checks": 28,
+      "relocation-field-overlaps-opcode: not a standalone instruction": 19868,
+      "declared-PE-metadata: not accepted as executable": 6,
+      "real-CAS-helper: condition required": 17,
+      "publication-or-external-write: ordering must be retained": 4,
+      "fixed-value-retry-candidate": 2
+    },
+    "CAS_helper_or_import_calls": 50,
+    "caller_loops": 14,
+    "scope": "Raw executable-section scan, exact helper patterns and CAS calls with bounded branch analysis. Raw matches are not assumed to be actual instructions; indirect/dynamic calls remain explicitly unproved."
+  },
+  "PE_boundary_counts": {
+    "unresolved boundary or indirect/generated code: no rewrite": 318,
+    "opcode bytes inside another reachable instruction operand": 53,
+    "CMPXCHG reached from entry/export via direct control flow": 55
+  },
+  "NE_modules_scanned": 1645,
+  "NE_raw_sites": 246,
+  "CPL3_actual_binary_comparisons": 20480,
+  "CPL3_synthetic_comparisons": 4320,
+  "counterexample_families": 5,
+  "CPL3_IOPL": 0,
+  "privilege_audit_generated_PE_blocks": 358,
+  "additional_CLI_STI_HLT_in_audited_user_blocks": 0,
+  "full_86Box_boots_or_installations_this_review": 0,
+  "ISO": [
+    {
+      "system": "98fe",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R3.iso",
+      "bytes": 657655808,
+      "sha256": "36cc343f0cd999acd6ba5f3083c6b8a3e61be3cdb54f68fd9810c9eeea6e57a2",
+      "unchanged": true
+    },
+    {
+      "system": "98se",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R3.iso",
+      "bytes": 660912128,
+      "sha256": "c0872a6d1c74562ea452a7ad1562869f040b44f81cb5500fdfd654526bd2a6e7",
+      "unchanged": true
+    },
+    {
+      "system": "me",
+      "path": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R3.iso",
+      "bytes": 453666816,
+      "sha256": "ec608e6dd1464801ac4c41f0f537cccb97420db0fd855e4c884c38a119daeccb",
+      "unchanged": true
+    }
+  ],
+  "limitations": [
+    "Static inventory covers top-level distribution payloads already extracted; nested optional cabinets and runtime-generated code are not an exhaustive universe.",
+    "Raw opcode hits are not executable instruction proof. Unresolved boundaries and indirect/generated paths remain explicitly unresolved.",
+    "CPL3 tests use Unicorn and modeled RAM interference, not the full Windows scheduler/exception dispatcher or a new 86Box installation.",
+    "No additional safe CMPXCHG-to-LOCK/XCHG site was established. Existing runtime handling and conditional algorithms remain intact."
+  ]
+}

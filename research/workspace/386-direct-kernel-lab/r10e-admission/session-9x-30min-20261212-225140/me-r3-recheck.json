@@ -1,0 +1,360 @@
+{
+  "uid": "ae0fa70bd2ab1e5f5fd8ff0ae818c5e5",
+  "records": 6120,
+  "final_records": 6123,
+  "native_shutdown": true,
+  "reboot": true,
+  "init_eax": [
+    4,
+    4
+  ],
+  "VWIN32_switch_snapshots": 3,
+  "serial_calls_verified": 320,
+  "workers": {
+    "threads": {
+      "2170191688": 128,
+      "2170192340": 128
+    },
+    "cross_call_overlaps": 0,
+    "thread_changes_in_return_value_order": 1,
+    "linearizable_history": true
+  },
+  "negative_controls_rejected": [
+    "retval",
+    "returned",
+    "entry_event",
+    "fs_base",
+    "unreadable",
+    "unique but reversed non-overlapping returns"
+  ],
+  "apps": [
+    {
+      "name": "Notepad",
+      "pid": 4294833779,
+      "tid": 4294776403,
+      "wait": 0,
+      "exit_sample": 0,
+      "matched_windows": 1
+    },
+    {
+      "name": "Calc",
+      "pid": 4294796891,
+      "tid": 4294877507,
+      "wait": 0,
+      "exit_sample": 0,
+      "matched_windows": 2
+    },
+    {
+      "name": "MSPaint",
+      "pid": 4294796891,
+      "tid": 4294877507,
+      "wait": 258,
+      "exit_sample": 259,
+      "matched_windows": 2
+    }
+  ],
+  "RO_diagnostic": [
+    [
+      80,
+      1,
+      0,
+      4294967295,
+      80,
+      1,
+      4294731887,
+      1
+    ],
+    [
+      81,
+      3220587401,
+      2,
+      1,
+      7798784,
+      3220587401,
+      66118,
+      7732468
+    ]
+  ],
+  "first_boot_errors": 1,
+  "phases": [
+    {
+      "phase": 2,
+      "calls": {
+        "Increment": 65,
+        "Decrement": 64,
+        "Exchange": 64,
+        "CompareExchange": 64,
+        "ExchangeAdd": 64
+      },
+      "matched": 32,
+      "mismatched": 32,
+      "aborts": {
+        "6": 0,
+        "11": 0,
+        "0": 0,
+        "7": 0,
+        "12": 0,
+        "8": 0,
+        "9": 0,
+        "13": 0,
+        "1": 0,
+        "5": 0,
+        "10": 0,
+        "14": 0,
+        "2": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "phase": 3,
+      "calls": {
+        "Increment": 18,
+        "Decrement": 38,
+        "Exchange": 3,
+        "CompareExchange": 0,
+        "ExchangeAdd": 256
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {
+        "6": 0,
+        "11": 0,
+        "0": 0,
+        "7": 0,
+        "12": 0,
+        "8": 0,
+        "10": 0,
+        "14": 0,
+        "2": 0
+      }
+    },
+    {
+      "phase": 4,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    },
+    {
+      "phase": 5,
+      "calls": {
+        "Increment": 119,
+        "Decrement": 157,
+        "Exchange": 54,
+        "CompareExchange": 12,
+        "ExchangeAdd": 0
+      },
+      "matched": 12,
+      "mismatched": 0,
+      "aborts": {
+        "6": 0,
+        "11": 0,
+        "0": 0,
+        "7": 0,
+        "12": 0,
+        "8": 0,
+        "9": 0,
+        "13": 0,
+        "1": 0,
+        "5": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "phase": 6,
+      "calls": {
+        "Increment": 520,
+        "Decrement": 513,
+        "Exchange": 321,
+        "CompareExchange": 1,
+        "ExchangeAdd": 0
+      },
+      "matched": 1,
+      "mismatched": 0,
+      "aborts": {
+        "6": 0,
+        "11": 0,
+        "0": 0,
+        "7": 0,
+        "12": 0,
+        "8": 0,
+        "9": 0,
+        "13": 0,
+        "1": 0,
+        "5": 0,
+        "3": 0,
+        "4": 0
+      }
+    },
+    {
+      "phase": 7,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    },
+    {
+      "phase": 8,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    },
+    {
+      "phase": 9,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 1,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {
+        "9": 0,
+        "13": 1
+      }
+    },
+    {
+      "phase": 10,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    },
+    {
+      "phase": 11,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    },
+    {
+      "phase": 12,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    },
+    {
+      "phase": 13,
+      "calls": {
+        "Increment": 0,
+        "Decrement": 0,
+        "Exchange": 0,
+        "CompareExchange": 0,
+        "ExchangeAdd": 0
+      },
+      "matched": 0,
+      "mismatched": 0,
+      "aborts": {}
+    }
+  ],
+  "counts": {
+    "VWIN32 0x59": [
+      1494,
+      0
+    ],
+    "VWIN32 0x5a": [
+      77,
+      0
+    ],
+    "VWIN32 0x5b": [
+      320,
+      0
+    ],
+    "redundant match MOV": [
+      45,
+      0
+    ],
+    "matched target store": [
+      45,
+      0
+    ],
+    "Client EAX store": [
+      77,
+      0
+    ],
+    "public Increment": [
+      722,
+      0
+    ],
+    "public Decrement": [
+      772,
+      0
+    ],
+    "public Exchange": [
+      442,
+      0
+    ],
+    "public CompareExchange": [
+      78,
+      0
+    ],
+    "public ExchangeAdd": [
+      320,
+      0
+    ],
+    "stock slow Increment": [
+      722,
+      0
+    ],
+    "stock slow Decrement": [
+      772,
+      0
+    ],
+    "stock slow CompareExchange": [
+      77,
+      1
+    ],
+    "stock slow ExchangeAdd": [
+      320,
+      0
+    ],
+    "native-entry CompareExchange": [
+      0,
+      0
+    ]
+  },
+  "counter_format": "retired, aborted",
+  "status": "Partial. Return order consistency for this trace only. PID re-use between app lifetimes is possible. No global atomicity or Windows performance claim."
+}

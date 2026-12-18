@@ -1,0 +1,308 @@
+{
+  "created_UTC": "2026-12-03T17:03:12.587014+00:00",
+  "counts": {
+    "solver_unsat": 213,
+    "solver_sat": 197,
+    "solver_unknown": 1,
+    "unique_candidates": 233,
+    "unique_local_unsat_candidates": 118,
+    "unique_cycles_and_bytes_dominators_any_CPU": 0
+  },
+  "progressive_module_summary": {
+    "analysis_revision": 2,
+    "modules": 13,
+    "counts": {
+      "local_functional_proofs": 213,
+      "windows_small": 39,
+      "bounded_stage_finished": 29,
+      "windows_medium": 9,
+      "not_explored_without_small_window_equivalence": 8,
+      "windows_large": 1,
+      "module_budget_exhausted": 2
+    },
+    "profiles": [
+      "386",
+      "dx2",
+      "dx4",
+      "am5x86",
+      "am5x86_160"
+    ],
+    "search_guidance_profiles": [
+      "386",
+      "dx2"
+    ],
+    "proofs_are_not_installation_approvals": true,
+    "no_execution_frequency_measurement_available": true,
+    "Windows_binary_changes": 0,
+    "promotion": "not_promoted"
+  },
+  "source_modules": [
+    {
+      "sha256": "013fed812688960ffdbacd4741e56295b9c6586de07c107ad45f240ec629dd8b",
+      "aliases": [
+        {
+          "system": "98fe",
+          "name": "gdi32.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\013fed812688960ffdbacd4741e56295b9c6586de07c107ad45f240ec629dd8b.json",
+      "discovery": {
+        "discovered_small": 1382,
+        "unconfirmed_boundary": 1990,
+        "entry_direct_flow_windows": 79,
+        "discovered_medium": 264,
+        "non_GPR_state_barriers": 3,
+        "discovered_large": 423
+      }
+    },
+    {
+      "sha256": "2d5670881a6d13a100e37da297f6eeb876f68b63073a28eb5d650625c60f9bf7",
+      "aliases": [
+        {
+          "system": "98se",
+          "name": "msvcrt.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\2d5670881a6d13a100e37da297f6eeb876f68b63073a28eb5d650625c60f9bf7.json",
+      "discovery": {
+        "discovered_small": 1478,
+        "entry_direct_flow_windows": 1621,
+        "discovered_medium": 165,
+        "large_window_without_demonstrated_potential_retained": 210,
+        "discovered_large": 48,
+        "unconfirmed_boundary": 70,
+        "non_GPR_state_barriers": 1
+      }
+    },
+    {
+      "sha256": "55553cd90ed08e8dd0aeaf27f5ae92b28741b0e7ed987a93573f17267b7a336f",
+      "aliases": [
+        {
+          "system": "me",
+          "name": "msvcrt.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\55553cd90ed08e8dd0aeaf27f5ae92b28741b0e7ed987a93573f17267b7a336f.json",
+      "discovery": {
+        "discovered_small": 1530,
+        "entry_direct_flow_windows": 1641,
+        "discovered_medium": 162,
+        "large_window_without_demonstrated_potential_retained": 207,
+        "discovered_large": 48,
+        "unconfirmed_boundary": 99,
+        "non_GPR_state_barriers": 1
+      }
+    },
+    {
+      "sha256": "77a500d1e7b48f38402c414d4c6c2568a00c5eaa96886fd1ba9f0b17c8487a4b",
+      "aliases": [
+        {
+          "system": "me",
+          "name": "vga.drv"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\77a500d1e7b48f38402c414d4c6c2568a00c5eaa96886fd1ba9f0b17c8487a4b.json",
+      "discovery": {
+        "discovered_small": 1202,
+        "unconfirmed_boundary": 712,
+        "non_GPR_state_barriers": 163,
+        "discovered_medium": 213,
+        "entry_direct_flow_windows": 826,
+        "large_window_without_demonstrated_potential_retained": 196,
+        "discovered_large": 123
+      }
+    },
+    {
+      "sha256": "8d19211138ad53f473bd276832af1d75289f074a2428f5f814c2ae53fe0bbe21",
+      "aliases": [
+        {
+          "system": "98se",
+          "name": "gdi32.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\8d19211138ad53f473bd276832af1d75289f074a2428f5f814c2ae53fe0bbe21.json",
+      "discovery": {
+        "discovered_small": 1382,
+        "unconfirmed_boundary": 1990,
+        "entry_direct_flow_windows": 79,
+        "discovered_medium": 264,
+        "non_GPR_state_barriers": 3,
+        "discovered_large": 423
+      }
+    },
+    {
+      "sha256": "9849996cafb98e048dbfe77c71fb74be7473a58082b99b6ea5e6888e26c11f69",
+      "aliases": [
+        {
+          "system": "me",
+          "name": "gdi32.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\9849996cafb98e048dbfe77c71fb74be7473a58082b99b6ea5e6888e26c11f69.json",
+      "discovery": {
+        "discovered_small": 1446,
+        "unconfirmed_boundary": 2053,
+        "entry_direct_flow_windows": 80,
+        "discovered_medium": 263,
+        "non_GPR_state_barriers": 1,
+        "discovered_large": 424
+      }
+    },
+    {
+      "sha256": "ae52625fe0b381aa41d5f9f2bee7e11faef2320c9362183366a3e81923cf725c",
+      "aliases": [
+        {
+          "system": "me",
+          "name": "dibeng.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\ae52625fe0b381aa41d5f9f2bee7e11faef2320c9362183366a3e81923cf725c.json",
+      "discovery": {
+        "non_GPR_state_barriers": 173,
+        "discovered_small": 3879,
+        "entry_direct_flow_windows": 238,
+        "discovered_medium": 1772,
+        "large_window_without_demonstrated_potential_retained": 4,
+        "unconfirmed_boundary": 8273,
+        "discovered_large": 2860
+      }
+    },
+    {
+      "sha256": "b07f0b9981dbd511497bb8f42ed9bfa67621d875d9b9de701d8e476c1d0a2779",
+      "aliases": [
+        {
+          "system": "me",
+          "name": "gdi.exe"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\b07f0b9981dbd511497bb8f42ed9bfa67621d875d9b9de701d8e476c1d0a2779.json",
+      "discovery": {
+        "discovered_small": 2684,
+        "unconfirmed_boundary": 2627,
+        "discovered_medium": 830,
+        "discovered_large": 1199,
+        "non_GPR_state_barriers": 1325,
+        "entry_direct_flow_windows": 2086,
+        "large_window_without_demonstrated_potential_retained": 521
+      }
+    },
+    {
+      "sha256": "b7c0b676cd8c9960da4c53deae8de846d1251e9534ef4e4b2f05c988306dd2bd",
+      "aliases": [
+        {
+          "system": "98fe",
+          "name": "dibeng.dll"
+        },
+        {
+          "system": "98se",
+          "name": "dibeng.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\b7c0b676cd8c9960da4c53deae8de846d1251e9534ef4e4b2f05c988306dd2bd.json",
+      "discovery": {
+        "non_GPR_state_barriers": 172,
+        "discovered_small": 3896,
+        "entry_direct_flow_windows": 239,
+        "discovered_medium": 1780,
+        "large_window_without_demonstrated_potential_retained": 4,
+        "unconfirmed_boundary": 8290,
+        "discovered_large": 2853
+      }
+    },
+    {
+      "sha256": "cc6c5c227108e7ace5ce72b42f810f718ce8c2413acda9edfe5a6c946678a16f",
+      "aliases": [
+        {
+          "system": "98se",
+          "name": "gdi.exe"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\cc6c5c227108e7ace5ce72b42f810f718ce8c2413acda9edfe5a6c946678a16f.json",
+      "discovery": {
+        "discovered_small": 2652,
+        "unconfirmed_boundary": 2386,
+        "non_GPR_state_barriers": 1326,
+        "entry_direct_flow_windows": 2079,
+        "discovered_medium": 773,
+        "large_window_without_demonstrated_potential_retained": 521,
+        "discovered_large": 1040
+      }
+    },
+    {
+      "sha256": "df9f2aab7f7119f214c5d743d961fde4bf324f19011fbbb7e9cf666856fba0ba",
+      "aliases": [
+        {
+          "system": "98fe",
+          "name": "msvcrt.dll"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\df9f2aab7f7119f214c5d743d961fde4bf324f19011fbbb7e9cf666856fba0ba.json",
+      "discovery": {
+        "discovered_small": 3505,
+        "entry_direct_flow_windows": 3915,
+        "discovered_medium": 826,
+        "large_window_without_demonstrated_potential_retained": 960,
+        "discovered_large": 693,
+        "unconfirmed_boundary": 1109,
+        "non_GPR_state_barriers": 2
+      }
+    },
+    {
+      "sha256": "f32f27681625443bec80237b75f9fefb9aaa257cb47165c51a57d9eb7236af71",
+      "aliases": [
+        {
+          "system": "98fe",
+          "name": "vga.drv"
+        },
+        {
+          "system": "98se",
+          "name": "vga.drv"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\f32f27681625443bec80237b75f9fefb9aaa257cb47165c51a57d9eb7236af71.json",
+      "discovery": {
+        "discovered_small": 1202,
+        "unconfirmed_boundary": 712,
+        "non_GPR_state_barriers": 163,
+        "discovered_medium": 213,
+        "entry_direct_flow_windows": 826,
+        "large_window_without_demonstrated_potential_retained": 196,
+        "discovered_large": 123
+      }
+    },
+    {
+      "sha256": "f4a166e4a73511a7e51e961af94176b56bd022fdce7a0ddb23f6cdcf86dab82e",
+      "aliases": [
+        {
+          "system": "98fe",
+          "name": "gdi.exe"
+        }
+      ],
+      "source": "C:\\Users\\user\\Downloads\\386-direct-kernel-lab\\r9-maximum-performance\\superopt\\modules-v2\\f4a166e4a73511a7e51e961af94176b56bd022fdce7a0ddb23f6cdcf86dab82e.json",
+      "discovery": {
+        "discovered_small": 2652,
+        "unconfirmed_boundary": 2386,
+        "non_GPR_state_barriers": 1326,
+        "entry_direct_flow_windows": 2079,
+        "discovered_medium": 773,
+        "large_window_without_demonstrated_potential_retained": 521,
+        "discovered_large": 1040
+      }
+    }
+  ],
+  "measured_records": 224,
+  "measurement_CPUs": [
+    "386",
+    "am5x86",
+    "am5x86_160",
+    "dx2",
+    "dx4"
+  ],
+  "actual_Windows_bytes_recovered": 0,
+  "actual_Windows_trampolines_removed": 0,
+  "ISOs_modified": 0,
+  "standalone_component_code_bytes_saved_per_profile": 5,
+  "standalone_component_RAM_pages_saved": 0,
+  "promotion": "not_promoted",
+  "scope": "Bounded representative module search. UNSAT is a local masked endpoint proof, not integration approval, profitability or an exhaustive result. Duplicate cost-guided searches are reported separately from unique candidates."
+}

@@ -1,0 +1,59 @@
+{
+  "UTC": "2026-12-15T01:42:57.457553+00:00",
+  "removed_files": 84,
+  "removed_logical_bytes": 2231894016,
+  "removed_allocated_bytes": 2213019648,
+  "backup_bytes": 687829435,
+  "new_folder_allocated_bytes": 688017408,
+  "net_estimated_allocated_reclaimed": 1525002240,
+  "free_before": 90323533824,
+  "free_after": 89662238720,
+  "global_free_change_may_include_other_projects": true,
+  "retained": [
+    {
+      "path": "386-direct-kernel-lab\\r10d-session\\windows\\fe-A3\\disk.img",
+      "bytes": 528482304,
+      "mtime": 1796545719029803000,
+      "sha256": "073a7d5ad824f13d61ffd9938c0e27833ae53af0de81257e801806817b988230"
+    },
+    {
+      "path": "386-direct-kernel-lab\\r10e-admission\\windows\\me-system-12b\\disk.img",
+      "bytes": 528482304,
+      "mtime": 1796944933354252100,
+      "sha256": "14b209c9227325db58ac64a8cdbe60a3c22f4fa91110b3c8220a614753e7b35d"
+    },
+    {
+      "path": "386-direct-kernel-lab\\r10e-admission\\session-9x-30min-20261212-225140\\timing-decoder-cost-r1\\dx4\\micro.img",
+      "bytes": 1474560,
+      "mtime": 1797117201339751900,
+      "sha256": "c655c81573312f8ecdcdb8f87e12854e66fc8681f574a97f45a87c6500bd1039"
+    },
+    {
+      "path": "386-direct-kernel-lab\\r10e-admission\\windows\\fe-system-data-9b\\disk.img",
+      "bytes": 528482304,
+      "mtime": 1796859141953182500,
+      "sha256": "e8baa05c96951a7cedefd9890ec50331449928d8fe2964c7b0169fb43c9096d1"
+    },
+    {
+      "path": "Windows 98 FE - 386 ISA R6e experimental.iso",
+      "bytes": 658147328,
+      "mtime": 1796277452890829000,
+      "sha256": "6f0df62cde3bde0ad134bb4248d5696dae7861a466736fbbc11eaf2c23eeded1"
+    },
+    {
+      "path": "Windows 98 SE - 386 ISA R6e experimental.iso",
+      "bytes": 661391360,
+      "mtime": 1796277458381476900,
+      "sha256": "8aa173fea20f572198c4a3fbec4f28cfe8abd12f8aee724b7653821349c1a52d"
+    },
+    {
+      "path": "Windows Me - 386 ISA R6e experimental.iso",
+      "bytes": 454100992,
+      "mtime": 1796277465280619300,
+      "sha256": "d92eb9a60aa11140f16fd867077fddc70ad9d44d5a3fad2028710eba3aa33b3a"
+    }
+  ],
+  "deleted_paths_confirmed_absent": true,
+  "retained_hashes_verified_after_deletion": true,
+  "SE_installed_disk_found": false
+}

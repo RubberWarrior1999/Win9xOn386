@@ -1,0 +1,71 @@
+{
+  "status": "ISO integration and file verification complete; full new guest installations not tested",
+  "date": "2026-12-02",
+  "systems": [
+    {
+      "system": "98fe",
+      "changed_payloads_vs_v2": 16,
+      "BSWAP_instances_with_386_fallback": 541,
+      "changed_cabinets": 16,
+      "CAB_members_verified": 1192,
+      "iso": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R3.iso",
+      "sha256": "36cc343f0cd999acd6ba5f3083c6b8a3e61be3cdb54f68fd9810c9eeea6e57a2"
+    },
+    {
+      "system": "98se",
+      "changed_payloads_vs_v2": 18,
+      "BSWAP_instances_with_386_fallback": 637,
+      "changed_cabinets": 14,
+      "CAB_members_verified": 510,
+      "iso": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R3.iso",
+      "sha256": "c0872a6d1c74562ea452a7ad1562869f040b44f81cb5500fdfd654526bd2a6e7"
+    },
+    {
+      "system": "me",
+      "changed_payloads_vs_v2": 21,
+      "BSWAP_instances_with_386_fallback": 392,
+      "changed_cabinets": 12,
+      "CAB_members_verified": 1103,
+      "iso": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R3.iso",
+      "sha256": "ec608e6dd1464801ac4c41f0f537cccb97420db0fd855e4c884c38a119daeccb"
+    }
+  ],
+  "changed_payloads": 55,
+  "BSWAP_fallback_instances": 1570,
+  "R2_and_R3_binary_comparisons": 108576,
+  "KERNEL32_InterlockedExchange_tests": 216,
+  "CAB_members_verified": 2805,
+  "386_fallback_486_plus_native_retained": true,
+  "all_old_v2_ISO_hashes_unchanged": true,
+  "remaining": "Indirect hardware callbacks and ambiguous/non-code raw matches are documented, not blindly rewritten. Full Windows installation and actual hardware/workload boot tests remain outstanding.",
+  "additional_user_mode_review": {
+    "report": "user-cas-review/summary.json",
+    "new_instruction_changes": 0,
+    "actual_CPL3_comparisons": 20480,
+    "synthetic_CPL3_comparisons": 4320,
+    "counterexample_families": 5,
+    "ISO_hashes_unchanged": true
+  },
+  "indirect_and_fixed_constant_followup": {
+    "report": "indirect-review/summary.json",
+    "new_data_role_matches": 92,
+    "new_instruction_changes": 0,
+    "fixed_constant_template_comparisons": 6912,
+    "ISO_hashes_unchanged": true
+  },
+  "previous_bit_CAS_review": {
+    "report": "bit-cas-review/summary.json",
+    "new_Windows_9x_sites": 0,
+    "synthetic_CPL3_comparisons": 24576,
+    "Server_reference_patterns": 3,
+    "ISO_hashes_unchanged": true
+  },
+  "BTC_NOT_CAS_review": {
+    "report": "toggle-cas-review/summary.json",
+    "accepted_new_Windows_9x_sites": 0,
+    "new_synthetic_CPL3_comparisons": 5024,
+    "analyzer_controls": 17,
+    "negative_controls": 7,
+    "ISO_hashes_unchanged": true
+  }
+}

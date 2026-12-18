@@ -1,0 +1,10 @@
+{
+  "files_reviewed": 6,
+  "runtime_files_patched": 3,
+  "runtime_sites": 189,
+  "installer_files_changed": 0,
+  "operation": "SHL register,1 to ADD same register,same register; same byte length and no memory/I/O access changed",
+  "flags": "Defined CF/OF/SF/ZF/PF are equal. AF differs because SHL leaves it undefined; require a CFG proof that a defined AF overwrite precedes every observation. Calls, returns, flag saves, BCD adjust and unknown flow stop the proof.",
+  "cycles": "Intel 80386 nominal register timing: SHL by 1 is 3 clocks, ADD reg,reg is 2. No real guest graphics benchmark performed.",
+  "scope": "Strong NE entry/internal control-flow only, exact instruction boundaries, no loader-fixup overlap. Whole-driver, code-generation, exception/debug observation and hardware workload behavior are not certified."
+}

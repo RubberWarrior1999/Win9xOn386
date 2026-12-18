@@ -1,0 +1,70 @@
+# Mapa de espacio reservado â€” R6e
+
+| Sistema | Módulo | Relleno anterior de selectores | Bytes reutilizados | Reserva seleccionada restante | Bytes DLL recuperados |
+|---|---|---:|---:|---:|---:|
+| 98fe | 1394bus.sys | 3780 | 420 | 192 | 0 |
+| 98fe | acpi.sys | 99 | 88 | 11 | 0 |
+| 98fe | aha894x.sys | 2393 | 0 | 0 | 0 |
+| 98fe | ddraw.dll | 62 | 0 | 0 | 0 |
+| 98fe | dibeng.dll | 340 | 0 | 0 | 0 |
+| 98fe | glu32.dll | 0 | 0 | 0 | 4096 |
+| 98fe | l3codeca.acm | 158 | 0 | 0 | 0 |
+| 98fe | neom.drv | 8228 | 0 | 0 | 0 |
+| 98fe | ntkern.vxd | 0 | 0 | 0 | 0 |
+| 98fe | ohci1394.sys | 827 | 0 | 0 | 0 |
+| 98fe | pca200e.sys | 341 | 0 | 0 | 0 |
+| 98fe | qdv.dll | 124 | 0 | 0 | 0 |
+| 98fe | qdvd.dll | 93 | 0 | 0 | 0 |
+| 98fe | quartz.dll | 248 | 0 | 0 | 0 |
+| 98fe | tilynx.sys | 310 | 0 | 0 | 0 |
+| 98fe | tm20dec.ax | 93 | 0 | 0 | 0 |
+| 98fe | vga.drv | 0 | 0 | 0 | 0 |
+| 98fe | wbemcomn.dll | 31 | 0 | 0 | 4096 |
+| 98se | 1394bus.sys | 4034 | 420 | 192 | 0 |
+| 98se | acpi.sys | 99 | 88 | 11 | 0 |
+| 98se | aha894x.sys | 2393 | 0 | 0 | 0 |
+| 98se | ddraw.dll | 62 | 0 | 0 | 0 |
+| 98se | dibeng.dll | 340 | 0 | 0 | 0 |
+| 98se | glu32.dll | 0 | 0 | 0 | 4096 |
+| 98se | msyuv.dll | 62 | 0 | 0 | 0 |
+| 98se | neom.drv | 8228 | 0 | 0 | 0 |
+| 98se | ntkern.vxd | 0 | 0 | 0 | 0 |
+| 98se | ohci1394.sys | 923 | 0 | 0 | 0 |
+| 98se | pca200e.sys | 341 | 0 | 0 | 0 |
+| 98se | qdv.dll | 629 | 0 | 0 | 0 |
+| 98se | qdvd.dll | 62 | 0 | 0 | 0 |
+| 98se | quartz.dll | 248 | 0 | 0 | 0 |
+| 98se | sbp2port.sys | 2331 | 0 | 0 | 0 |
+| 98se | sonydcam.sys | 31 | 0 | 0 | 0 |
+| 98se | tilynx.sys | 310 | 0 | 0 | 0 |
+| 98se | vga.drv | 0 | 0 | 0 | 0 |
+| 98se | wbemcomn.dll | 31 | 0 | 0 | 4096 |
+| 98se | wmregdel.exe | 31 | 0 | 0 | 0 |
+| me | 1394bus.sys | 4065 | 420 | 192 | 0 |
+| me | 61883.sys | 282 | 0 | 0 | 0 |
+| me | acpi.sys | 99 | 88 | 11 | 0 |
+| me | ddraw.dll | 62 | 0 | 0 | 0 |
+| me | dibeng.dll | 340 | 0 | 0 | 0 |
+| me | diskvsd.vxd | 0 | 0 | 0 | 0 |
+| me | glu32.dll | 0 | 0 | 0 | 4096 |
+| me | ks.sys | 272 | 0 | 0 | 0 |
+| me | msadds32.ax | 31 | 0 | 0 | 0 |
+| me | msaud32.acm | 31 | 0 | 0 | 0 |
+| me | nic1394.sys | 68 | 0 | 0 | 0 |
+| me | ntkern.vxd | 0 | 0 | 0 | 0 |
+| me | nvdisp.drv | 748 | 0 | 0 | 0 |
+| me | ohci1394.sys | 827 | 0 | 0 | 0 |
+| me | pca200e.sys | 341 | 0 | 0 | 0 |
+| me | qdv.dll | 629 | 0 | 0 | 0 |
+| me | qdvd.dll | 62 | 0 | 0 | 0 |
+| me | quartz.dll | 248 | 0 | 0 | 0 |
+| me | rt.sys | 136 | 0 | 0 | 0 |
+| me | sbp2port.sys | 2523 | 0 | 0 | 0 |
+| me | sonydcam.sys | 31 | 0 | 0 | 0 |
+| me | tcpip.sys | 744 | 0 | 0 | 0 |
+| me | vga.drv | 0 | 0 | 0 | 0 |
+| me | wbemcomn.dll | 31 | 0 | 0 | 4096 |
+| me | wmadmoe.dll | 279 | 0 | 0 | 0 |
+| me | wmpvis.dll | 1143 | 0 | 0 | 0 |
+
+El relleno anterior sin revisiÃ³n es candidato, no autorizaciÃ³n para sobrescribirlo. Cada JSON distingue inicializaciÃ³n activa/compartida, auxiliares nativos o de fallo, importaciones, relleno seleccionado y relleno de asignaciÃ³n nueva. Las referencias indirectas pendientes impiden borrar auxiliares.

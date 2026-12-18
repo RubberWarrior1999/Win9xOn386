@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-02",
+  "revision": "R5",
+  "baseline": "R4",
+  "new_RT_CAS_paths": 4,
+  "new_RT_binary_files": 1,
+  "RT_original_comparisons": 70400,
+  "RT_additional_IF0_fragment_comparisons": 480,
+  "RT_total_comparisons": 70880,
+  "VGA_files_reviewed": 6,
+  "VGA_runtime_files_changed": 3,
+  "VGA_sites_per_runtime_file": 63,
+  "VGA_total_SHL_to_ADD_sites": 189,
+  "VGA_opcode_input_comparisons": 136302,
+  "VGA_actual_carry_chain_comparisons": 1024,
+  "new_binary_files_total": 4,
+  "guest_boots": 0,
+  "graphics_benchmark_performed": false,
+  "all_possible_CAS_paths_exhausted": false,
+  "RT_IF_policy": "Whole-loop folding only with incoming IF=0; IF=1 retains original loops and per-atomic protected compare/store.",
+  "native_CPU_paths_and_existing_R4_repairs_preserved": true,
+  "CAB_files_rebuilt": 5,
+  "CAB_members_verified": 410,
+  "ISO": [
+    {
+      "system": "98fe",
+      "source": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R4.iso",
+      "source_sha256": "1a0cfb5062876ff047b4a873772e123b1487edff25d48ada42ad61ec1b3632a3",
+      "output": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R5.iso",
+      "sha256": "51899666163dc85e25e278068ac5f66293f2ec7fe3a3d39a86e7f71fc48ef91a",
+      "bytes": 657987584,
+      "changed_cabinets": 1,
+      "earlier_media_preserved_except_merged_cabinets_and_note": true,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 5134
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 5134
+        }
+      ],
+      "interactive_boot_image_exact": true,
+      "identity_fields_not_hardcoded": true,
+      "boot_catalog_only_initial_image_LBA_adjusted": true,
+      "new_full_installation_or_guest_boot_tested": false
+    },
+    {
+      "system": "98se",
+      "source": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R4.iso",
+      "source_sha256": "b0db66b622adbb5c472244ec0dec480521211ca8f53c9947b1993951b94e38b8",
+      "output": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R5.iso",
+      "sha256": "f2c8760356827a207b2568eedd0a65475ff9fc40ee10f5efa9ca95791a88acaf",
+      "bytes": 661139456,
+      "changed_cabinets": 2,
+      "earlier_media_preserved_except_merged_cabinets_and_note": true,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 3542
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 3542
+        }
+      ],
+      "interactive_boot_image_exact": true,
+      "identity_fields_not_hardcoded": true,
+      "boot_catalog_only_initial_image_LBA_adjusted": true,
+      "new_full_installation_or_guest_boot_tested": false
+    },
+    {
+      "system": "me",
+      "source": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R4.iso",
+      "source_sha256": "4af60c3d0ac9eb196384404ac9759c07ed7ac67559a49ccc24e471224aae8fd7",
+      "output": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R5.iso",
+      "sha256": "424c5ee787df1d88efaa891aa932648b52ccaf3e18c75e5db808be8f6a7bb87c",
+      "bytes": 453918720,
+      "changed_cabinets": 2,
+      "earlier_media_preserved_except_merged_cabinets_and_note": true,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 956
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 956
+        }
+      ],
+      "interactive_boot_image_exact": true,
+      "identity_fields_not_hardcoded": true,
+      "boot_catalog_only_initial_image_LBA_adjusted": true,
+      "new_full_installation_or_guest_boot_tested": false
+    }
+  ],
+  "limits": "Instruction/CFG and file verification only. No complete Windows graphics/boot/workload validation. Protected RT paths assume UP ordinary non-faulting RAM and no transient stack-scratch alias; not a full RT driver/hardware port. VGA AF is proved overwritten before observation in the decoded strong flow; opaque/generated/overlapping paths are not exhaustively certified."
+}

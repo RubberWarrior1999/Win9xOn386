@@ -1,0 +1,1898 @@
+[
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/veto-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/veto-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/veto-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/veto-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-cpu-identification-audit/cleanup-old-media.ps1",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/reconstructed/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/original/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/template-controls/original/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "win98se-386-audit/reports/se-automatic-v1/staged-sysdm-snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "win98se-386-audit/reports/se-automatic-v1/active-disk-snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/safe-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/safe-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/safe-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/safe-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/original-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/original-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-progress/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/safe-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/safe-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/safe-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/safe-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/mailbox-regressions.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/original-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/original-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-corrected/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/safe-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/safe-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/safe-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/safe-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/original-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/original-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/recipe-controls/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261215-latest/inventory.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261215-latest/finalize.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261215-latest/cleanup.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261215-latest/addendum.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261204/recover_media.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261204/prepare_cleanup.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261204/inventory.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261204/finalize_cleanup.py",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/cleanup-20261204/cleanup_media.ps1",
+    "reason": "local cleanup tool retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/memory-pointer/dlc-original/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/memory-differential/dlc-original/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/wmi-progress-live70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/tcpip-vxd-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/tcpip-normal-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/tcpip-all-normal-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/task-list-live70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/memory-differential/am386-vga/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/shlwapi-fault-live/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/rundll32-kernel32-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-retired/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-retired/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/regsvr32-sqloledb-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/regsvr32-odbc-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/regsvr32-mtxdm-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/regsvr32-msdart-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/registration-search-path-boot70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/registration-java-active70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/post-setup-gray-second70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/post-setup-gray-live70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/post-ntkern-live/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/post-inline-live/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/post-cmpxchg-live/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/normal-profile-loop-detail70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/normal-online-services70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/normal-media-initialization70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/normal-explorer-gray70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/normal-explorer-after-scandisk70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/normal-after-group-conversion70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/msjava-patch-scandisk70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/msjava-patch-boot70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/msinfo-user-attempt-post-ac70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/msinfo-probe-running70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/msinfo-post-ac70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-frequency/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-frequency/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/kernel32-fault-live/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/java-restored-active70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/java-next-stage-live70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/hidden-me-before-restart70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/hardware-protection-live/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/explorer-msoert2-fault70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/desktop-reboot70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/desktop-reboot-latest70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/cpu-identity-live70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/cpu-identity-98fe-live70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/cpu-family-before-ac70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/cpu-family-after-ac70-kernel/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/cpu-family-after-ac70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/after-tcpip70/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/after-tcpip-normal70/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/after-tcpip-all-normal70/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/after-odbc-cli-boot70/snapshot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-controls/original-dlc/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-controls/original-dlc/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/86box70-unpatched-cmpxchg/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/86box70-after-vmm-patch/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/86box70-after-vmm-ntkern-all/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/86box70-after-ntkern-helpers/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/86box70-after-kernel32-patch/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "winme-386-audit/reports/install-386-v2/boot-failure/86box70/boot-trace.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-controls/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/generated-block-controls/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/gangload-controls/reconstructed/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/gangload-controls/original/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/gangload-controls/original/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10b-sign-hybrid-audit/gangload-controls/conventional/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-trace-4/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-trace-3/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-trace-2/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-trace-1/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/mailbox-location.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-through-phase-9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-through-phase-7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-through-phase-5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-through-phase-3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-through-phase-13.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-second-boot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/journal-before-reboot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/API-first-boot-certificate.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12b/API-final-certificate.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/mailbox-location.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-through-phase-9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-through-phase-7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-through-phase-5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-through-phase-3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-through-phase-13.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-second-boot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/journal-before-reboot.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/API-first-boot-certificate.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-system-12/API-final-certificate.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-9/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-9/control-processed-7f1dd0ef00660503.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-8/native-process-exit.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-7/control-processed-6da1b0b0ac400501.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-6-config/control-processed-6da1b0b0ac400403.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-6-config/control-processed-6da1b0b0ac400402.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-6-config/control-processed-6da1b0b0ac400401.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-5-cx486dlc/control-processed-6da1b0b0ac400302.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-5-cx486dlc/control-processed-6da1b0b0ac400301.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-4/control-processed-6da1b0b0ac400203.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-4/control-processed-6da1b0b0ac400202.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-4/control-processed-6da1b0b0ac400201.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-3/control-processed-6da1b0b0ac400102.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-3/control-processed-6da1b0b0ac400101.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-2/control-processed-6da1b0b0ac400004.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-2/control-processed-6da1b0b0ac400003.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-2/control-processed-6da1b0b0ac400002.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-graphics-2/control-processed-6da1b0b0ac400001.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-explorer-1/control-processed-5ac1050b1578d9f6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-explorer-1/control-processed-0d6917a99e263aa6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-durable-1/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-durable-1/control-processed-f5596f4ff5847aec.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-durable-1/control-processed-7cc6d1762a6ea296.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-durable-1/control-processed-51be5d3953765412.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/integration-round2/Me9-final-native-journal.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/integration-round2/Me8-final-native-disk-journal.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/integration-round2/Me7-last-native-disk-journal.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/integration-round2/Me7-final-native-disk-journal.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/integration-round2/Me11-final-native-journal.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/integration-round2/Me10-final-native-journal.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/lifecycle-watch-processed-on.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/init-boundary-watch-processed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-fddaa57aa9fc65ad.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-fadf0f1dafdb645e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-f926d6bdfd0f6847.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-f0c74cd3e167e6d7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-f02f4db34410a332.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-edf1002196687be2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-e74d6c9091fa470a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-e18612a7d9b30e83.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-dc73df17e884d97a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-d918be531381f86a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-d6c8fd4033108439.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-d3d2004e8c94089a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-cefd9243ea8362aa.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-cc5fb172bda7d28c.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-cc4c0e89c8a97505.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-c9e6446d8255b8b4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-c94915ffa1db3d88.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-c7cccfea1e56f402.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-c47680ea5b0bd178.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-c06e353a2508d3aa.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-b66026dc608d2aed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-b23f0af253e3f94c.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-a78fa1198d630608.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-a58c2fa4dda12616.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-a25a014521346c9a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-96f47782389a0e38.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-8e086e94f6ba1f67.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-81681f29fa77d4ce.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-7f8705b2da1b437b.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-7f558c1e5cb26bd5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-7dd16481f6cbab3d.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-74941ebe41895894.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-7183bb3e0a6e5db6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-6e24f958bc45f1bf.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-6b5d7c8c3cadd200.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-62157b3f5ce148bf.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-5bbb8b9841cb592f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-58d2b37e5d25865d.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-48bd0c2b66d81ec2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-47cce6346327620e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-45bdb1cef45a4042.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-3cadbb05853c7dff.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-39bcccbf4eb5b518.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-33bbd2c5048a518a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-3319a54439265537.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-2b68f53d55866925.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-28a40a86de0fbd3d.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-22ced0f8171c02ed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-17a167235d77d554.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-16517335cd8c3ddf.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-123f486e615fd137.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-117c36c30f6c21e1.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-0e2252b87b39a306.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-08b66017b6f4a709.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/control-processed-06516d94f24f02d6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-observation-response-081d83560f24e9a7.json",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-observation-processed-6814a5262b643a9a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-observation-processed-18db5085a80c8e78.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-observation-processed-081d83560f24e9a7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-loading-processed-ca1b5ac422b0d52e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-loading-processed-b1093876cfe14537.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/bounded-loading-processed-7e8a3579121a6996.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-fa1d23c7c6f567ed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-f77bf0dd4b042a87.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-efb427a3d8ba45d0.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-e258e7c9622dc196.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-c3dd7dd609c7abe0.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-c20186b7d4a7203a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-bbab0b78b47547e8.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-b6cbec04b834c0a5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-a9097690e171bbcb.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-a53baac8ea8c2e56.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-9c672fcdb7f75d1e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-8c75217129b191d9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-86d10e000227e95e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-8147f05a089e1722.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-7b0776e607ece60c.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-714e0a0075f5d2fd.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-6e0e12bf9c44b5b8.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-6563694e7e5c87f3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-642207785c6a51ca.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-44731f35d2cecfb4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-3cf3b8529d7fddae.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-3bc76108750d2ad4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-388fa2cbd4121c62.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-34688c3935d00633.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-2e10bd6f2aae8ba5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-28c4128ab4196f56.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-255f8a20100ac282.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-1d1cde99904a6fe9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-0f61bdee0ceaf563.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-0eed2ccb526edbac.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-0e6b3c25beebaa8e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-07448cfa55699ac3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-068a982424d5ee46.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-9/API-request-processed-0319e9a8fa294606.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/stretch-watch-processed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/native-sound-watch-processed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/file-watch-processed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/data-progress-processed-f5a58649cd99a558.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-f9a51170db12f31e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-f605a17fd7167e44.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-f1f6a46034dec6dd.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-b46906146794dfb3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-b40e23b4f7ce2ad6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-adb5661936bf4e0f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-9e2e9e24524ef5c5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-7f710ccdca3c66f5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-7130b480cbf05635.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-698e64d31efbcf13.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-6314533fc41bcadd.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-62d0394ee49951cb.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-62aad2cb63c6feb7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-5702447e2ebd399c.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-50ec560dc2239c59.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-3d7efd6d4f4c5e84.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-383ba8e88e6971f2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/control-processed-3101b83cda67a1bb.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/API-request-processed-f37b9ffd3b9054a9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-8/API-request-processed-a190569dacea9ab5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A5/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A4/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A4/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A3/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A2/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A1/matrix-progress.json",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A1/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/me-A1/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A3/matrix-progress.json",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A3/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A3/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A2/matrix-progress.json",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A2/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A2/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10c-generated-code-contracts/windows/original-am386/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10c-generated-code-contracts/windows/original-am386/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-memory-media-processed-11b4b3e41e528593.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-memory-media-processed-08d11de679e63de1.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-journal-service-installed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-journal-processed-5489f31314aaf68f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-journal-processed-4013fb9da02cf0d2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-journal-identity-diagnostics-installed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-health-media-processed-fab099fe254964b2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/native-health-media-processed-f4c3233cb039af9a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/live-native-journal-error-5489f31314aaf68f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/live-native-journal-error-4013fb9da02cf0d2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/generator-snapshot-service-installed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/generator-snapshot-result.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/generator-snapshot-processed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/generator-snapshot-attempt.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-fcb532ade29c48d1.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-f4f3085640cb5de3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-e2910aaf83a1b788.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-e08fc9dc5a3a6531.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-dd8925642eddedfa.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-d8d9e7e926c89262.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-d45c1e8bcef9cbc4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-c00e2b797b6b21ea.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-bf0b68736bbec3b4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-b691384474997a02.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-a5eaaafaa343c609.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-a440c88d80979e7a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-8e2a74a7e1258497.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-7f8cbf23055a9ca4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-7ee4567ac41e11c7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-7a452a31d46b50fd.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-50b1a2ab13412796.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-3eae3ed221b42adb.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-3ea066ef05639293.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-3c2c9ee8cdca4cb7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-3415c5eba57eb863.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-3325f2438da04bcd.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-308b2734e03fdfdf.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-28eec963435d2b2e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-2859ffdc534a5a28.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-14d40405064a91c1.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/control-processed-02cb00b402aed1d4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/API-snapshot-service-installed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-7/API-snapshot-processed-f0cbaedf6e20d904.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-6/control-processed-f00469576ff204d3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-6/control-processed-df5d2dccb791ba0f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-6/control-processed-b1ebf050927065ef.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-6/control-processed-b04f086efbf47910.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-5/control-processed-a42b591c39fdab20.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-5/control-processed-731b591c39fdab20.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A1/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A1/matrix-progress.json",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10d-session/windows/fe-A1/mailbox-proof.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-session-20261210-185350/process-context-reader-qualification.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/fe-r10e-A0/control-processed-ff8672ec290dc881.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/fe-cursor-2/mailbox.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/fe-cursor-1/mailbox.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/VWIN32-indirect-snapshot-qualification.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-4/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-4/API-final.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-fdca2430f91e43c7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-e3fa337d607ccf17.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-b9ee45cc166ab736.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-b3c5bdcf2ff3e7e2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-a09cc9cb7b82b3ed.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-46fec2e19f735a07.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-0e41bfbf30adf558.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/control-processed-0e1dad815458b86a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-11/API-final.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/source/generated_nic4360_pit.py",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/live-NMI-snapshot-qualification.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/FLAGS-PIT-analysis-snapshot-02.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/FLAGS-PIT-analysis-snapshot-01.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/profile-snapshot-processed-59a937944f8cd3a9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/profile-snapshot-processed-35575fe4f9130346.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/profile-snapshot-59a937944f8cd3a9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/profile-snapshot-35575fe4f9130346.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/component-PIT-analysis-snapshot-03.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/component-PIT-analysis-snapshot-02.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/system-night-20261210/component-PIT-analysis-snapshot-01.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/references/patcher9x/pe/pew.c",
+    "reason": "non-UTF text"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-6998de519279b06f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-5f091a414a474dff.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-24e109680038e4d2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-0a4581ebdd2d05a4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-e983613b79295479.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-e6fb97c069df9016.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-cf693eda41658d37.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-bd1496b3718a1631.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-bcca215f353e97bf.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-bc67ea725ace2e4b.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-b9cf5d58f25a4c25.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-b1535a94a809f20f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-a809c2f678df4021.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-a7fef5c9b3879929.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-a4c6ab1dfbdbe47e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-8313014f7d30b12a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-787f1ec6461b9911.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-7435b54c459970f4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-697069d2e2bf9917.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-1b58387a1b30c5d6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-11d42f5121cdc7fa.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-request-processed-0ce1ad0b258fa3b2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/API-final.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-observation-response-5b8ca5a5b11c2c71.json",
+    "reason": "large encoded byte payload"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-observation-processed-5b8ca5a5b11c2c71.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-observation-processed-4ea2449d8bd7b224.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-observation-processed-30689de132081cf4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-fb46438bfa14df03.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-f55b2e9e006ff039.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-d237a9f862aef916.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-be874b0c3ea241b5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-97c782cdf34a6be3.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/bounded-loading-processed-8dc22bee78ed9f3f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-9e4e4a3c182f8511.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-90d468b40224f3e9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-8d5c409c2066fa4a.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-7f070c0baafc0e8b.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-76fc311314053025.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-73264e24ee03337e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-6eb60bffc5bd7e78.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-6e129079e51e3f9e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-652dab1267335c0e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-637b49d6937d4de6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-571f56eae879b4f7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-55e63bc4ecd831c7.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-4194a6af747af9a6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-35993dfc4374ce1f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-33e207379faa6cdf.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-31efe59342fa579b.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-31855c2aa481b7c2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-3114af9f0997cef0.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-2d55ee62e04be803.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-2d3e868e77929ae4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-2be19128bc3ce78f.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-2b3b0aa6f9b23db1.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-28b1a414d7bb37b5.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-1bb0c290263c05a2.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-1a5f659422ab4753.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-107bd140b68ae753.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-0ac0e8b91bae03d9.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-04ec892346feefc4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-01b4d45fb6b6665d.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/close-watch-processed-on.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-fbcf61fda2dec7f4.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-fb2dfa4fdcf96a55.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-f8f096c79b183ac6.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-ea816037c0ab0714.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-e7ef3e52927e0518.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-e3f42f1653dcca58.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-dc0d199b1338ee4e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-dbedc16d290c96be.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-dbb69ad539c10a37.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-d8a0c1cb5270d45b.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-d601d334237dfcfa.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-d573d9fc2ed31ecc.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-cce215f71744c74b.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-cb9dde5fea587c00.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-c0615262496d760e.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-bc0c2050cc037248.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/control-processed-b8a87ef57fe34b5c.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/gangload-snapshots.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10e-admission/windows/me-apps-10/lifecycle-watch-processed-on.json",
+    "reason": "raw runtime/host record"
+  },
+  {
+    "path": "386-direct-kernel-lab/recovery-20261203/remove_validation_copies.ps1",
+    "reason": "Local cleanup/recovery orchestration retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/recovery-20261203/prepare_cleanup.py",
+    "reason": "Local cleanup/recovery orchestration retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/recovery-20261203/post_cleanup_verify.py",
+    "reason": "Local cleanup/recovery orchestration retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/r10-performance-integration/source/cleanup_private_disks.ps1",
+    "reason": "Local cleanup/recovery orchestration retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/recovery-20261203/finalize_delivery.py",
+    "reason": "Local cleanup/recovery orchestration retained privately"
+  },
+  {
+    "path": "386-direct-kernel-lab/recovery-20261203/cleanup_media.ps1",
+    "reason": "Local cleanup/recovery orchestration retained privately"
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "modules": 5498,
+  "errors": 0,
+  "candidate_windows": 145427,
+  "windows_with_changed_flags_killed": 18976,
+  "strong_NE_LE_candidate_windows": 6117,
+  "unique_proof_certificates_this_run": 16636,
+  "universal_normalization_theorems": 32,
+  "solver": "5.4.1.0 145c0c51570a357cc558ce898ce77573ba9d4fbf 145c0c5",
+  "binary_changes_applied": 0,
+  "bytes_physically_recovered": 0,
+  "scope": "Data proven by per-instance bit-vectors in early reports or composition of universal Z3-proven mask rules with checked concrete certificates. Defined flag equality is separate; unproved/undefined differences require a defined overwrite before any observer/fault. Candidate byte savings overlap and cannot be summed as realized savings. Memory/LOCK/concurrent accesses are excluded; nonadjacent auxiliary-register patterns remain pending."
+}

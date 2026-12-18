@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-02",
+  "status": "Further indirect-flow and fixed-constant review recorded; no new Windows binary change justified",
+  "PE_modules_with_pending_sites_reviewed": 126,
+  "NE_candidate_modules_reviewed": 105,
+  "LE_modules_reviewed": 44,
+  "consolidated_sites": 811,
+  "new_data_role_evidence": {
+    "firmware_matches": 41,
+    "audio_table_matches": 50,
+    "command_table_matches": 1,
+    "total": 92
+  },
+  "unresolved_counts_by_format": {
+    "PE": 11,
+    "NE": 105,
+    "LE": 58
+  },
+  "tentative_pointer_flow_contexts_kept_separate": 293,
+  "NE_selector_only_offset_tests": 9,
+  "NE_bounded_dispatch_tests": 42,
+  "KERNEL32_CPL3_indirect_landings": 6,
+  "SCSIPORT_reader_input_cases": 256,
+  "conditional_ADO_JRO_CPL3_cases": 10,
+  "audio_typed_data_cases": 50,
+  "audio_cosine_values_verified": 642,
+  "original_firmware_reader_fixtures": 11,
+  "fixed_constant_inline_candidates_before_data_exclusion": 17,
+  "fixed_constant_inline_candidates_excluded_as_audio_data": 2,
+  "fixed_constant_helper_call_candidates": 7,
+  "kernel_CompareExchange_import_calls_reviewed": 105,
+  "fixed_constant_pure_retry_template_comparisons": 6912,
+  "RT_SYS_status": "Promising zero-drain candidate, not adopted: experimental whole-loop XCHG changes selected list under an intervening clear; caller serialization invariant not established.",
+  "new_Windows_instruction_sites_changed": 0,
+  "new_ISO_changes": 0,
+  "new_full_86Box_boots_or_installations": 0,
+  "ISO": [
+    {
+      "system": "98fe",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 FE - 386 ISA R3.iso",
+      "sha256": "36cc343f0cd999acd6ba5f3083c6b8a3e61be3cdb54f68fd9810c9eeea6e57a2",
+      "unchanged": true
+    },
+    {
+      "system": "98se",
+      "path": "C:\\Users\\user\\Downloads\\Windows 98 SE - 386 ISA R3.iso",
+      "sha256": "c0872a6d1c74562ea452a7ad1562869f040b44f81cb5500fdfd654526bd2a6e7",
+      "unchanged": true
+    },
+    {
+      "system": "me",
+      "path": "C:\\Users\\user\\Downloads\\Windows Me - 386 ISA R3.iso",
+      "sha256": "ec608e6dd1464801ac4c41f0f537cccb97420db0fd855e4c884c38a119daeccb",
+      "unchanged": true
+    }
+  ],
+  "limitations": [
+    "A pointer to executable-section bytes is not proof that those bytes execute; data exports and coefficient tables exist inside .text.",
+    "Direct/initial-pointer, address-taken and literal-pointer evidence are separate tiers; self-modifying code, callbacks and unproved paths remain.",
+    "Instruction fixtures and stubbed hardware outputs do not replace complete Windows/device runs.",
+    "The zero/fixed-value constant scan is candidate generation over bounded paths and local spills; values must dominate the actual loop on all relevant paths before rewriting."
+  ]
+}

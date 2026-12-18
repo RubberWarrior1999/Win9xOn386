@@ -1,0 +1,67 @@
+"""Extract selected CAB members through Microsoft's host Cabinet.dll FDI API.
+
+This tests the host FDI implementation, not Windows 9x Setup itself.
+All reads/writes stay within the explicitly selected CAB directory/output.
+"""
+import ctypes as C
+from pathlib import Path
+import json,hashlib,argparse
+I=C.c_ssize_t;U=C.c_uint;P=C.c_void_p;L=C.c_int32
+class ERF(C.Structure):_fields_=[('erfOper',C.c_int),('erfType',C.c_int),('fError',C.c_int)]
+class NOTIFY(C.Structure):
+ _fields_=[('cb',L),('psz1',C.c_char_p),('psz2',C.c_char_p),('psz3',C.c_char_p),('pv',P),('hf',I),('date',C.c_ushort),('time',C.c_ushort),('attribs',C.c_ushort),('setID',C.c_ushort),('iCabinet',C.c_ushort),('iFolder',C.c_ushort),('fdie',C.c_int)]
+ALLOC=C.CFUNCTYPE(P,U);FREE=C.CFUNCTYPE(None,P);OPEN=C.CFUNCTYPE(I,C.c_char_p,C.c_int,C.c_int);READ=C.CFUNCTYPE(U,I,P,U);WRITE=C.CFUNCTYPE(U,I,P,U);CLOSE=C.CFUNCTYPE(C.c_int,I);SEEK=C.CFUNCTYPE(L,I,L,C.c_int);NOTIFIER=C.CFUNCTYPE(I,C.c_int,C.POINTER(NOTIFY))
+def extract(cab,out,names):
+ cab=Path(cab).resolve();out=Path(out).resolve();out.mkdir(parents=True,exist_ok=True)
+ wanted={n.lower() for n in names};files={};events=[];errors=[];copied=[]
+ crt=C.CDLL('msvcrt');crt.malloc.argtypes=[C.c_size_t];crt.malloc.restype=P;crt.free.argtypes=[P];crt.free.restype=None
+ def alloc(n):return crt.malloc(n)
+ def free(p):crt.free(p)
+ def add(f):
+  handle=max(files.keys(),default=100)+1;files[handle]=f;return handle
+ def openfile(name,flags,mode):
+  try:
+   p=Path(name.decode('mbcs')).resolve();assert p.parent==cab.parent and not flags&3
+   return add(p.open('rb'))
+  except Exception as e:errors.append(str(e));return -1
+ def read(handle,p,n):
+  try:b=files[handle].read(n);C.memmove(p,b,len(b));return len(b)
+  except Exception as e:errors.append(str(e));return 0xffffffff
+ def write(handle,p,n):
+  try:return files[handle].write(C.string_at(p,n))
+  except Exception as e:errors.append(str(e));return 0xffffffff
+ def close(handle):
+  try:files.pop(handle).close();return 0
+  except Exception as e:errors.append(str(e));return -1
+ def seek(handle,n,whence):
+  try:return files[handle].seek(n,whence)
+  except Exception as e:errors.append(str(e));return -1
+ def notify(kind,ptr):
+  n=ptr.contents;name=(n.psz1 or b'').decode('mbcs');events.append({'type':kind,'name':name,'folder':n.iFolder,'error':n.fdie})
+  try:
+   if kind==2:
+    if name.lower() not in wanted:return 0
+    assert Path(name).name==name and name not in ('.','..')
+    copied.append(name);return add((out/name).open('wb'))
+   if kind==3:return int(close(n.hf)==0)
+   if kind==4:
+    return 0 if n.fdie==0 and (cab.parent/name).is_file() else -1
+   return 0
+  except Exception as e:errors.append(str(e));return -1
+ callbacks=[ALLOC(alloc),FREE(free),OPEN(openfile),READ(read),WRITE(write),CLOSE(close),SEEK(seek)]
+ notifier=NOTIFIER(notify);dll=C.CDLL('cabinet.dll');erf=ERF()
+ dll.FDICreate.argtypes=[ALLOC,FREE,OPEN,READ,WRITE,CLOSE,SEEK,C.c_int,C.POINTER(ERF)];dll.FDICreate.restype=P
+ dll.FDICopy.argtypes=[P,C.c_char_p,C.c_char_p,C.c_int,NOTIFIER,P,P];dll.FDICopy.restype=C.c_int
+ dll.FDIDestroy.argtypes=[P];dll.FDIDestroy.restype=C.c_int
+ ctx=dll.FDICreate(*callbacks,-1,C.byref(erf));assert ctx
+ try:ok=bool(dll.FDICopy(ctx,cab.name.encode('mbcs'),(str(cab.parent)+'\\').encode('mbcs'),0,notifier,None,None))
+ finally:
+  dll.FDIDestroy(ctx)
+  for f in files.values():f.close()
+ result={'cab':str(cab),'cab_sha256':hashlib.sha256(cab.read_bytes()).hexdigest(),'Microsoft_FDICopy_success':ok,'ERF':[erf.erfOper,erf.erfType,erf.fError],'callback_errors':errors,'requested_members':names,'extracted':[{'name':n,'bytes':(out/n).stat().st_size,'sha256':hashlib.sha256((out/n).read_bytes()).hexdigest()} for n in copied],'events':events,'host_API_only':True}
+ return result
+if __name__=='__main__':
+ p=argparse.ArgumentParser();p.add_argument('cab');p.add_argument('out');p.add_argument('names',nargs='+');p.add_argument('--report');a=p.parse_args()
+ r=extract(a.cab,a.out,a.names)
+ if a.report:Path(a.report).write_text(json.dumps(r,indent=2))
+ print(json.dumps({k:v for k,v in r.items() if k!='events'},indent=2))

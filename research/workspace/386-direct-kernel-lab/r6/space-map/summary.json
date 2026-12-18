@@ -1,0 +1,16 @@
+{
+  "modules": 61,
+  "modules_with_matching_helper_metadata": 54,
+  "producer_owned_padding_bytes_identified": 50274,
+  "active_selectors_identified": 1557,
+  "R6_BSWAP_padding_reused": 1260,
+  "R6_BSWAP_padding_remaining": 576,
+  "R6_BSWAP_file_growth": 0,
+  "R6_helpers_inlined": 6,
+  "R6_operation_path_edges_removed": 72,
+  "R6_obsolete_helpers_deleted": 0,
+  "R6_shared_helpers_consolidated": 0,
+  "R6_executed_NOPs_removed": 0,
+  "R6_real_disp0_encoding_bytes_used_in_inline_XADD_and_CAS": 6,
+  "limits": "Full indirect reachability is incomplete. Unclassified/possibly obsolete regions are never certified reusable merely because no direct references were found. 72 counts 54 BSWAP hot-jump bypasses plus 18 entry/guard/return edges in six inlined blocks, not 72 instructions removed from the file."
+}

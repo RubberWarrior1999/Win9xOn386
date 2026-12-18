@@ -1,0 +1,18 @@
+from pathlib import Path
+import json,sys,hashlib
+R=Path(r'C:\Users\user\Downloads');P=R/'386-direct-kernel-lab/r6';O=P/'space-map-final';sys.path.insert(0,str(R/'xp486-cpuid/tools/python'));import pefile
+for label in ['GLU','XADD']:
+ for row in json.loads((P/'compact-imports'/label/'build.json').read_text()):
+  name=Path(row['output']).name.lower();file=O/(row['system']+'-'+name+'.json');r=json.loads(file.read_text())if file.exists()else{'system':row['system'],'module':name,'format':'PE','baseline':row['source'],'regions':[],'indirect_reference_completeness':False,'global_free_space_is_not_inferred_from_no_known_references':True}
+  p=pefile.PE(row['output']);last=p.sections[-1];end=last.VirtualAddress+last.Misc_VirtualSize;rawend=last.VirtualAddress+last.SizeOfRawData
+  r['latest_compact_metadata']={'file':row['output'],'sha256':row['sha256'],'initializer_code':{'start':row['init_entry_rva'],'bytes':row['stub_bytes'],'class':'Active load initializer; CPU and attach-reason selection only'},'code_alignment_padding':{'start':row['init_entry_rva']+row['stub_bytes'],'bytes':row['new_import_descriptor_rva']-row['init_entry_rva']-row['stub_bytes'],'class':'Producer-owned unexecuted code alignment'},'imports':{'start':row['new_import_descriptor_rva'],'bytes':end-row['new_import_descriptor_rva'],'class':'Loader-referenced import descriptors/names/ILT/IAT; active data, not free'},'new_raw_tail_padding':{'start':end,'bytes':rawend-end,'class':'Unused padding in the new allocation; not recovered original module space'},'removed_prior_reservation_bytes':row['unused_gap_removed_bytes'],'file_bytes_reclaimed_from_previous_prototype':row['file_bytes_reduced_from_R6'],'original_permissions_preserved':True,'imports_symbols_and_order_preserved':True,'extra_hot_instructions':0,'old_helper_code_not_deleted':True}
+  assert rawend>=end and p.get_data(end,rawend-end)==bytes(rawend-end)
+  (O/file.name).write_text(json.dumps(r,indent=2))
+old=json.loads((O/'summary.json').read_text());old['modules']=len([f for f in O.glob('*.json')if f.name!='summary.json']);old['compact_DLL_files']=6;old['DLL_file_bytes_reclaimed']=24576;old['existing_61_module_baseline_maps_retained']=True;(O/'summary.json').write_text(json.dumps(old,indent=2))
+rows=[]
+for file in O.glob('*.json'):
+ if file.name=='summary.json':continue
+ r=json.loads(file.read_text());z=r.get('latest_zero_growth_initializer',{});c=r.get('latest_compact_metadata',{});pad=sum(x['length']for x in r['regions']if x['kind']=='reserved selector padding');rows.append((r['system'],r['module'],pad,z.get('occupied_bytes',0),z.get('unoccupied_bytes',0),c.get('file_bytes_reclaimed_from_previous_prototype',0)))
+table='| System | Module | Earlier selector padding | Reused initializer bytes | Remaining selected arena | DLL file bytes reclaimed |\n|---|---|---:|---:|---:|---:|\n'+'\n'.join('| '+' | '.join(map(str,row))+' |'for row in sorted(rows))
+(O/'MAP-EN.md').write_text('# Reserved-space map — R6d\n\n'+table+'\n\nBytes in unreviewed earlier padding are candidates, not permission to overwrite. The per-module JSON distinguishes active/shared initialization code, native/failure-route helpers, import data, selected unused padding and new-allocation padding. Unresolved indirect ownership prevents deletion.\n',encoding='utf-8')
+(O/'MAP-ES.md').write_text('# Mapa de espacio reservado — R6d\n\n'+table+'\n\nEl relleno anterior sin revisión es candidato, no autorización para sobrescribirlo. Cada JSON distingue inicialización activa/compartida, auxiliares nativos o de fallo, importaciones, relleno seleccionado y relleno de asignación nueva. Las referencias indirectas pendientes impiden borrar auxiliares.\n',encoding='utf-8');print('Final maps',old['modules'],flush=True)

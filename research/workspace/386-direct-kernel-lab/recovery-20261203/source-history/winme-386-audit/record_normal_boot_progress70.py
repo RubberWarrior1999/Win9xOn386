@@ -1,0 +1,11 @@
+from pathlib import Path
+import json
+root=Path(__file__).resolve().parent;r=root/'reports/install-386-v2/boot-failure'
+p=r/'last-boot-validation.json';j=json.loads(p.read_text());j.update(pid=int((root/'vm70/Me - 386 - boot diagnosis/pid.txt').read_text()),current_setup_stage='Normal first-session initialization: grpconv completed its observed parser phase; current PDB is dlimport.exe and Rundll32 task references WINDOWS/INF/wmp.inf. Prior MSOERT2 fault has not reappeared as of latest screenshot; gray screen, desktop still unverified.',normal_boot_current_executable='dlimport.exe',normal_boot_observed_executables=['Explorer.exe','grpconv.exe','dlimport.exe','StMgr.exe'],normal_boot_watch_records=2,normal_boot_second_watch_records=0,normal_boot_msoert2_reproduced=False,desktop_verified=False,installation_complete=False)
+p.write_text(json.dumps(j,indent=2))
+p=r/'diagnostico-arranque-386.md';s=p.read_text();a=s.index('Estado al ');e=s.index('\n\n',a)
+s=s[:a]+'Estado al 5 de octubre de 2026: Windows 98 sigue pausado. Seis registros COM y los dos paquetes Java reparados y verificados en disco. Me arrancó con Explorer; la pantalla gris corresponde a tareas de la primera sesión: se observó grpconv.exe y luego dlimport.exe, con Rundll32 ejecutando wmp.inf. No ha reaparecido el aviso MSOERT2 hasta la última captura; escritorio todavía sin verificar. PID '+str(j['pid'])+'.'+s[e:]
+title='## Arranque normal después de la reparación'
+if title not in s:
+ s+='\n\n'+title+'\n\nEl arranque normal usa shell=Explorer.exe y WIN.INI run vacío. ScanDisk terminó. Se leyó el PDB activo de Explorer; posteriormente el PDB de grpconv.exe, ocupado en análisis de texto con delimitadores INI y E/S, y después dlimport.exe. Hay un PDB de Rundll32 con C:\\WINDOWS\\INF\\wmp.inf. Esto demuestra avance entre tareas: no se trata de una pantalla gris estática sin trabajo. En la primera observación de 360 segundos se capturaron dos C0000005 de rutinas KERNEL32 durante carga; no se observaron C000001D ni MSOERT2. La observación siguiente de 180 segundos no encontró registros de excepción candidatos. Son observaciones de muestras, no garantía de ausencia de cualquier excepción. Escritorio y reinicio completo siguen pendientes.\n'
+p.write_text(s);print('Normal-boot first-session progress recorded; desktop unverified.')

@@ -1,0 +1,11 @@
+"""Preserve the misrouted record, then explicitly reconstruct its associations."""
+from pathlib import Path
+import sys,shutil
+E=Path(__file__).resolve().parents[2];sys.path.insert(0,str(E/'source'))
+from common import *
+wrong=E/'windows/fe-appdata-1/results.json';saved=wrong.with_name('results.misrouted-me5.json');assert not saved.exists();data=json.loads(wrong.read_text());assert data['same_VM_result']==str(E/'windows/me-apps-5/results.json')and not data['native_shutdown_verified'];wrong.rename(saved)
+write('windows/fe-appdata-2/results.json',{**data,'UTC_reassociated':now(),'reassociated_from_misrouted_record':str(saved),'actual_attached_image_confirmed_by':'windows/me-apps-5/preparation.json.secondary_existing_private_image'})
+me4=read('windows/me-apps-4/results.json');assert me4['native_shutdown_verified'];cp=read('windows/fe-appdata-1/disk-checkpoint.json');assert cp['target_sha256']==read('windows/fe-r10e-dx1/disk-checkpoint.json')['target_sha256']
+write('windows/fe-appdata-1/results.json',{'UTC_reconstructed':now(),'role':'Data volume during Me4, not an FE boot','same_VM_result':str(E/'windows/me-apps-4/results.json'),'native_shutdown_verified':True,'FE_functional_validation':False,'reconstructed_association_not_original_record_bytes':True,'original_result_metadata_overwritten_by_controller_hardcoded_tag':True,'image_bytes_and_checkpoint_hashes_unchanged':True,'source_of_shutdown_fact':'Authentic Me4 results.json; data image hash equals independently verified FE-DX1 checkpoint','misrouted_Me5_record_preserved':str(saved)})
+write('integration-round2/data-volume-result-reconciliation.json',{'UTC':now(),'defect':'Controller hardcoded fe-appdata-1 instead of reading the attached image from preparation metadata. Me5 result metadata overwrote that historical result.','original_historical_metadata_bytes_lost':True,'image_or_checkpoint_data_loss':False,'misrouted_record_retained':str(saved),'Me4_association_reconstructed_explicitly':True,'Me5_actual_data_volume_result':'windows/fe-appdata-2/results.json','future_requirement':'Derive data case from prep secondary image path, check its workspace boundary, and refuse an existing result before starting a new trial.'})
+print('Wrongly placed record retained; Me4 association explicitly reconstructed and Me5 assigned to data2. No disk bytes changed.')

@@ -1,0 +1,30 @@
+{
+  "revision": 2,
+  "guard_tests": 13720,
+  "models": {
+    "386": 392,
+    "486 no CPUID": 784,
+    "486 CPUID": 1568,
+    "Pentium": 1568,
+    "P6": 1568,
+    "extended family": 1568,
+    "leaf zero AC available": 1568,
+    "leaf zero AC unavailable": 784,
+    "legacy family 3": 784,
+    "reserved family zero": 1568,
+    "CPUID 486 AC masked": 784,
+    "later CPU CPUID disabled": 784
+  },
+  "sites": 98,
+  "files": 20,
+  "386_uses_fallback": true,
+  "CPUID_486_uses_native": true,
+  "no_CPUID_486_uses_native": true,
+  "AC_probed_only_without_usable_CPUID_signature": true,
+  "original_AC_ID_flags_restored": true,
+  "registers_flags_live_stack_preserved": true,
+  "two_code_load_addresses": true,
+  "word_aligned_Win16_stack_checked": false,
+  "word_aligned_486_no_CPUID_tests": 0,
+  "scope": "Actual assembled code in Unicorn with AC/ID mutability and CPUID explicitly modeled; not a hardware or full Windows boot test."
+}

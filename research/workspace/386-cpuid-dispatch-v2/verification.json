@@ -1,0 +1,140 @@
+{
+  "revision": 2,
+  "policy": "386 fallback; 486+ native with or without CPUID, using AC when needed",
+  "selector_executions": 15536,
+  "native_PE_comparisons": 1566,
+  "FDI_folder_members": 1036,
+  "guard_entries": 106,
+  "ISO_outputs": [
+    {
+      "system": "98fe",
+      "baseline": "C:\\Users\\user\\Downloads\\386-cpuid-dispatch\\baseline\\Windows 98 FE - 386 automatic CPU detection.iso",
+      "baseline_sha256": "fdf73fa3caf8ecc0ff2a3884281444ed573e4cdeb5cbb2d5a659d46177cd2cfd",
+      "output": "C:\\Users\\user\\Downloads\\Windows 98 FE - CPU family fallback v2.iso",
+      "output_sha256": "337bb6b5d25f4056c7c3e9ce8efe13c1dde0e1dbbdac6abd0157fd7de3be69ef",
+      "output_bytes": 654901248,
+      "replacement_files": 2,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 5130,
+          "replacement_files": 2
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 5130,
+          "replacement_files": 2
+        }
+      ],
+      "embedded_startup_identity_blank": true,
+      "runtime_family_selection": true,
+      "family_4_plus_with_or_without_CPUID": "original instructions",
+      "family_3_no_CPUID_AC_immutable": "historical 386 fallback",
+      "no_CPUID_detection": "EFLAGS.AC toggle, with temporary stack alignment and complete flag restoration",
+      "full_fresh_Setup_and_guest_boot_tested": false,
+      "Drive_original_preserved": true
+    },
+    {
+      "system": "98se",
+      "baseline": "C:\\Users\\user\\Downloads\\386-cpuid-dispatch\\baseline\\Windows 98 SE - 386 complete patch v3.iso",
+      "baseline_sha256": "94648023328a565ccf221191313740d13a5dc803225ad3fa41273a026cf8a459",
+      "output": "C:\\Users\\user\\Downloads\\Windows 98 SE - CPU family fallback v2.iso",
+      "output_sha256": "ac0ad7c25c483a2f02046939481afb97ace7b31ab9c7cee73ef8e1902c8a9ea2",
+      "output_bytes": 657383424,
+      "replacement_files": 10,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 3540,
+          "replacement_files": 10
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 3540,
+          "replacement_files": 10
+        }
+      ],
+      "embedded_startup_identity_blank": true,
+      "runtime_family_selection": true,
+      "family_4_plus_with_or_without_CPUID": "original instructions",
+      "family_3_no_CPUID_AC_immutable": "historical 386 fallback",
+      "no_CPUID_detection": "EFLAGS.AC toggle, with temporary stack alignment and complete flag restoration",
+      "full_fresh_Setup_and_guest_boot_tested": false,
+      "Drive_original_preserved": true
+    },
+    {
+      "system": "me",
+      "baseline": "C:\\Users\\user\\Downloads\\386-cpuid-dispatch\\baseline\\Windows Me - 386 automatic CPU detection.iso",
+      "baseline_sha256": "19c2b697d7685b92cae71fa0a2926a070edf1dea328db4c987252e757bc8e1d3",
+      "output": "C:\\Users\\user\\Downloads\\Windows Me - CPU family fallback v2.iso",
+      "output_sha256": "530c662add4580c8e167b6dc08974a29fc996cb2cfa3aee8a5711cabc706af41",
+      "output_bytes": 449157120,
+      "replacement_files": 10,
+      "tree_checks": [
+        {
+          "namespace": "iso_path",
+          "baseline_files_verified": 952,
+          "replacement_files": 10
+        },
+        {
+          "namespace": "joliet_path",
+          "baseline_files_verified": 952,
+          "replacement_files": 10
+        }
+      ],
+      "embedded_startup_identity_blank": true,
+      "runtime_family_selection": true,
+      "family_4_plus_with_or_without_CPUID": "original instructions",
+      "family_3_no_CPUID_AC_immutable": "historical 386 fallback",
+      "no_CPUID_detection": "EFLAGS.AC toggle, with temporary stack alignment and complete flag restoration",
+      "full_fresh_Setup_and_guest_boot_tested": false,
+      "Drive_original_preserved": true
+    }
+  ],
+  "full_Windows_installation_tested": false,
+  "real_86Box_boots_tested": false,
+  "installed_disks_modified": false,
+  "Drive_originals_modified": false,
+  "source_files": [
+    {
+      "file": "build_cabinets.py",
+      "sha256": "06440e3790c180cb8f7b358607e0889fc307aeebd8a136997dfea8710c924639"
+    },
+    {
+      "file": "build_isos.py",
+      "sha256": "3d462e4dcd96b85e4f3729bab5b2cfaa9785a604e0ee01f4ef9d98d62104a0d9"
+    },
+    {
+      "file": "build_legacy.py",
+      "sha256": "0282a2bafcf75756e3cea4993c0c6ca26deb6b1260f9970c592217dceba0349a"
+    },
+    {
+      "file": "build_media_vmm.py",
+      "sha256": "a7a0b7f9ec975abe25b604e7a34bd9a570796fa9ca4cb6658a74c7c3508d9b01"
+    },
+    {
+      "file": "build_pe.py",
+      "sha256": "7ecd4481b95c4681a942d711b8a93e8c1c1db0b5238de1bc7f2ef099dbb18e79"
+    },
+    {
+      "file": "finalize.py",
+      "sha256": "b4c6c3e407c14c02f0d6f662e5a6bcfc807e1ad91e163edcb4394829162bb92c"
+    },
+    {
+      "file": "test_guards.py",
+      "sha256": "8f4478938358842c9162a7f7862afc6e214ec7bbe1d898e8c6d304d702a0a38f"
+    },
+    {
+      "file": "test_guards16.py",
+      "sha256": "8f4478938358842c9162a7f7862afc6e214ec7bbe1d898e8c6d304d702a0a38f"
+    },
+    {
+      "file": "test_guards_v2.py",
+      "sha256": "f48fe6973f19c4f571d2f40930d0b9445b7854dbbfe95f099a0b5623c9517bc2"
+    },
+    {
+      "file": "test_native.py",
+      "sha256": "2527a8702911398962e933431dfac3d2734c4eb65a0c626d78122fa3e756125d"
+    }
+  ]
+}

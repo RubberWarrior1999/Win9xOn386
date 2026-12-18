@@ -1,0 +1,21 @@
+{
+  "guard_tests": 3136,
+  "models": {
+    "386": 392,
+    "486 no CPUID": 392,
+    "486 CPUID": 392,
+    "Pentium": 392,
+    "P6": 392,
+    "extended family": 392,
+    "unknown maximum leaf zero": 392,
+    "CPUID reserved family zero": 392
+  },
+  "sites": 98,
+  "files": 20,
+  "no_CPUID_on_386_or_no_CPUID_486": true,
+  "CPUID_486_uses_fallback": true,
+  "family_5_plus_uses_native": true,
+  "registers_flags_stack_preserved": true,
+  "two_load_bases": true,
+  "test_scope": "Actual assembled dispatch executed in Unicorn; old-CPU EFLAGS.ID semantics and CPUID results are explicitly modeled. This is not a full guest boot or hardware validation."
+}

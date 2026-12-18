@@ -1,0 +1,8 @@
+    if(!strcmp(argv[0],"eapi")){
+     resp.len=0;
+     if(argc==8&&!strcmp(argv[1],"target")){unsigned id=strtoul(argv[2],NULL,0);if(id>=EA_TARGETS)respond_error("API target id");else{ea_targets[id]=(ea_target){strtoul(argv[3],NULL,0),strtoul(argv[4],NULL,0),atoi(argv[5]),atoi(argv[6]),atoi(argv[7]),0};sb_printf(&resp,"{\"ok\":true}");}}
+     else if(argc==2&&(!strcmp(argv[1],"on")||!strcmp(argv[1],"off"))){ea_on=!strcmp(argv[1],"on");sb_printf(&resp,"{\"ok\":true}");}
+     else if(argc==2&&!strcmp(argv[1],"metadata")){sb_printf(&resp,"{\"ok\":true,\"records\":%u,\"dropped\":%u,\"pending\":%u,\"enabled\":%d,\"capacity\":%u}",ea_used,ea_dropped,ea_depth,ea_on,EA_MAX);}
+     else if(argc==4&&!strcmp(argv[1],"records")){unsigned at=strtoul(argv[2],NULL,0),count=strtoul(argv[3],NULL,0);if(count>16)count=16;sb_printf(&resp,"{\"ok\":true,\"records\":[");for(unsigned n=at;n<ea_used&&n<at+count;n++){ea_record*r=&ea_rows[n];sb_printf(&resp,"%s{\"index\":%u,\"id\":%u,\"retpc\":%u,\"esp\":%u,\"cr3\":%u,\"fs_base\":%u,\"returned\":%u,\"retval\":%u,\"outvalue\":%u,\"unreadable\":%u,\"s0\":",n==at?"":",",n,r->id,r->retpc,r->stack_value,r->pdbr_value,r->fsbase_value,r->returned,r->retval,r->outvalue,r->unreadable);sb_json_string(&resp,r->s0);sb_printf(&resp,",\"s1\":");sb_json_string(&resp,r->s1);sb_printf(&resp,",\"args\":");w9m_array(r->args,10);sb_printf(&resp,",\"before\":");w9m_array(r->before,64);sb_printf(&resp,",\"after\":");w9m_array(r->after,64);sb_printf(&resp,"}");}sb_printf(&resp,"]}");}
+     else respond_error("eapi target id addr argc string0 string1 outarg | on | off | metadata | records first count");
+    }else

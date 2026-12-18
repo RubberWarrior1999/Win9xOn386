@@ -1,0 +1,565 @@
+{
+  "recipes": 79,
+  "systems": {
+    "98fe": 16,
+    "98se": 29,
+    "me": 34
+  },
+  "tested_with_public_applicator": true,
+  "new_Windows_VM_run": false,
+  "rows": [
+    {
+      "id": "98fe-acpi-sys-5a1c30faf83c",
+      "system": "98fe",
+      "output_sha256": "5a1c30faf83c3675363b758c38778edc7dae198ef92ddd3f11e984c4193943bd",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-neom-drv-2f97320bc742",
+      "system": "98fe",
+      "output_sha256": "2f97320bc742c35bc4b577f5d41a991fca62d09c121fd5d67cd59860d575e87c",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-1394bus-sys-b37111398c61",
+      "system": "98fe",
+      "output_sha256": "b37111398c610298e55f6b48cfea79dab0e1b5f61645bcaa36a58716d70c906a",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-aha894x-sys-c38d84727686",
+      "system": "98fe",
+      "output_sha256": "c38d8472768637930ceaca9b3f0c4e644f3e556f764d68fc4d4e149b42c76434",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-ohci1394-sys-1d718074b23d",
+      "system": "98fe",
+      "output_sha256": "1d718074b23d09afd7c53e96c581cd2a4b5b7cff957376f8756557c355fc0e0f",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-tilynx-sys-a512040af3fc",
+      "system": "98fe",
+      "output_sha256": "a512040af3fca7ae7734bb6f6886e5bdae8bd8c1e49a9395df3ad8cd30ebe5f2",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-pca200e-sys-7e881180ff8c",
+      "system": "98fe",
+      "output_sha256": "7e881180ff8c6ff003f357c7d434af085dd8966d8cb6135d79e8bad45efa3022",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-sysdm-cpl-269f1335a311",
+      "system": "98fe",
+      "output_sha256": "269f1335a311a7df2a6b25958bdbe76ca9685ceeb2df807b94fcd2c28c09904c",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-ddraw-dll-20e25444806e",
+      "system": "98fe",
+      "output_sha256": "20e25444806eaea2d8b708cb240604b0ea9efac59050bed26d89b27ee90c4382",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-dibeng-dll-a4f57d46b07c",
+      "system": "98fe",
+      "output_sha256": "a4f57d46b07cc756d79e4c2e4319dfb823c7337b9e9b095ea3946c90e3cdb82a",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-glu32-dll-e17a97051d3d",
+      "system": "98fe",
+      "output_sha256": "e17a97051d3df644fc7b4ed153827f9830b8b3cf8e58234918c52349b21099a3",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-qdv-dll-6bbcf9179284",
+      "system": "98fe",
+      "output_sha256": "6bbcf91792848450d6379049f38ac5ac12d3d30ccb68f30b6816ffb53b79e474",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-qdvd-dll-382cbf934c0f",
+      "system": "98fe",
+      "output_sha256": "382cbf934c0f52c89daa4aaaa8cb684144cd0c64aeda8e0c56e0e4f6e702cf7c",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-quartz-dll-ff4da22327d8",
+      "system": "98fe",
+      "output_sha256": "ff4da22327d811412bbc2f8b466909f1be4dee44645b5cbebea5d19ab67ea4a0",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-ntkern-vxd-afa31530faef",
+      "system": "98fe",
+      "output_sha256": "afa31530faefe824df5e24ba6e870c15442a26a352ef691dbaeea3e8f551030d",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98fe-wbemcomn-dll-55111711cbfe",
+      "system": "98fe",
+      "output_sha256": "55111711cbfefa0935c20d36de600ee8e4b8097a698ac303f6d5d620e9070d05",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-1394bus-sys-50041cf8bd15",
+      "system": "98se",
+      "output_sha256": "50041cf8bd1574d8aac53eb3ad0bca49b6ea2782a20cf6a4960851b0cbec66ce",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-acpi-sys-ce2ff5506fd6",
+      "system": "98se",
+      "output_sha256": "ce2ff5506fd603828d227499de4517969e1830f50873e0ee205fda40d225e5dc",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-ohci1394-sys-336f1132db2e",
+      "system": "98se",
+      "output_sha256": "336f1132db2efaa523bfa93b2e0a0cd33f72a5defe801a625f24c8944a1c30e7",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-sbp2port-sys-ac02ced8747b",
+      "system": "98se",
+      "output_sha256": "ac02ced8747b0fb9f8abcfccddc3297c0191a3de5adef77e5dc6b54443b83918",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-msyuv-dll-c70c48377c5a",
+      "system": "98se",
+      "output_sha256": "c70c48377c5a1939cab762627ee3bc7cd663d44728256be56a8a69cccf8ca9a3",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-neom-drv-2f97320bc742",
+      "system": "98se",
+      "output_sha256": "2f97320bc742c35bc4b577f5d41a991fca62d09c121fd5d67cd59860d575e87c",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-wmregdel-exe-a9308b592e3e",
+      "system": "98se",
+      "output_sha256": "a9308b592e3ea186c6ff05852f76c429905662924fc5685c65e975b2b925e9e9",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-aha894x-sys-c38d84727686",
+      "system": "98se",
+      "output_sha256": "c38d8472768637930ceaca9b3f0c4e644f3e556f764d68fc4d4e149b42c76434",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-sonydcam-sys-42a7de29225c",
+      "system": "98se",
+      "output_sha256": "42a7de29225cbbe36ce0ac426e2ab6d6d6e85783c892d7d75dd6254807ec91dd",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-tilynx-sys-a512040af3fc",
+      "system": "98se",
+      "output_sha256": "a512040af3fca7ae7734bb6f6886e5bdae8bd8c1e49a9395df3ad8cd30ebe5f2",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-pca200e-sys-7e881180ff8c",
+      "system": "98se",
+      "output_sha256": "7e881180ff8c6ff003f357c7d434af085dd8966d8cb6135d79e8bad45efa3022",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-sysdm-cpl-ebb185360c57",
+      "system": "98se",
+      "output_sha256": "ebb185360c57c607b93f86cd3f2dfc576cd222ade07e77522ff9267068125938",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-ddraw-dll-019005f86b6f",
+      "system": "98se",
+      "output_sha256": "019005f86b6f43e8df6fe8b4560745a102f1b67381f902c95dfe31c4ecaea192",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-dibeng-dll-a4f57d46b07c",
+      "system": "98se",
+      "output_sha256": "a4f57d46b07cc756d79e4c2e4319dfb823c7337b9e9b095ea3946c90e3cdb82a",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-glu32-dll-f672cc8408e3",
+      "system": "98se",
+      "output_sha256": "f672cc8408e3a781cb60d29a58aeb775dc74c1d9670997da1d592b5dfb8d6a01",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-msadce-dll-a88dd2a6cd56",
+      "system": "98se",
+      "output_sha256": "a88dd2a6cd56264e1f43d43163c599a1e9f46d012302d84ee36d4f9197570355",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-msado15-dll-5632de794bf0",
+      "system": "98se",
+      "output_sha256": "5632de794bf03d447316d0b2b501792642b47fd09ebdc148716976e3864e8334",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-msdatl2-dll-628d47a98293",
+      "system": "98se",
+      "output_sha256": "628d47a9829368f9f8d5f43bdd9885a32836fbc08dadd56cb98561442fa05821",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-msjava-dll-3a7dd7c61ab8",
+      "system": "98se",
+      "output_sha256": "3a7dd7c61ab89466ed1e0e2c3a04c498d146f6f4a3799c5c931e0d764182ba86",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-msxml-dll-6a7e4e0bcb6a",
+      "system": "98se",
+      "output_sha256": "6a7e4e0bcb6a5659e4b978f2ae8a3f5832544d0d56045cf5103d696e54d7f4f1",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-odbc32-dll-f548c5ec3745",
+      "system": "98se",
+      "output_sha256": "f548c5ec37454bcfb3f45289f5a5b1fa734e6609e35d79ff7d9f053276181c71",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-oledb32-dll-edeaec4ab6cf",
+      "system": "98se",
+      "output_sha256": "edeaec4ab6cfa8e68ef2e2838882696579a25a477e3e17ddb243d80a9debb937",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-qdv-dll-38386a075243",
+      "system": "98se",
+      "output_sha256": "38386a075243061a0f8b67df1274a847ec544ed2f85f974a069c0eaa921b1199",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-qdvd-dll-39eb0fb0fdce",
+      "system": "98se",
+      "output_sha256": "39eb0fb0fdce27d1b836feb38571d484df1e00d0b6d74abb07b1ff45737e9ec0",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-quartz-dll-130185a9636a",
+      "system": "98se",
+      "output_sha256": "130185a9636ace25e174188a9936f1598a2b8a4770526b705772e77c97756254",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-shlwapi-dll-56ad76617e31",
+      "system": "98se",
+      "output_sha256": "56ad76617e31f7b1e2ab00cef480918c466dbf1d53bef343aa1a5e66182a252e",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-sqloledb-dll-7bef02ea3243",
+      "system": "98se",
+      "output_sha256": "7bef02ea32430926f33bb0a1282bb2e577815008b946faa12f20599db15663d0",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-ntkern-vxd-85de2ef20654",
+      "system": "98se",
+      "output_sha256": "85de2ef206548fc4abf6a8742a6699a6cb30686f2deb5a7cef520b3a245dd643",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "98se-wbemcomn-dll-b6ef3604d3f7",
+      "system": "98se",
+      "output_sha256": "b6ef3604d3f788b3745fc4549b408a7123b3d6c431bbd2029a23b4e825a9f5b2",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-1394bus-sys-3e3d88b55524",
+      "system": "me",
+      "output_sha256": "3e3d88b555244168109293042d23fc6806cb458277753584f6cdbc8aeb6af665",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-acpi-sys-838e68562624",
+      "system": "me",
+      "output_sha256": "838e685626243aa75218353114b92394d320940dd4548d9231722bc35e2994b4",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-ks-sys-a01e6dacdd6f",
+      "system": "me",
+      "output_sha256": "a01e6dacdd6f4eb932509cc4f5b022b7d7e8c748769500900e6068c3fc880b95",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-nic1394-sys-2ccdb054e317",
+      "system": "me",
+      "output_sha256": "2ccdb054e31768d65ac9d69930077acea4054410b3e39812785ed4b7800d6bc9",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-ohci1394-sys-18d8e7bacba7",
+      "system": "me",
+      "output_sha256": "18d8e7bacba7bed95e177e1548b18fffc8059f1432214839fcc848af47553bd0",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-sbp2port-sys-c8bdc626c06c",
+      "system": "me",
+      "output_sha256": "c8bdc626c06c5266ba599800713ac201b48953735df4ae5176b4ec7266f99de7",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-61883-sys-b8a3425b1388",
+      "system": "me",
+      "output_sha256": "b8a3425b13889496fd9363f726deb4666365d1c791ea0891cf1fa814765ae19e",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-nvdisp-drv-1212ed680025",
+      "system": "me",
+      "output_sha256": "1212ed680025f24030695fd4bdaad4611f12de27b103ed5a46b15890174db4ee",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-sonydcam-sys-3e70b1833179",
+      "system": "me",
+      "output_sha256": "3e70b1833179070b25fd4464c1cb6625971b549f940a1939bbc305a74f33896b",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-pca200e-sys-7e881180ff8c",
+      "system": "me",
+      "output_sha256": "7e881180ff8c6ff003f357c7d434af085dd8966d8cb6135d79e8bad45efa3022",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-ddraw-dll-124598ad7cb3",
+      "system": "me",
+      "output_sha256": "124598ad7cb381d07bb0a92aeee3e742f545a1b891785195610e7056ca599823",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-dibeng-dll-0b6272a247d9",
+      "system": "me",
+      "output_sha256": "0b6272a247d99f21eee9de8c5ab2c993fd4b12ad9440044b19224f7b09e652e5",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-glu32-dll-9bd71518128c",
+      "system": "me",
+      "output_sha256": "9bd71518128cb7571c7746d1cd874d6b9fc6f7fd2097b79cfa62ece277f43dfe",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-kernel32-dll-4e19efef7945",
+      "system": "me",
+      "output_sha256": "4e19efef794556346001c8f6bd3faac6a8e34b2e34b18fc5842890d57bb52ca6",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-msdart32-dll-6048311ab1f4",
+      "system": "me",
+      "output_sha256": "6048311ab1f487fcb85557a143e6d179153d4b816900f61bc045497db206c95b",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-msjava-dll-743be1f9bbf8",
+      "system": "me",
+      "output_sha256": "743be1f9bbf8d329eef489da9227c31d098d38eb5863d177655076771820dcf4",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-msoert2-dll-076378327b5c",
+      "system": "me",
+      "output_sha256": "076378327b5c1d19cdf8c731862813b77e63f9e9a604151010daeaabff9bc409",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-msxml-dll-933014d39b97",
+      "system": "me",
+      "output_sha256": "933014d39b97a80867f8273bb8007b5dc207104d2161ec985596c6798a105822",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-mtxdm-dll-f53f4e5f06eb",
+      "system": "me",
+      "output_sha256": "f53f4e5f06ebe341cd258d9378e60f4ad2354d4108dda490a74ab1c5e2cff7c9",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-odbc32-dll-bbb67806914a",
+      "system": "me",
+      "output_sha256": "bbb67806914ae5b9427c479780995d2c47855379e10b39bddd06359c2e352752",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-qdv-dll-13cac86aedb3",
+      "system": "me",
+      "output_sha256": "13cac86aedb3621dcd32413e275e2e5acbc0f0c01a6f5db802bce4e5f52116a3",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-qdvd-dll-cd1112b86036",
+      "system": "me",
+      "output_sha256": "cd1112b860369152f7b10d7bc1ce0bad1624ce62e3d03d938b7dd64b3364bf66",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-quartz-dll-04a4d1c69459",
+      "system": "me",
+      "output_sha256": "04a4d1c69459acf086df13ad2aa9e9317505a86fe0acbb1062bbb2d891be1941",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-shlwapi-dll-142f6a07450b",
+      "system": "me",
+      "output_sha256": "142f6a07450b86644c0ee6b24b537e0850070c6f9af0591e01cc7cf22b79e391",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-sqloledb-dll-7b1ce35e1302",
+      "system": "me",
+      "output_sha256": "7b1ce35e1302a6a1c2b20c8bee5726adfd74207fe6c9236db84ea83d58c886ac",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-wbemcomn-dll-824dae4dd328",
+      "system": "me",
+      "output_sha256": "824dae4dd3288739b2c269463ea88d5eff5063af4599154d406edb234c9a334e",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-wmadmoe-dll-a7e9e3398454",
+      "system": "me",
+      "output_sha256": "a7e9e33984549a961956f4a82b80eeb38731f27e8274919efab5e9e93d2e6cc5",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-wmpvis-dll-19b91df737c1",
+      "system": "me",
+      "output_sha256": "19b91df737c1078a76d1f3c675e9c47830c3e6e0d970773cc89944d47f39ad0f",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-rt-sys-be7040f93465",
+      "system": "me",
+      "output_sha256": "be7040f93465fadc2e3cd9ce4574debf1ce71e676310482c5a6c92acd84da084",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-tcpip-sys-9fd6f0089a35",
+      "system": "me",
+      "output_sha256": "9fd6f0089a3510c12dd3b1e79a960343bdb2850a40dc409b99a2e1c8b46b3a4e",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-diskvsd-vxd-52a244550fba",
+      "system": "me",
+      "output_sha256": "52a244550fba4fc28514912031bd1c49a9c56f3d94f01096d7c3ad23954bf78d",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-ntkern-vxd-c2defa5d250d",
+      "system": "me",
+      "output_sha256": "c2defa5d250def9b72032c322b58f7e35eb83c482db2b249fdb49cdb23bee956",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-vmm32-vxd-3dcc23ee16c3",
+      "system": "me",
+      "output_sha256": "3dcc23ee16c3d3c9ce1e2ae2f2cb8229f24b1ae31c31c2264452a508398c72cc",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    },
+    {
+      "id": "me-sysdm-cpl-2bb297d1278c",
+      "system": "me",
+      "output_sha256": "2bb297d1278c041b6bf2574293adc2028c3eab5310cee853e74dcb50e012c7df",
+      "byte_exact": true,
+      "wrong_original_rejected": true
+    }
+  ]
+}

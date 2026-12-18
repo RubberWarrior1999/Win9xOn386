@@ -1,0 +1,2687 @@
+{
+  "definitions": {
+    "entry_instruction_positions": "Original static instructions intersecting the entry byte ranges written by the patch scripts, including partially overwritten instructions. Counts relocated neighbors and prologues; excludes newly added stub instructions, header/relocation data, REGFIX, recovery MBR and repeated dynamic execution.",
+    "unsupported_instances": "Static original CMPXCHG/XADD/BSWAP instances replaced or bypassed. A bypassed opcode may remain physically in unreachable original bytes. LOCK is a prefix, not an additional instruction.",
+    "attempts": "Patch stages, fresh installation lineages, archived boot traces and helper revisions are separate measures. No exact total of all manual resets is claimed.",
+    "changed_original_encodings": "Original entry-region instruction positions for which at least one covered encoding byte differs between the archived original and final patch artifact. Two copied MSJAVA MOV instructions are excluded from this count; inserted stub instructions and bypassed target instructions located beyond the entry write are not added to this measure."
+  },
+  "totals": {
+    "runtime_entry_sites": 73,
+    "runtime_entry_instruction_positions": 157,
+    "runtime_unsupported_instruction_instances": {
+      "CMPXCHG": 41,
+      "XADD": 16,
+      "BSWAP": 15
+    },
+    "runtime_unsupported_total": 72,
+    "installer_instruction_positions": 1,
+    "installer_changed_bytes": 1,
+    "entry_instruction_positions_including_installer": 158,
+    "entry_sites_including_installer": 74,
+    "recorded_runtime_semantic_or_api_cases": 74280,
+    "recorded_installer_cases": 8,
+    "runtime_original_instruction_encodings_changed_at_entry": 155,
+    "original_instruction_encodings_changed_including_installer": 156,
+    "unsupported_instruction_forms": {
+      "CMPXCHG": 5,
+      "LOCK CMPXCHG": 36,
+      "XADD": 4,
+      "LOCK XADD": 12,
+      "BSWAP EAX": 15
+    }
+  },
+  "stages": [
+    {
+      "stage": "VMM",
+      "entry_patch_sites": 1,
+      "entry_instruction_positions": 2,
+      "original_instruction_encodings_changed_at_entry": 2,
+      "entry_write_bytes": 5,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 1
+      },
+      "recorded_semantic_or_api_cases": 832
+    },
+    {
+      "stage": "NTKERN helpers",
+      "entry_patch_sites": 5,
+      "entry_instruction_positions": 8,
+      "original_instruction_encodings_changed_at_entry": 8,
+      "entry_write_bytes": 25,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 2,
+        "XADD": 3
+      },
+      "recorded_semantic_or_api_cases": 4160
+    },
+    {
+      "stage": "NTKERN inline",
+      "entry_patch_sites": 5,
+      "entry_instruction_positions": 10,
+      "original_instruction_encodings_changed_at_entry": 10,
+      "entry_write_bytes": 45,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 5
+      },
+      "recorded_semantic_or_api_cases": 4160
+    },
+    {
+      "stage": "KERNEL32",
+      "entry_patch_sites": 4,
+      "entry_instruction_positions": 4,
+      "original_instruction_encodings_changed_at_entry": 4,
+      "entry_write_bytes": 8,
+      "unsupported_instruction_instances": {
+        "XADD": 3,
+        "CMPXCHG": 1
+      },
+      "recorded_semantic_or_api_cases": 0
+    },
+    {
+      "stage": "SHLWAPI",
+      "entry_patch_sites": 1,
+      "entry_instruction_positions": 3,
+      "original_instruction_encodings_changed_at_entry": 3,
+      "entry_write_bytes": 5,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 1
+      },
+      "recorded_semantic_or_api_cases": 832
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "entry_patch_sites": 15,
+      "entry_instruction_positions": 36,
+      "original_instruction_encodings_changed_at_entry": 36,
+      "entry_write_bytes": 85,
+      "unsupported_instruction_instances": {
+        "BSWAP": 15
+      },
+      "recorded_semantic_or_api_cases": 8400
+    },
+    {
+      "stage": "TCPIP XADD",
+      "entry_patch_sites": 9,
+      "entry_instruction_positions": 18,
+      "original_instruction_encodings_changed_at_entry": 18,
+      "entry_write_bytes": 66,
+      "unsupported_instruction_instances": {
+        "XADD": 9
+      },
+      "recorded_semantic_or_api_cases": 3600
+    },
+    {
+      "stage": "MSXML",
+      "entry_patch_sites": 2,
+      "entry_instruction_positions": 4,
+      "original_instruction_encodings_changed_at_entry": 4,
+      "entry_write_bytes": 10,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 1,
+        "XADD": 1
+      },
+      "recorded_semantic_or_api_cases": 1304
+    },
+    {
+      "stage": "MSDART32",
+      "entry_patch_sites": 2,
+      "entry_instruction_positions": 4,
+      "original_instruction_encodings_changed_at_entry": 4,
+      "entry_write_bytes": 12,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 2
+      },
+      "recorded_semantic_or_api_cases": 6656
+    },
+    {
+      "stage": "ODBC32",
+      "entry_patch_sites": 14,
+      "entry_instruction_positions": 28,
+      "original_instruction_encodings_changed_at_entry": 28,
+      "entry_write_bytes": 86,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 14
+      },
+      "recorded_semantic_or_api_cases": 14336
+    },
+    {
+      "stage": "SQLOLEDB",
+      "entry_patch_sites": 1,
+      "entry_instruction_positions": 4,
+      "original_instruction_encodings_changed_at_entry": 4,
+      "entry_write_bytes": 5,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 1
+      },
+      "recorded_semantic_or_api_cases": 832
+    },
+    {
+      "stage": "MTXDM",
+      "entry_patch_sites": 12,
+      "entry_instruction_positions": 24,
+      "original_instruction_encodings_changed_at_entry": 24,
+      "entry_write_bytes": 72,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 12
+      },
+      "recorded_semantic_or_api_cases": 12288
+    },
+    {
+      "stage": "MSJAVA",
+      "entry_patch_sites": 1,
+      "entry_instruction_positions": 6,
+      "original_instruction_encodings_changed_at_entry": 4,
+      "entry_write_bytes": 18,
+      "unsupported_instruction_instances": {
+        "CMPXCHG": 1
+      },
+      "recorded_semantic_or_api_cases": 8256
+    },
+    {
+      "stage": "MSOERT2",
+      "entry_patch_sites": 1,
+      "entry_instruction_positions": 6,
+      "original_instruction_encodings_changed_at_entry": 6,
+      "entry_write_bytes": 26,
+      "unsupported_instruction_instances": {},
+      "recorded_semantic_or_api_cases": 8624
+    }
+  ],
+  "sites": [
+    {
+      "stage": "VMM",
+      "module": "VMM32.VXD / VMM",
+      "entry_location": "0x1d70",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "8b4c24048b",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x1d70",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [esp + 4]",
+          "bytes": "8b4c2404",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1d74",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [esp + 8]",
+          "bytes": "8b542408",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "VMM object 18; object-relative offset",
+      "script": "patch_runtime_cmpxchg70.py",
+      "entry_final_bytes": "e9bb400000",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN helpers",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xee1c",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "8b01f00fb1",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xee1c",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ecx]",
+          "bytes": "8b01",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xee1e",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_atomics70.py",
+      "entry_final_bytes": "e9fb070000",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN helpers",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xee25",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "b8ffffffff",
+      "original_instruction_positions_intersecting_entry_write": 1,
+      "instructions": [
+        {
+          "address": "0xee25",
+          "mnemonic": "mov",
+          "operands": "eax, 0xffffffff",
+          "bytes": "b8ffffffff",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_atomics70.py",
+      "entry_final_bytes": "e917080000",
+      "original_instruction_encodings_changed_at_entry": 1
+    },
+    {
+      "stage": "NTKERN helpers",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xee30",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "b801000000",
+      "original_instruction_positions_intersecting_entry_write": 1,
+      "instructions": [
+        {
+          "address": "0xee30",
+          "mnemonic": "mov",
+          "operands": "eax, 1",
+          "bytes": "b801000000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_atomics70.py",
+      "entry_final_bytes": "e935080000",
+      "original_instruction_encodings_changed_at_entry": 1
+    },
+    {
+      "stage": "NTKERN helpers",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xee40",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "8b4424040f",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xee40",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [esp + 4]",
+          "bytes": "8b442404",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xee44",
+          "mnemonic": "cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "0fb111",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_atomics70.py",
+      "entry_final_bytes": "e94a080000",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN helpers",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xee81",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "8bc2f00fc1",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xee81",
+          "mnemonic": "mov",
+          "operands": "eax, edx",
+          "bytes": "8bc2",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xee83",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_atomics70.py",
+      "entry_final_bytes": "e938080000",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN inline",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xbb87",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fb10ab800000000",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xbb87",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [edx], ecx",
+          "bytes": "f00fb10a",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xbb8b",
+          "mnemonic": "mov",
+          "operands": "eax, 0",
+          "bytes": "b800000000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_inline70.py",
+      "entry_final_bytes": "e9553b000090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN inline",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xbbb8",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fb10ab800000000",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xbbb8",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [edx], ecx",
+          "bytes": "f00fb10a",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xbbbc",
+          "mnemonic": "mov",
+          "operands": "eax, 0",
+          "bytes": "b800000000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_inline70.py",
+      "entry_final_bytes": "e9563b000090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN inline",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xbbfe",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fb10ab800000000",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xbbfe",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [edx], ecx",
+          "bytes": "f00fb10a",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xbc02",
+          "mnemonic": "mov",
+          "operands": "eax, 0",
+          "bytes": "b800000000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_inline70.py",
+      "entry_final_bytes": "e9423b000090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN inline",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xbc2e",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fb10ab800000000",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xbc2e",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [edx], ecx",
+          "bytes": "f00fb10a",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xbc32",
+          "mnemonic": "mov",
+          "operands": "eax, 0",
+          "bytes": "b800000000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_inline70.py",
+      "entry_final_bytes": "e9443b000090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "NTKERN inline",
+      "module": "VMM32.VXD / NTKERN",
+      "entry_location": "0xbd7b",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fb10ab800000000",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xbd7b",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [edx], ecx",
+          "bytes": "f00fb10a",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xbd7f",
+          "mnemonic": "mov",
+          "operands": "eax, 0",
+          "bytes": "b800000000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "NTKERN object-relative offset",
+      "script": "patch_ntkern_inline70.py",
+      "entry_final_bytes": "e9293a000090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "KERNEL32",
+      "module": "KERNEL32.DLL",
+      "entry_location": "0x431f",
+      "entry_overwrite_bytes": 2,
+      "entry_original_bytes": "0fc1",
+      "original_instruction_positions_intersecting_entry_write": 1,
+      "instructions": [
+        {
+          "address": "0x431f",
+          "mnemonic": "xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "0fc101",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\installed\\WINDOWS\\SYSTEM\\KERNEL32.DLL",
+      "script": "patch_kernel32_dispatch70.py",
+      "entry_final_bytes": "eb05",
+      "original_instruction_encodings_changed_at_entry": 1
+    },
+    {
+      "stage": "KERNEL32",
+      "module": "KERNEL32.DLL",
+      "entry_location": "0x4346",
+      "entry_overwrite_bytes": 2,
+      "entry_original_bytes": "0fc1",
+      "original_instruction_positions_intersecting_entry_write": 1,
+      "instructions": [
+        {
+          "address": "0x4346",
+          "mnemonic": "xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "0fc101",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\installed\\WINDOWS\\SYSTEM\\KERNEL32.DLL",
+      "script": "patch_kernel32_dispatch70.py",
+      "entry_final_bytes": "eb05",
+      "original_instruction_encodings_changed_at_entry": 1
+    },
+    {
+      "stage": "KERNEL32",
+      "module": "KERNEL32.DLL",
+      "entry_location": "0x4383",
+      "entry_overwrite_bytes": 2,
+      "entry_original_bytes": "0fb1",
+      "original_instruction_positions_intersecting_entry_write": 1,
+      "instructions": [
+        {
+          "address": "0x4383",
+          "mnemonic": "cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "0fb111",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\installed\\WINDOWS\\SYSTEM\\KERNEL32.DLL",
+      "script": "patch_kernel32_dispatch70.py",
+      "entry_final_bytes": "eb04",
+      "original_instruction_encodings_changed_at_entry": 1
+    },
+    {
+      "stage": "KERNEL32",
+      "module": "KERNEL32.DLL",
+      "entry_location": "0x43b0",
+      "entry_overwrite_bytes": 2,
+      "entry_original_bytes": "0fc1",
+      "original_instruction_positions_intersecting_entry_write": 1,
+      "instructions": [
+        {
+          "address": "0x43b0",
+          "mnemonic": "xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "0fc101",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\installed\\WINDOWS\\SYSTEM\\KERNEL32.DLL",
+      "script": "patch_kernel32_dispatch70.py",
+      "entry_final_bytes": "eb04",
+      "original_instruction_encodings_changed_at_entry": 1
+    },
+    {
+      "stage": "SHLWAPI",
+      "module": "SHLWAPI.DLL",
+      "entry_location": "0x172a5",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "558bec8b4d",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x172a5",
+          "mnemonic": "push",
+          "operands": "ebp",
+          "bytes": "55",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x172a6",
+          "mnemonic": "mov",
+          "operands": "ebp, esp",
+          "bytes": "8bec",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x172a8",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp + 8]",
+          "bytes": "8b4d08",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\installed\\WINDOWS\\SYSTEM\\SHLWAPI.DLL",
+      "script": "patch_shlwapi_compare70.py",
+      "entry_final_bytes": "e9aef00200",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13023",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88b5210",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13023",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13025",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [edx + 0x10]",
+          "bytes": "8b5210",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9783e0200",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13755",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88b5210",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13755",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13757",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [edx + 0x10]",
+          "bytes": "8b5210",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e957370200",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x139ec",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "0fc88bd88b4508",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x139ec",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x139ee",
+          "mnemonic": "mov",
+          "operands": "ebx, eax",
+          "bytes": "8bd8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x139f0",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ebp + 8]",
+          "bytes": "8b4508",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9d13402009090",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x139f3",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "0fc83bc7897d08",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x139f3",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x139f5",
+          "mnemonic": "cmp",
+          "operands": "eax, edi",
+          "bytes": "3bc7",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x139f7",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp + 8], edi",
+          "bytes": "897d08",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9dd3402009090",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13b36",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "0fc88b1133ff",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x13b36",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13b38",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ecx]",
+          "bytes": "8b11",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13b3a",
+          "mnemonic": "xor",
+          "operands": "edi, edi",
+          "bytes": "33ff",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9ad33020090",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13bc0",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88945ec",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13bc0",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13bc2",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 0x14], eax",
+          "bytes": "8945ec",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e935330200",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13d45",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88d55fc",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13d45",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13d47",
+          "mnemonic": "lea",
+          "operands": "edx, [ebp - 4]",
+          "bytes": "8d55fc",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9c1310200",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13daf",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "0fc88365b400",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13daf",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13db1",
+          "mnemonic": "and",
+          "operands": "dword ptr [ebp - 0x4c], 0",
+          "bytes": "8365b400",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e96831020090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13e31",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "0fc88365b400",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13e31",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13e33",
+          "mnemonic": "and",
+          "operands": "dword ptr [ebp - 0x4c], 0",
+          "bytes": "8365b400",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9f830020090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13ea9",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc86a2059",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x13ea9",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13eab",
+          "mnemonic": "push",
+          "operands": "0x20",
+          "bytes": "6a20",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13ead",
+          "mnemonic": "pop",
+          "operands": "ecx",
+          "bytes": "59",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e992300200",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13ecb",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "0fc88bd08975fc",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x13ecb",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13ecd",
+          "mnemonic": "mov",
+          "operands": "edx, eax",
+          "bytes": "8bd0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13ecf",
+          "mnemonic": "mov",
+          "operands": "dword ptr [ebp - 4], esi",
+          "bytes": "8975fc",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9813002009090",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x13ed8",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88d4d14",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x13ed8",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x13eda",
+          "mnemonic": "lea",
+          "operands": "ecx, [ebp + 0x14]",
+          "bytes": "8d4d14",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e987300200",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x1b3c1",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88b5210",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x1b3c1",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1b3c3",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [edx + 0x10]",
+          "bytes": "8b5210",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e9afbb0100",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x1b57d",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "0fc88b5210",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x1b57d",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1b57f",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [edx + 0x10]",
+          "bytes": "8b5210",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e904ba0100",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP BSWAP",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x1b70d",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "0fc88b1133ff",
+      "original_instruction_positions_intersecting_entry_write": 3,
+      "instructions": [
+        {
+          "address": "0x1b70d",
+          "mnemonic": "bswap",
+          "operands": "eax",
+          "bytes": "0fc8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1b70f",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ecx]",
+          "bytes": "8b11",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1b711",
+          "mnemonic": "xor",
+          "operands": "edi, edi",
+          "bytes": "33ff",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "BSWAP": 1
+      },
+      "provenance": "tcpip-bswap-patch.json original bytes",
+      "script": "patch_tcpip_bswap70.py",
+      "entry_final_bytes": "e985b8010090",
+      "original_instruction_encodings_changed_at_entry": 3
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x2999",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fc10183f801",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2999",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x299d",
+          "mnemonic": "cmp",
+          "operands": "eax, 1",
+          "bytes": "83f801",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9224603009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0xf700",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fc10133c9",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xf700",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xf704",
+          "mnemonic": "xor",
+          "operands": "ecx, ecx",
+          "bytes": "33c9",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9e778020090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0xf787",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fc101b8f72b0000",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xf787",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xf78b",
+          "mnemonic": "mov",
+          "operands": "eax, 0x2bf7",
+          "bytes": "b8f72b0000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e98b78020090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0xfb2c",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fc1018b4df4",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xfb2c",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xfb30",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp - 0xc]",
+          "bytes": "8b4df4",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9147502009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0xfc71",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fc1018b4df4",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xfc71",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xfc75",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp - 0xc]",
+          "bytes": "8b4df4",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9fb7302009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x100c0",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fc1018b4df4",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x100c0",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x100c4",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp - 0xc]",
+          "bytes": "8b4df4",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9d86f02009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x104e3",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fc1018b4df4",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x104e3",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x104e7",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [ebp - 0xc]",
+          "bytes": "8b4df4",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9e16b02009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x1c047",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fc101894728",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x1c047",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1c04b",
+          "mnemonic": "mov",
+          "operands": "dword ptr [edi + 0x28], eax",
+          "bytes": "894728",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9a9b001009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "TCPIP XADD",
+      "module": "TCPIP.SYS",
+      "entry_location": "0x2a660",
+      "entry_overwrite_bytes": 9,
+      "entry_original_bytes": "f00fc101681cf30300",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2a660",
+          "mnemonic": "lock xadd",
+          "operands": "dword ptr [ecx], eax",
+          "bytes": "f00fc101",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2a664",
+          "mnemonic": "push",
+          "operands": "0x3f31c",
+          "bytes": "681cf30300",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "tcpip-xadd-patch.json original bytes",
+      "script": "patch_tcpip_xadd70.py",
+      "entry_final_bytes": "e9bcca000090909090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MSXML",
+      "module": "MSXML.DLL",
+      "entry_location": "0xd5f6",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "8b4c24048b",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xd5f6",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [esp + 4]",
+          "bytes": "8b4c2404",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xd5fa",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [esp + 8]",
+          "bytes": "8b542408",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\rundll32-kernel32-live\\modules\\WINDOWS\\SYSTEM\\MSXML.DLL",
+      "script": "patch_msxml_atomics70.py",
+      "entry_final_bytes": "e9972f0500",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MSXML",
+      "module": "MSXML.DLL",
+      "entry_location": "0xd608",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "8b4c24048b",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0xd608",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [esp + 4]",
+          "bytes": "8b4c2404",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0xd60c",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [esp + 8]",
+          "bytes": "8b442408",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "XADD": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\rundll32-kernel32-live\\modules\\WINDOWS\\SYSTEM\\MSXML.DLL",
+      "script": "patch_msxml_atomics70.py",
+      "entry_final_bytes": "e933300500",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MSDART32",
+      "module": "MSDART32.DLL",
+      "entry_location": "0x18a3",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb10e85c0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x18a3",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [esi], ecx",
+          "bytes": "f00fb10e",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x18a7",
+          "mnemonic": "test",
+          "operands": "eax, eax",
+          "bytes": "85c0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-msdart-live\\installed\\WINDOWS\\SYSTEM\\MSDART32.DLL",
+      "script": "patch_msdart_compare70.py",
+      "entry_final_bytes": "e9080f000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MSDART32",
+      "module": "MSDART32.DLL",
+      "entry_location": "0x1ef2",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb10e3bc2",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x1ef2",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [esi], ecx",
+          "bytes": "f00fb10e",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1ef6",
+          "mnemonic": "cmp",
+          "operands": "eax, edx",
+          "bytes": "3bc2",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-msdart-live\\installed\\WINDOWS\\SYSTEM\\MSDART32.DLL",
+      "script": "patch_msdart_compare70.py",
+      "entry_final_bytes": "e96909000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x222e",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x222e",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2232",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e9fbdb020090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2296",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bc7",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2296",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x229a",
+          "mnemonic": "cmp",
+          "operands": "eax, edi",
+          "bytes": "3bc7",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e99fdb020090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x385d",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "f00fb10e5e",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x385d",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [esi], ecx",
+          "bytes": "f00fb10e",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x3861",
+          "mnemonic": "pop",
+          "operands": "esi",
+          "bytes": "5e",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e9e4c50200",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x1ae26",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bc3",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x1ae26",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1ae2a",
+          "mnemonic": "cmp",
+          "operands": "eax, ebx",
+          "bytes": "3bc3",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e92e50010090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d0b6",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb11185c0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d0b6",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d0ba",
+          "mnemonic": "test",
+          "operands": "eax, eax",
+          "bytes": "85c0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e9aa2d000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d322",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "8b55f8f00fb111",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d322",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [ebp - 8]",
+          "bytes": "8b55f8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d325",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e94a2b00009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d3ce",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d3ce",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d3d2",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e9ab2a000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d498",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf8",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d498",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d49c",
+          "mnemonic": "cmp",
+          "operands": "edi, eax",
+          "bytes": "3bf8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e9ed29000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d53c",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf8",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d53c",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d540",
+          "mnemonic": "cmp",
+          "operands": "edi, eax",
+          "bytes": "3bf8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e95529000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d598",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf8",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d598",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d59c",
+          "mnemonic": "cmp",
+          "operands": "edi, eax",
+          "bytes": "3bf8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e90529000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d61b",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fb1113945fc",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d61b",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d61f",
+          "mnemonic": "cmp",
+          "operands": "dword ptr [ebp - 4], eax",
+          "bytes": "3945fc",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e98e2800009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d661",
+      "entry_overwrite_bytes": 7,
+      "entry_original_bytes": "f00fb1113945fc",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d661",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d665",
+          "mnemonic": "cmp",
+          "operands": "dword ptr [ebp - 4], eax",
+          "bytes": "3945fc",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e9552800009090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d735",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb11185c0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d735",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d739",
+          "mnemonic": "test",
+          "operands": "eax, eax",
+          "bytes": "85c0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e98e27000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "ODBC32",
+      "module": "ODBC32.DLL",
+      "entry_location": "0x2d79a",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bc7",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x2d79a",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x2d79e",
+          "mnemonic": "cmp",
+          "operands": "eax, edi",
+          "bytes": "3bc7",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-odbc-live\\installed\\WINDOWS\\SYSTEM\\ODBC32.DLL",
+      "script": "patch_odbc_compare70.py",
+      "entry_final_bytes": "e93527000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "SQLOLEDB",
+      "module": "SQLOLEDB.DLL",
+      "entry_location": "0x1d1e",
+      "entry_overwrite_bytes": 5,
+      "entry_original_bytes": "558bec568b",
+      "original_instruction_positions_intersecting_entry_write": 4,
+      "instructions": [
+        {
+          "address": "0x1d1e",
+          "mnemonic": "push",
+          "operands": "ebp",
+          "bytes": "55",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1d1f",
+          "mnemonic": "mov",
+          "operands": "ebp, esp",
+          "bytes": "8bec",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1d21",
+          "mnemonic": "push",
+          "operands": "esi",
+          "bytes": "56",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x1d22",
+          "mnemonic": "mov",
+          "operands": "esi, dword ptr [ebp + 8]",
+          "bytes": "8b7508",
+          "partial_overwrite": true,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-sqloledb-live\\installed\\PROGRA~1\\COMMON~1\\SYSTEM\\OLEDB~1\\SQLOLEDB.DLL",
+      "script": "patch_sqloledb_compare70.py",
+      "entry_final_bytes": "e977280600",
+      "original_instruction_encodings_changed_at_entry": 4
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5d5b",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5d5b",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5d5f",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e9ec48000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5dbe",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5dbe",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5dc2",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e99548000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5e1d",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb11185c0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5e1d",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5e21",
+          "mnemonic": "test",
+          "operands": "eax, eax",
+          "bytes": "85c0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e94248000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5e61",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5e61",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5e65",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e90a48000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5eba",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bc6",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5eba",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5ebe",
+          "mnemonic": "cmp",
+          "operands": "eax, esi",
+          "bytes": "3bc6",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e9bd47000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5ee2",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5ee2",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5ee6",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e9a147000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5f01",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5f01",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5f05",
+          "mnemonic": "cmp",
+          "operands": "esi, eax",
+          "bytes": "3bf0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e98e47000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5f4f",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bc7",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5f4f",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5f53",
+          "mnemonic": "cmp",
+          "operands": "eax, edi",
+          "bytes": "3bc7",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e94c47000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5f90",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf8",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5f90",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5f94",
+          "mnemonic": "cmp",
+          "operands": "edi, eax",
+          "bytes": "3bf8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e91747000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x5faf",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb1113bf8",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x5faf",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5fb3",
+          "mnemonic": "cmp",
+          "operands": "edi, eax",
+          "bytes": "3bf8",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e90447000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x6026",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb11185c0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x6026",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x602a",
+          "mnemonic": "test",
+          "operands": "eax, eax",
+          "bytes": "85c0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e99946000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MTXDM",
+      "module": "MTXDM.DLL",
+      "entry_location": "0x6073",
+      "entry_overwrite_bytes": 6,
+      "entry_original_bytes": "f00fb11185c0",
+      "original_instruction_positions_intersecting_entry_write": 2,
+      "instructions": [
+        {
+          "address": "0x6073",
+          "mnemonic": "lock cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "f00fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x6077",
+          "mnemonic": "test",
+          "operands": "eax, eax",
+          "bytes": "85c0",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "winme-386-audit\\reports\\install-386-v2\\boot-failure\\regsvr32-mtxdm-live\\installed\\WINDOWS\\SYSTEM\\MTXDM.DLL",
+      "script": "patch_mtxdm_compare70.py",
+      "entry_final_bytes": "e95846000090",
+      "original_instruction_encodings_changed_at_entry": 2
+    },
+    {
+      "stage": "MSJAVA",
+      "module": "MSJAVA.DLL",
+      "entry_location": "0x1860",
+      "entry_overwrite_bytes": 18,
+      "entry_original_bytes": "8b4c24048b5424088b010fb11175fbc20800",
+      "original_instruction_positions_intersecting_entry_write": 6,
+      "instructions": [
+        {
+          "address": "0x1860",
+          "mnemonic": "mov",
+          "operands": "ecx, dword ptr [esp + 4]",
+          "bytes": "8b4c2404",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": false
+        },
+        {
+          "address": "0x1864",
+          "mnemonic": "mov",
+          "operands": "edx, dword ptr [esp + 8]",
+          "bytes": "8b542408",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": false
+        },
+        {
+          "address": "0x1868",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [ecx]",
+          "bytes": "8b01",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x186a",
+          "mnemonic": "cmpxchg",
+          "operands": "dword ptr [ecx], edx",
+          "bytes": "0fb111",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x186d",
+          "mnemonic": "jne",
+          "operands": "0x186a",
+          "bytes": "75fb",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x186f",
+          "mnemonic": "ret",
+          "operands": "8",
+          "bytes": "c20800",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {
+        "CMPXCHG": 1
+      },
+      "provenance": "msjava-patch.json original bytes",
+      "script": "patch_msjava_exchange70.py",
+      "entry_final_bytes": "8b4c24048b5424088bc287013bc0c2080090",
+      "original_instruction_encodings_changed_at_entry": 4
+    },
+    {
+      "stage": "MSOERT2",
+      "module": "MSOERT2.DLL",
+      "entry_location": "0x4fef",
+      "entry_overwrite_bytes": 26,
+      "entry_original_bytes": "a180f4a2783bc70f85ec640000a184f4a2783bc70f85ed640000",
+      "original_instruction_positions_intersecting_entry_write": 6,
+      "instructions": [
+        {
+          "address": "0x4fef",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [0x78a2f480]",
+          "bytes": "a180f4a278",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x4ff4",
+          "mnemonic": "cmp",
+          "operands": "eax, edi",
+          "bytes": "3bc7",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x4ff6",
+          "mnemonic": "jne",
+          "operands": "0xb4e8",
+          "bytes": "0f85ec640000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x4ffc",
+          "mnemonic": "mov",
+          "operands": "eax, dword ptr [0x78a2f484]",
+          "bytes": "a184f4a278",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5001",
+          "mnemonic": "cmp",
+          "operands": "eax, edi",
+          "bytes": "3bc7",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        },
+        {
+          "address": "0x5003",
+          "mnemonic": "jne",
+          "operands": "0xb4f6",
+          "bytes": "0f85ed640000",
+          "partial_overwrite": false,
+          "encoding_changed_in_entry_range": true
+        }
+      ],
+      "unsupported_targets": {},
+      "provenance": "msoert2-page-boundary-patch.json original bytes",
+      "script": "patch_msoert2_page_boundary70.py",
+      "entry_final_bytes": "e9ac900000909090909090909090909090909090909090909090",
+      "original_instruction_encodings_changed_at_entry": 6
+    }
+  ]
+}

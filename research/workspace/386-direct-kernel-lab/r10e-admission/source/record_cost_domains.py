@@ -1,0 +1,13 @@
+"""Keep manual arithmetic, interpreted timings and Windows observations distinct."""
+from common import *
+source=P.parent/'86box-eisa-master-local/source/src/cpu/x86_ops_mul.h';text=source.read_text();a=text.index('opIMUL_w_ib_a16');b=text.index('opIMUL_w_ib_a32',a);routine=text[a:b];assert 'CLOCK_CYCLES((cpu_mod == 3) ? 14 : 17)' in routine
+timings=[]
+for family,entry in [('block','negative-vertical'),('positive','nonnegative-vertical')]:
+ for cpu in ['386','dx2','dx4','am5x86','am5x86_160']:
+  for path in ['taken','not-taken']:
+   p=O/f'timing09C3-{family}-{path}/{cpu}/results.json'
+   if not p.exists():continue
+   r=json.loads(p.read_text());assert all(c['full_GPR_flags_pair_match'] for c in r['untimed_native_full_state_controls'])
+   for x in r['summary']:
+    if x['unroll']==16:timings.append({'entry':entry,'CPU':cpu,'Jcc':path,**x})
+write('09C3-cost-domain-separation.json',{'UTC':now(),'Intel_80386_manual':{'arithmetic_only_old':{'NEG_AX':2,'IMUL_AX_AX_6':9,'ADD_SI_AX':2,'total':13},'arithmetic_only_new':{'IMUL_AX_AX_minus6':9,'ADD_SI_AX':2,'total':11},'arithmetic_only_theoretical_saved':2,'reason':'The early-out optimization covers signed multipliers; magnitude6 gives9clocks. The extra encoding bytes and code-fetch/whole-block costs remain separate.','sources':[{'title':'Intel80386 PRM,IMUL','url':'https://pdos.csail.mit.edu/6.828/2018/readings/i386/IMUL.htm'},{'title':'Intel80386 PRM,NEG','url':'https://www.scs.stanford.edu/05au-cs240c/lab/i386/NEG.htm'},{'title':'Intel80386 PRM,ADD','url':'https://pdos.csail.mit.edu/6.828/2018/readings/i386/ADD.htm'}],'not_an_Am386_physical_measurement':True},'local_interpreter_source_inspection':{'path':str(source),'sha256':sha(source),'routine':'opIMUL_w_ib_a16','register_form_declared_cycles':14,'memory_form_declared_cycles':17,'source_has_no_data_dependent_early_out_in_this_routine':True,'not_a_recompilation_or_an_independent_proof_of_historical_object_source_identity':True,'CPU_core_modified':False},'fresh_PIT_model_measurements':timings,'Windows_observation':{'qualified_original_entries':48,'actual_optimized_Windows_entries':0,'measured_optimized_Windows_wall_time':None,'illustrative_if_2cycles_each':{'cycles':96,'seconds_at40MHz':0.0000024,'conditional_projection_not_measured_speedup':True}},'remaining_measurement_scope':['nonnegative vertical entry with Jcc not-taken','other CPU profiles if candidate approaches admission','actual Windows A/A+A/B and below-tick-resolution benefit'],'no_manual_cycle_claim_substituted_for_measurement':True});print('Separated Intel arithmetic13to11,local interpreter14cycleIMUL,actualPITdeltas andunmeasuredWindows gain.',flush=True)

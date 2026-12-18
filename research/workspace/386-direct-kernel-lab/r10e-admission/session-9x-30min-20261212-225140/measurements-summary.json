@@ -1,0 +1,707 @@
+[
+  {
+    "path": "timing-CPU-guard-r1\\386\\results.json",
+    "samples": 144,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "CPU_guard_vs_empty_RET",
+        "unroll": 16,
+        "old_median_ticks": 25298.0,
+        "new_median_ticks": 5749.0,
+        "cycles_saved_per_operation": 159.99923157154566,
+        "empirical_cycle_range": [
+          159.99923157154566,
+          160.00741609410804
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-CPU-guard-r1\\dx2\\results.json",
+    "samples": 144,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "CPU_guard_vs_empty_RET",
+        "unroll": 16,
+        "old_median_ticks": 8313.0,
+        "new_median_ticks": 1642.0,
+        "cycles_saved_per_operation": 90.99824911250639,
+        "empirical_cycle_range": [
+          90.99824911250639,
+          90.99824911250639
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-CPU-guard-r1\\dx4\\results.json",
+    "samples": 144,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "CPU_guard_vs_empty_RET",
+        "unroll": 16,
+        "old_median_ticks": 5347.0,
+        "new_median_ticks": 1095.0,
+        "cycles_saved_per_operation": 87.0014748378705,
+        "empirical_cycle_range": [
+          87.0014748378705,
+          87.0014748378705
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-decoder-cost-r1\\386\\results.json",
+    "samples": 240,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "load2_vs_SIB_disp0_load4",
+        "unroll": 16,
+        "old_median_ticks": 6971.0,
+        "new_median_ticks": 6971.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          -0.008184522562358467,
+          0.008184522562358467
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "MOVrr2_vs_empty",
+        "unroll": 16,
+        "old_median_ticks": 6726.5,
+        "new_median_ticks": 6482.0,
+        "cycles_saved_per_operation": 2.0011157664966452,
+        "empirical_cycle_range": [
+          1.997023505215466,
+          2.005208027777824
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-decoder-cost-r1\\dx2\\results.json",
+    "samples": 240,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "load2_vs_SIB_disp0_load4",
+        "unroll": 16,
+        "old_median_ticks": 1789.0,
+        "new_median_ticks": 1789.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "MOVrr2_vs_empty",
+        "unroll": 16,
+        "old_median_ticks": 1789.0,
+        "new_median_ticks": 1715.0,
+        "cycles_saved_per_operation": 1.0094244392632998,
+        "empirical_cycle_range": [
+          1.0094244392632998,
+          1.0094244392632998
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-decoder-cost-r1\\dx4\\results.json",
+    "samples": 240,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "load2_vs_SIB_disp0_load4",
+        "unroll": 16,
+        "old_median_ticks": 1193.0,
+        "new_median_ticks": 1193.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "MOVrr2_vs_empty",
+        "unroll": 16,
+        "old_median_ticks": 1193.0,
+        "new_median_ticks": 1144.0,
+        "cycles_saved_per_operation": 1.002604013888912,
+        "empirical_cycle_range": [
+          1.002604013888912,
+          1.002604013888912
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-IOS-FLAGS-r1\\386\\results.json",
+    "samples": 144,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": true,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "IOS_exact7_LEA",
+        "unroll": 16,
+        "old_median_ticks": 7093.0,
+        "new_median_ticks": 6237.5,
+        "cycles_saved_per_operation": 7.001859052097668,
+        "empirical_cycle_range": [
+          6.98958226825413,
+          7.005951313378848
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "IOS_compact5_MOV",
+        "unroll": 16,
+        "old_median_ticks": 7093.0,
+        "new_median_ticks": 6238.0,
+        "cycles_saved_per_operation": 6.997766790816489,
+        "empirical_cycle_range": [
+          6.997766790816489,
+          6.997766790816489
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-IOS-FLAGS-r1\\dx2\\results.json",
+    "samples": 144,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "IOS_exact7_LEA",
+        "unroll": 16,
+        "old_median_ticks": 2375.0,
+        "new_median_ticks": 1715.0,
+        "cycles_saved_per_operation": 9.002974728564565,
+        "empirical_cycle_range": [
+          9.002974728564565,
+          9.002974728564565
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "IOS_compact5_MOV",
+        "unroll": 16,
+        "old_median_ticks": 2375.0,
+        "new_median_ticks": 1715.0,
+        "cycles_saved_per_operation": 9.002974728564565,
+        "empirical_cycle_range": [
+          9.002974728564565,
+          9.002974728564565
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-IOS-FLAGS-r1\\dx4\\results.json",
+    "samples": 144,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "IOS_exact7_LEA",
+        "unroll": 16,
+        "old_median_ticks": 1584.0,
+        "new_median_ticks": 1144.0,
+        "cycles_saved_per_operation": 9.002974818594312,
+        "empirical_cycle_range": [
+          9.002974818594312,
+          9.002974818594312
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "IOS_compact5_MOV",
+        "unroll": 16,
+        "old_median_ticks": 1584.0,
+        "new_median_ticks": 1144.0,
+        "cycles_saved_per_operation": 9.002974818594312,
+        "empirical_cycle_range": [
+          9.002974818594312,
+          9.002974818594312
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-NIC4360-R4-r1\\386\\results.json",
+    "samples": 96,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "NIC4360_native_LOCK_OR",
+        "unroll": 16,
+        "old_median_ticks": 40204.0,
+        "new_median_ticks": 10025.0,
+        "cycles_saved_per_operation": 247.00070640941615,
+        "empirical_cycle_range": [
+          246.9925218868538,
+          247.00889093197853
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-NIC4360-R4-r1\\dx2\\results.json",
+    "samples": 96,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "NIC4360_native_LOCK_OR",
+        "unroll": 16,
+        "old_median_ticks": 12638.0,
+        "new_median_ticks": 2595.0,
+        "cycles_saved_per_operation": 136.9952654529908,
+        "empirical_cycle_range": [
+          136.9952654529908,
+          136.9952654529908
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-NIC4360-R4-r1\\dx4\\results.json",
+    "samples": 96,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "NIC4360_native_LOCK_OR",
+        "unroll": 16,
+        "old_median_ticks": 8231.0,
+        "new_median_ticks": 1731.0,
+        "cycles_saved_per_operation": 132.99849163832508,
+        "empirical_cycle_range": [
+          132.99849163832508,
+          132.99849163832508
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-pressure-loop-r2\\386\\results.json",
+    "samples": 576,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "AB_loop_NONZERO_align0",
+        "unroll": 16,
+        "old_median_ticks": 7093.0,
+        "new_median_ticks": 6849.0,
+        "cycles_saved_per_operation": 1.997023505215466,
+        "empirical_cycle_range": [
+          1.997023505215466,
+          2.005208027777824
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_NONZERO_align3",
+        "unroll": 16,
+        "old_median_ticks": 7093.0,
+        "new_median_ticks": 6848.0,
+        "cycles_saved_per_operation": 2.005208027777824,
+        "empirical_cycle_range": [
+          1.9888389826531074,
+          2.005208027777824
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_ZERO_align0",
+        "unroll": 16,
+        "old_median_ticks": 8559.0,
+        "new_median_ticks": 8315.0,
+        "cycles_saved_per_operation": 1.997023505215466,
+        "empirical_cycle_range": [
+          1.997023505215466,
+          1.997023505215466
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_ZERO_align3",
+        "unroll": 16,
+        "old_median_ticks": 8559.0,
+        "new_median_ticks": 8314.5,
+        "cycles_saved_per_operation": 2.0011157664966452,
+        "empirical_cycle_range": [
+          1.997023505215466,
+          2.005208027777824
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-pressure-loop-r2\\dx2\\results.json",
+    "samples": 576,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "AB_loop_NONZERO_align0",
+        "unroll": 16,
+        "old_median_ticks": 2009.0,
+        "new_median_ticks": 1935.0,
+        "cycles_saved_per_operation": 1.0094244392632998,
+        "empirical_cycle_range": [
+          1.0094244392632998,
+          1.0094244392632998
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_NONZERO_align3",
+        "unroll": 16,
+        "old_median_ticks": 2009.0,
+        "new_median_ticks": 1935.0,
+        "cycles_saved_per_operation": 1.0094244392632998,
+        "empirical_cycle_range": [
+          1.0094244392632998,
+          1.0094244392632998
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_ZERO_align0",
+        "unroll": 16,
+        "old_median_ticks": 2229.0,
+        "new_median_ticks": 2155.0,
+        "cycles_saved_per_operation": 1.0094244392632998,
+        "empirical_cycle_range": [
+          1.0094244392632998,
+          1.0094244392632998
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_ZERO_align3",
+        "unroll": 16,
+        "old_median_ticks": 2229.0,
+        "new_median_ticks": 2155.0,
+        "cycles_saved_per_operation": 1.0094244392632998,
+        "empirical_cycle_range": [
+          1.0094244392632998,
+          1.0094244392632998
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-pressure-loop-r2\\dx4\\results.json",
+    "samples": 576,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "AB_loop_NONZERO_align0",
+        "unroll": 16,
+        "old_median_ticks": 1340.0,
+        "new_median_ticks": 1291.0,
+        "cycles_saved_per_operation": 1.002604013888912,
+        "empirical_cycle_range": [
+          1.002604013888912,
+          1.002604013888912
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_NONZERO_align3",
+        "unroll": 16,
+        "old_median_ticks": 1340.0,
+        "new_median_ticks": 1291.0,
+        "cycles_saved_per_operation": 1.002604013888912,
+        "empirical_cycle_range": [
+          1.002604013888912,
+          1.002604013888912
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_ZERO_align0",
+        "unroll": 16,
+        "old_median_ticks": 1486.0,
+        "new_median_ticks": 1437.0,
+        "cycles_saved_per_operation": 1.002604013888912,
+        "empirical_cycle_range": [
+          1.002604013888912,
+          1.002604013888912
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_loop_ZERO_align3",
+        "unroll": 16,
+        "old_median_ticks": 1486.0,
+        "new_median_ticks": 1437.0,
+        "cycles_saved_per_operation": 1.002604013888912,
+        "empirical_cycle_range": [
+          1.002604013888912,
+          1.002604013888912
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-Win32-Pareto-r3\\am5x86\\results.json",
+    "samples": 768,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": true,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "AB_EQ_align0",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1555.0,
+        "cycles_saved_per_operation": 1.009424446833983,
+        "empirical_cycle_range": [
+          1.009424446833983,
+          1.009424446833983
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_align0",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1592.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_EQ_align8",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1555.0,
+        "cycles_saved_per_operation": 1.009424446833983,
+        "empirical_cycle_range": [
+          1.009424446833983,
+          1.009424446833983
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_align8",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1592.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_EQ_compact30_align0",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1555.0,
+        "cycles_saved_per_operation": 1.009424446833983,
+        "empirical_cycle_range": [
+          1.009424446833983,
+          1.009424446833983
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_compact30_align0",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1592.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_EQ_compact30_align8",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1555.0,
+        "cycles_saved_per_operation": 1.009424446833983,
+        "empirical_cycle_range": [
+          1.009424446833983,
+          1.009424446833983
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_compact30_align8",
+        "unroll": 16,
+        "old_median_ticks": 1592.0,
+        "new_median_ticks": 1592.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  },
+  {
+    "path": "timing-Win32-Pareto-r3\\am5x86_160\\results.json",
+    "samples": 768,
+    "emulator": "e8396f3342d5e0faab8b8ebdc785ae268790edc62e5202485a8ebbad43d2b7db",
+    "foreign_overlap": false,
+    "observer_errors": [],
+    "summary": [
+      {
+        "case": "AB_EQ_align0",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1296.0,
+        "cycles_saved_per_operation": 1.0148807977324499,
+        "empirical_cycle_range": [
+          1.0148807977324499,
+          1.0148807977324499
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_align0",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1327.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_EQ_align8",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1296.0,
+        "cycles_saved_per_operation": 1.0148807977324499,
+        "empirical_cycle_range": [
+          1.0148807977324499,
+          1.0148807977324499
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_align8",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1327.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_EQ_compact30_align0",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1296.0,
+        "cycles_saved_per_operation": 1.0148807977324499,
+        "empirical_cycle_range": [
+          1.0148807977324499,
+          1.0148807977324499
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_compact30_align0",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1327.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_EQ_compact30_align8",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1296.0,
+        "cycles_saved_per_operation": 1.0148807977324499,
+        "empirical_cycle_range": [
+          1.0148807977324499,
+          1.0148807977324499
+        ],
+        "not_a_statistical_confidence_interval": true
+      },
+      {
+        "case": "AB_NEQ_compact30_align8",
+        "unroll": 16,
+        "old_median_ticks": 1327.0,
+        "new_median_ticks": 1327.0,
+        "cycles_saved_per_operation": 0.0,
+        "empirical_cycle_range": [
+          0.0,
+          0.0
+        ],
+        "not_a_statistical_confidence_interval": true
+      }
+    ]
+  }
+]
